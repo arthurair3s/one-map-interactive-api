@@ -148,11 +148,13 @@ public class WikiService(AppDbContext context, CharacterVersionService character
 
             var characterInfo = await context.Characters
                 .Where(c => c.Id == characterId)
-                .Select(c => new { c.Name, c.Slug })
+                .Select(c => new { c.Name, c.Slug, c.Translations })
                 .FirstAsync();
 
+            var characterName = LocaleResolver.Resolve(characterInfo.Name, characterInfo.Translations, locale, t => t.Name);
+
             characters.Add(new CharacterAppearanceDto(
-                characterId, characterInfo.Slug, characterInfo.Name, effective.Alias, effective.Epithet,
+                characterId, characterInfo.Slug, characterName, effective.Alias, effective.Epithet,
                 effective.Bounty, effective.Status, effective.Faction, effective.ImageUrl));
         }
 
@@ -190,7 +192,9 @@ public class WikiService(AppDbContext context, CharacterVersionService character
             LocaleResolver.Resolve(v.Description, v.Translations, locale, t => t.Description),
             v.Arc.Id, LocaleResolver.Resolve(v.Arc.Name, v.Arc.Translations, locale, t => t.Name), v.Arc.GlobalOrder));
 
-        return new CharacterDetailsDto(character.Id, character.Name, character.Slug, versionDtos);
+        var characterName = LocaleResolver.Resolve(character.Name, character.Translations, locale, t => t.Name);
+
+        return new CharacterDetailsDto(character.Id, characterName, character.Slug, versionDtos);
     }
 
     private async Task EnsureArcExistsAsync(int arcId)

@@ -8,37 +8,38 @@ namespace OnePieceMap.Application.Features.Characters;
 
 public class CharacterService(AppDbContext context)
 {
-    public async Task<PagedResult<CharacterDto>> GetAllAsync(int page, int pageSize)
+    public async Task<PagedResult<CharacterDto>> GetAllAsync(int page, int pageSize, string? locale = null)
     {
         var query = context.Characters.OrderBy(c => c.Name);
 
         var total = await query.CountAsync();
-        var items = await query
+        var characters = await query
             .Skip((page - 1) * pageSize)
             .Take(pageSize)
-            .Select(c => new CharacterDto(c.Id, c.Name, c.Slug))
             .ToListAsync();
+
+        var items = characters.Select(c => ToDto(c, locale));
 
         return new PagedResult<CharacterDto> { Items = items, Total = total, Page = page, PageSize = pageSize };
     }
 
-    public async Task<CharacterDto> GetByIdAsync(int id)
+    public async Task<CharacterDto> GetByIdAsync(int id, string? locale = null)
     {
         var character = await context.Characters.FindAsync(id)
             ?? throw new NotFoundException($"Character {id} not found.");
 
-        return new CharacterDto(character.Id, character.Name, character.Slug);
+        return ToDto(character, locale);
     }
 
     public async Task<CharacterDto> CreateAsync(CreateCharacterDto dto)
     {
         await EnsureUniqueSlugAsync(dto.Slug, excludingId: null);
 
-        var character = new Character { Name = dto.Name, Slug = dto.Slug };
+        var character = new Character { Name = dto.Name, Slug = dto.Slug, Translations = dto.Translations };
         context.Characters.Add(character);
         await context.SaveChangesAsync();
 
-        return new CharacterDto(character.Id, character.Name, character.Slug);
+        return ToDto(character);
     }
 
     public async Task<CharacterDto> UpdateAsync(int id, UpdateCharacterDto dto)
@@ -50,9 +51,10 @@ public class CharacterService(AppDbContext context)
 
         character.Name = dto.Name;
         character.Slug = dto.Slug;
+        character.Translations = dto.Translations;
         await context.SaveChangesAsync();
 
-        return new CharacterDto(character.Id, character.Name, character.Slug);
+        return ToDto(character);
     }
 
     public async Task DeleteAsync(int id)
@@ -82,4 +84,7 @@ public class CharacterService(AppDbContext context)
             throw new ConflictException($"Another character already uses the slug '{slug}'.");
         }
     }
+
+    private static CharacterDto ToDto(Character c, string? locale = null) =>
+        new(c.Id, LocaleResolver.Resolve(c.Name, c.Translations, locale, t => t.Name), c.Slug);
 }

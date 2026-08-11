@@ -45,7 +45,8 @@ public class SeedRunner(AppDbContext context)
         // Characters and Factions are global: loaded once, referenced by every saga file
         // below. A recurring character (Luffy) or faction (Straw Hat Pirates) lives here
         // exactly once instead of once per saga.
-        var characters = characterRoster.Characters.ToDictionary(c => c.Id, c => new Character { Name = c.Name, Slug = c.Slug });
+        var characters = characterRoster.Characters.ToDictionary(
+            c => c.Id, c => new Character { Name = c.Name, Slug = c.Slug, Translations = c.Translations });
         context.Characters.AddRange(characters.Values);
         await context.SaveChangesAsync();
 

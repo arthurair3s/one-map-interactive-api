@@ -127,7 +127,15 @@ public class WikiServiceTests
         context.Factions.Add(faction);
         await context.SaveChangesAsync();
 
-        var character = new Character { Name = "Nico Robin", Slug = "nico-robin" };
+        // Translations present but exercised only by the locale-specific test below — most
+        // characters never set this (names are usually kept as-is across languages), but the
+        // mechanism needs a differing value on hand to prove it resolves at all.
+        var character = new Character
+        {
+            Name = "Nico Robin",
+            Slug = "nico-robin",
+            Translations = new() { ["pt"] = new CharacterTranslation("Nico Robin (nome de teste)") },
+        };
         context.Characters.Add(character);
         await context.SaveChangesAsync();
 
@@ -190,5 +198,27 @@ public class WikiServiceTests
         // The character record itself is not a secret — only which versions have been revealed.
         Assert.Equal("Nico Robin", result.Name);
         Assert.Equal("nico-robin", result.Slug);
+    }
+
+    [Fact]
+    public async Task GetCharacterDetailsBySlug_WithoutLocale_UsesTheBaseEnglishName()
+    {
+        var (service, arcIds) = await SeedCharacterAsync();
+
+        var result = await service.GetCharacterDetailsBySlugAsync("nico-robin", arcIds[0]);
+
+        // Most characters never get a translated name (One Piece names are usually kept
+        // as-is across languages) — the default/no-locale case must stay the plain name.
+        Assert.Equal("Nico Robin", result.Name);
+    }
+
+    [Fact]
+    public async Task GetCharacterDetailsBySlug_WithALocaleThatHasATranslatedName_UsesIt()
+    {
+        var (service, arcIds) = await SeedCharacterAsync();
+
+        var result = await service.GetCharacterDetailsBySlugAsync("nico-robin", arcIds[0], locale: "pt");
+
+        Assert.Equal("Nico Robin (nome de teste)", result.Name);
     }
 }

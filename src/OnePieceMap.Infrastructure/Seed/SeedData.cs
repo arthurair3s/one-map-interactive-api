@@ -38,7 +38,8 @@ internal record SeedIsland(
 
 internal record SeedArcIsland(int Id, int ArcId, int IslandId, int Order);
 
-internal record SeedCharacter(int Id, string Name, string Slug);
+internal record SeedCharacter(
+    int Id, string Name, string Slug, Dictionary<string, CharacterTranslation>? Translations = null);
 
 internal record SeedFaction(
     int Id, string Name, string Slug, Dictionary<string, FactionTranslation>? Translations = null);

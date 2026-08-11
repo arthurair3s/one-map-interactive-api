@@ -9,5 +9,6 @@ public class CharacterConfiguration : IEntityTypeConfiguration<Character>
     public void Configure(EntityTypeBuilder<Character> builder)
     {
         builder.HasIndex(c => c.Slug).IsUnique();
+        builder.Property(c => c.Translations).ConfigureTranslations();
     }
 }

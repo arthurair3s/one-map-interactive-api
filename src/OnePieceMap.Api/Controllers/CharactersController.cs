@@ -13,18 +13,18 @@ public class CharactersController(
     IValidator<CreateCharacterDto> createValidator,
     IValidator<UpdateCharacterDto> updateValidator) : ControllerBase
 {
-    /// <summary>Lists characters, paginated.</summary>
+    /// <summary>Lists characters, paginated. Accepts <c>?locale=</c> (default <c>en</c>) — RN12.</summary>
     [HttpGet]
     [ProducesResponseType(typeof(PagedResult<CharacterDto>), StatusCodes.Status200OK)]
-    public async Task<ActionResult> GetAll([FromQuery] int page = 1, [FromQuery] int pageSize = 20)
-        => Ok(await service.GetAllAsync(page, pageSize));
+    public async Task<ActionResult> GetAll([FromQuery] int page = 1, [FromQuery] int pageSize = 20, [FromQuery] string? locale = null)
+        => Ok(await service.GetAllAsync(page, pageSize, locale));
 
-    /// <summary>Gets a single character's base data (name, slug) — not version-specific.</summary>
+    /// <summary>Gets a single character's base data (name, slug) — not version-specific. Accepts <c>?locale=</c> (default <c>en</c>) — RN12.</summary>
     [HttpGet("{id:int}")]
     [ProducesResponseType(typeof(CharacterDto), StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status404NotFound)]
-    public async Task<ActionResult<CharacterDto>> GetById(int id)
-        => Ok(await service.GetByIdAsync(id));
+    public async Task<ActionResult<CharacterDto>> GetById(int id, [FromQuery] string? locale = null)
+        => Ok(await service.GetByIdAsync(id, locale));
 
     /// <summary>Creates a character. Slug must be unique.</summary>
     [HttpPost]
