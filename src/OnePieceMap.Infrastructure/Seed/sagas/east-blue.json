@@ -20,7 +20,7 @@
     },
     {
       "id": 2, "name": "Shells Town", "slug": "shells-town",
-      "description": "A coastal town held hostage for three years by the Marines' corrupt 153rd Branch, ruled with an iron hand — and an iron axe — by Captain Morgan. Its skyline of cannon-studded watchtowers loomed over ordinary residents like Ririka, who kept her tavern open despite the fear, and her daughter Rika, who paid the price for one act of kindness: sneaking food to a swordsman Morgan's son had tied up and left to starve. That swordsman, Roronoa Zoro, and the boy who freed him, Luffy, are the reason the town's watchtowers now answer to someone else.",
+      "description": "A coastal town in the waters of Yotsuba Island that climbs a hillside up to the Marines' 153rd Branch: two striped towers bristling with cannons. For three years its commander, Captain Morgan, ruled by fear, taxing the people to raise a statue of himself on the roof of the base. Rika, a local girl, risked everything for one act of kindness: sneaking food to a swordsman tied up in the yard and left to starve. That swordsman, Roronoa Zoro, and the boy who freed him, Luffy, brought both the captain and his statue down.",
       "coordinateX": 180, "coordinateY": 0, "coordinateZ": 40,
       "rotationY": 0, "scale": 1,
       "modelUrl": "", "thumbnailUrl": "/thumbs/shells-town.png",
@@ -28,7 +28,7 @@
       "translations": {
         "pt": {
           "name": "Cidade das Conchas (Shells Town)",
-          "description": "Uma cidade litorânea mantida refém por três anos pela corrupta 153ª Filial da Marinha, governada com mão de ferro — e uma mão literalmente de machado — pelo Capitão Morgan. Seu horizonte de torres de vigia cheias de canhões pairava sobre moradores comuns como Ririka, que mantinha seu bar aberto apesar do medo, e sua filha Rika, que pagou o preço por um gesto de bondade: levar comida escondida a um espadachim que o filho de Morgan havia amarrado e deixado passar fome. Esse espadachim, Roronoa Zoro, e o garoto que o libertou, Luffy, são o motivo de as torres de vigia da cidade responderem hoje a outra pessoa."
+          "description": "Uma cidade litorânea nas águas da Ilha Yotsuba, que sobe o morro até a 153ª Filial da Marinha: duas torres listradas e cheias de canhões. Por três anos, seu comandante, o Capitão Morgan, governou pelo medo, cobrando impostos do povo para erguer uma estátua de si mesmo no telhado da base. Rika, uma menina da cidade, arriscou tudo por um gesto de bondade: levar comida escondida a um espadachim amarrado no pátio e deixado passar fome. Esse espadachim, Roronoa Zoro, e o garoto que o libertou, Luffy, derrubaram tanto o capitão quanto a sua estátua."
         }
       }
     }
