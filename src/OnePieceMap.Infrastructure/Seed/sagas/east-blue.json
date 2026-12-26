@@ -21,9 +21,9 @@
     {
       "id": 2, "name": "Shells Town", "slug": "shells-town",
       "description": "A coastal town in the waters of Yotsuba Island that climbs a hillside up to the Marines' 153rd Branch: two striped towers bristling with cannons. For three years its commander, Captain Morgan, ruled by fear, taxing the people to raise a statue of himself on the roof of the base. Rika, a local girl, risked everything for one act of kindness: sneaking food to a swordsman tied up in the yard and left to starve. That swordsman, Roronoa Zoro, and the boy who freed him, Luffy, brought both the captain and his statue down.",
-      "coordinateX": 180, "coordinateY": 0, "coordinateZ": 40,
-      "rotationY": 0, "scale": 1,
-      "modelUrl": "", "thumbnailUrl": "/thumbs/shells-town.png",
+      "coordinateX": -256.2, "coordinateY": 0, "coordinateZ": -153.1,
+      "rotationY": 0, "scale": 0.779,
+      "modelUrl": "/models/shells-town.glb", "thumbnailUrl": "/thumbs/shells-town.png",
       "isActive": true,
       "translations": {
         "pt": {
