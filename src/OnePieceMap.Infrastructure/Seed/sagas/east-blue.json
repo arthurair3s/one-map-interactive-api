@@ -31,11 +31,26 @@
           "description": "Uma cidade litorânea nas águas da Ilha Yotsuba, que sobe o morro até a 153ª Filial da Marinha: duas torres listradas e cheias de canhões. Por três anos, seu comandante, o Capitão Morgan, governou pelo medo, cobrando impostos do povo para erguer uma estátua de si mesmo no telhado da base. Rika, uma menina da cidade, arriscou tudo por um gesto de bondade: levar comida escondida a um espadachim amarrado no pátio e deixado passar fome. Esse espadachim, Roronoa Zoro, e o garoto que o libertou, Luffy, derrubaram tanto o capitão quanto a sua estátua."
         }
       }
+    },
+    {
+      "id": 3, "name": "Goat Island", "slug": "goat-island",
+      "description": "A small, forest-covered island in the East Blue where the Alvida Pirates hide out between raids. Their ship, decorated with a swan's head and hearts, docks here. Koby spent two years here as Alvida's unwilling cabin boy, secretly building a little boat in the woods and never finding the nerve to use it. Everything changed the day he rolled a barrel into the hideout and Luffy burst out of it.",
+      "coordinateX": -166.4, "coordinateY": 0, "coordinateZ": -126.3,
+      "rotationY": 0, "scale": 0.575,
+      "modelUrl": "/models/goat-island.glb", "thumbnailUrl": "/thumbs/goat-island.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Ilha da Cabra (Goat Island)",
+          "description": "Uma ilhota coberta de mata, no East Blue, onde os Piratas de Alvida se escondem entre um ataque e outro. É ali que atraca o navio deles, enfeitado com uma cabeça de cisne e corações. Coby passou dois anos ali como grumete de Alvida, contra a vontade, construindo em segredo um barquinho no meio da mata, sem nunca ter coragem de usá-lo. Tudo mudou no dia em que ele rolou um barril para dentro do esconderijo e Luffy saltou de lá."
+        }
+      }
     }
   ],
   "arcIslands": [
     { "id": 1, "arcId": 1, "islandId": 1, "order": 1 },
-    { "id": 2, "arcId": 1, "islandId": 2, "order": 2 }
+    { "id": 3, "arcId": 1, "islandId": 3, "order": 2 },
+    { "id": 2, "arcId": 1, "islandId": 2, "order": 3 }
   ],
   "characterVersions": [
     {
@@ -78,11 +93,11 @@
       "id": 4, "characterId": 3, "arcId": 1,
       "alias": "Alvida", "epithet": "Iron Mace", "bounty": 5000000, "status": "Alive",
       "factionId": 2, "imageUrl": "/portraits/alvida-1.png",
-      "description": "Captain of the Alvida Pirates and the first pirate Luffy crosses paths with after leaving home. She rules her crew — and Koby — through fear and a spiked iron mace capable of crushing a man in a single swing. The Vivre Card databook credits her with a bounty of 5,000,000 berries, high for her rank in the East Blue — until a single punch from Luffy sends her overboard.",
+      "description": "Captain of the Alvida Pirates and the first pirate Luffy crosses paths with after leaving home. She rules her crew — and Koby — through fear and a spiked iron mace capable of crushing a man in a single swing. The Vivre Card databook credits her with a bounty of 5,000,000 berries, high for her rank in the East Blue — until a single punch from Luffy knocks her out cold.",
       "translations": {
         "pt": {
           "alias": "Alvida", "epithet": "Maça de Ferro",
-          "description": "Capitã dos Piratas de Alvida e a primeira pirata que Luffy encontra depois de deixar sua vila. Comanda a tripulação — e Coby — pelo medo e por uma maça de ferro com espinhos capaz de esmagar um homem com um só golpe. O Vivre Card lhe atribui uma recompensa de 5.000.000 berries, alta para o padrão dela no East Blue — até um soco de Luffy jogá-la ao mar."
+          "description": "Capitã dos Piratas de Alvida e a primeira pirata que Luffy encontra depois de deixar sua vila. Comanda a tripulação — e Coby — pelo medo e por uma maça de ferro com espinhos capaz de esmagar um homem com um só golpe. O Vivre Card lhe atribui uma recompensa de 5.000.000 berries, alta para o padrão dela no East Blue — até um único soco de Luffy deixá-la desacordada."
         }
       }
     },
@@ -193,18 +208,18 @@
       }
     },
     {
-      "id": 5, "arcIslandId": 2, "order": 1, "type": "Combat",
+      "id": 5, "arcIslandId": 3, "order": 1, "type": "Combat",
       "title": "Luffy Meets Koby and Defeats Alvida",
-      "description": "Luffy washes up aboard the Alvida Pirates' ship and finds Koby, a cabin boy held there against his will for two years. When Alvida threatens them both, Luffy answers with a single rubber-fisted punch that sends her flying.",
+      "description": "After a whirlpool swallows his boat, Luffy reaches the Alvida Pirates' island sealed inside a barrel and meets Koby, a cabin boy held there against his will for two years. Alvida catches the two in the woods and smashes the little boat Koby had built to escape. When he finally stands up to her, Luffy takes the blow of her iron mace for him and knocks her out with a single punch.",
       "translations": {
         "pt": {
           "title": "Luffy Conhece Coby e Derrota Alvida",
-          "description": "Luffy vai parar a bordo do navio dos Piratas de Alvida e encontra Coby, um grumete mantido ali contra a vontade havia dois anos. Quando Alvida ameaça os dois, Luffy responde com um único soco de borracha que a manda voando para longe."
+          "description": "Depois que um redemoinho engole seu barco, Luffy chega à ilha dos Piratas de Alvida dentro de um barril e conhece Coby, um grumete mantido ali contra a vontade havia dois anos. Alvida encontra os dois na mata e destrói o barquinho que Coby tinha construído para fugir. Quando ele enfim a enfrenta, Luffy recebe no lugar dele o golpe da maça de ferro e a derruba com um único soco."
         }
       }
     },
     {
-      "id": 6, "arcIslandId": 2, "order": 2, "type": "Lore",
+      "id": 6, "arcIslandId": 2, "order": 1, "type": "Lore",
       "title": "Zoro's Standoff With Helmeppo",
       "description": "Helmeppo turns his pet wolf Soro loose on Shells Town, and when the animal lunges at Rika, Zoro defeats it to protect her. Helmeppo has him arrested out of spite, tying him to a post in the Marine base courtyard with a cruel wager: survive a month without food, and he'll go free.",
       "translations": {
@@ -215,7 +230,7 @@
       }
     },
     {
-      "id": 7, "arcIslandId": 2, "order": 3, "type": "Lore",
+      "id": 7, "arcIslandId": 2, "order": 2, "type": "Lore",
       "title": "Helmeppo Breaks His Promise",
       "description": "When Rika sneaks in rice balls for the starving Zoro, Helmeppo finds them, crushes them underfoot, and orders Zoro executed at dawn instead of honoring the deal he made.",
       "translations": {
@@ -226,7 +241,7 @@
       }
     },
     {
-      "id": 8, "arcIslandId": 2, "order": 4, "type": "Combat",
+      "id": 8, "arcIslandId": 2, "order": 3, "type": "Combat",
       "title": "Luffy Frees Zoro and Recovers His Swords",
       "description": "Luffy offers Zoro a place in his crew in exchange for his freedom, then storms the Marine base alone to strong-arm Helmeppo into returning Zoro's confiscated swords — arriving back just in time to stop the execution.",
       "translations": {
@@ -237,7 +252,7 @@
       }
     },
     {
-      "id": 9, "arcIslandId": 2, "order": 5, "type": "Combat",
+      "id": 9, "arcIslandId": 2, "order": 4, "type": "Combat",
       "title": "Defeat of Captain Morgan",
       "description": "Swords in hand, Zoro fights alongside Luffy and Koby against Morgan's marines, and together they bring down the axe-handed captain himself, ending his three-year grip on Shells Town.",
       "translations": {
@@ -248,7 +263,7 @@
       }
     },
     {
-      "id": 10, "arcIslandId": 2, "order": 6, "type": "Lore",
+      "id": 10, "arcIslandId": 2, "order": 5, "type": "Lore",
       "title": "Zoro Joins the Straw Hat Pirates",
       "description": "With Morgan's rule broken, Zoro formally accepts Luffy's offer and becomes the first member of the Straw Hat Pirates, while Koby chooses to stay behind and begin training to become a Marine.",
       "translations": {
@@ -259,7 +274,7 @@
       }
     },
     {
-      "id": 11, "arcIslandId": 2, "order": 7, "type": "Lore",
+      "id": 11, "arcIslandId": 2, "order": 6, "type": "Lore",
       "title": "Shells Town Celebrates Its Freedom",
       "description": "With Morgan gone, Ririka throws open her tavern and, alongside Rika and the base's own relieved marine garrison, honors Luffy, Zoro, and Koby as the ones who finally freed the town from three years of fear.",
       "translations": {
@@ -270,7 +285,7 @@
       }
     },
     {
-      "id": 12, "arcIslandId": 2, "order": 8, "type": "Lore",
+      "id": 12, "arcIslandId": 2, "order": 7, "type": "Lore",
       "title": "Parting Ways in Shells Town",
       "description": "Koby stays behind to begin his Marine training under the base's new command, while Luffy and Zoro sail off from Shells Town together in a small boat, the crew's first two members setting out to find the rest.",
       "translations": {
