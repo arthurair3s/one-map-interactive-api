@@ -30,12 +30,13 @@ This starts:
 - **postgres** — PostgreSQL 17, exposed on host port `5435` by default (`POSTGRES_PORT` in `.env`)
 - **api** — the backend, exposed on host port `5000` by default (`API_PORT` in `.env`)
 
-On startup (Development environment only), the API automatically applies pending EF Core migrations and re-seeds the database from `src/OnePieceMap.Infrastructure/Seed/seed-data.json` (the seed truncates and reloads every time, so IDs never drift between runs).
+On startup (Development environment only), the API automatically applies pending EF Core migrations and re-seeds the database from `src/OnePieceMap.Infrastructure/Seed/` — `characters.json`, `factions.json` and one file per saga under `sagas/` (the seed truncates and reloads every time, so IDs never drift between runs).
 
 Once running:
 
 - API base URL: `http://localhost:5000/api/v1`
 - Scalar API reference (interactive docs): `http://localhost:5000/scalar/v1`
+- Operational endpoints, outside `/api/v1`: `/health` (liveness), `/ready` (checks the database) and `/version`
 
 ## Production
 
@@ -45,7 +46,7 @@ Deployed on [Railway](https://railway.app) (API + Postgres), auto-deploying from
 - Scalar API reference: `https://api-production-15b3.up.railway.app/scalar/v1`
 - Consumed by the frontend at `https://one-map-interactive-web.vercel.app`
 
-Runs with `ASPNETCORE_ENVIRONMENT=Development` in production too — this is what triggers the automatic migrate-on-boot + reseed-from-`seed-data.json` behavior described above, which currently doubles as the only content-update mechanism (no admin panel — see `project_overview.md` §10). A side effect: the database is truncated and reloaded from the seed file on every deploy/restart, and Scalar stays publicly reachable. Revisit this once there's a real reason to (an admin panel, or write endpoints gaining auth).
+Runs with `ASPNETCORE_ENVIRONMENT=Development` in production too — this is what triggers the automatic migrate-on-boot + reseed-from-`Seed/` behavior described above, which currently doubles as the only content-update mechanism (no admin panel — see `project_overview.md` §10). A side effect: the database is truncated and reloaded from the seed files on every deploy/restart, and Scalar stays publicly reachable. Revisit this once there's a real reason to (an admin panel, or write endpoints gaining auth).
 
 Stop everything with:
 
