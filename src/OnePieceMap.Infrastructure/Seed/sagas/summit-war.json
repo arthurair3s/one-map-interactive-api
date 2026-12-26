@@ -1,0 +1,86 @@
+{
+  "saga": {
+    "id": 1,
+    "name": "Summit War",
+    "slug": "summit-war",
+    "order": 6,
+    "translations": {
+      "pt": {
+        "name": "Guerra dos Maiorais"
+      }
+    }
+  },
+  "arcs": [
+    {
+      "id": 1,
+      "name": "Post-War",
+      "slug": "post-war",
+      "order": 5,
+      "globalOrder": 23,
+      "translations": {
+        "pt": {
+          "name": "Pós-Guerra"
+        }
+      }
+    }
+  ],
+  "islands": [
+    {
+      "id": 1,
+      "name": "Mt. Colubo",
+      "slug": "mt-colubo",
+      "description": "The forested mountain behind Foosha Village, home to tigers, bears and crocodiles. The bandit Curly Dadan and her gang keep their hideout here, and it was to them that Garp handed over two boys to raise: first Ace, then Luffy. Together with Sabo, a runaway from the Goa Kingdom next door, they made the wilderness their own — and became brothers over three cups of stolen sake.",
+      "coordinateX": -19.4,
+      "coordinateY": 12.4,
+      "coordinateZ": -12.2,
+      "rotationY": 0,
+      "scale": 0.306,
+      "modelUrl": "/models/mt-colubo.glb",
+      "thumbnailUrl": "/thumbs/mt-colubo.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Monte Colubo",
+          "description": "A montanha coberta de mata atrás da Vila Foosha, habitada por tigres, ursos e crocodilos. A bandida Curly Dadan e seu bando mantêm ali seu esconderijo, e foi a eles que Garp entregou dois garotos para criar: primeiro Ace, depois Luffy. Junto com Sabo, um fugitivo do vizinho Reino de Goa, eles fizeram daquela mata o seu território — e se tornaram irmãos com três copos de saquê roubado."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "Goa Kingdom",
+      "slug": "goa-kingdom",
+      "description": "A walled city that prides itself on being spotless. Rings of stone sort its people by birth: royals and nobles in High Town, at the very top; shops and townsfolk in the center; the poor in Edge Town, against the outer wall. Whatever the city doesn't want to see goes out through the Great Gate to Gray Terminal, a smoldering junkyard where outcasts live off what others throw away. When a World Noble announced a visit, the king had it burned with its people still inside — and Sabo, a noble's son who had run away from all of it, couldn't stop the fire.",
+      "coordinateX": -56.2,
+      "coordinateY": 0,
+      "coordinateZ": -22.8,
+      "rotationY": 0,
+      "scale": 0.775,
+      "modelUrl": "/models/goa-kingdom.glb",
+      "thumbnailUrl": "/thumbs/goa-kingdom.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Reino de Goa",
+          "description": "Uma cidade murada que se orgulha de ser impecável. Anéis de pedra separam as pessoas pelo berço: a realeza e os nobres na Cidade Alta (High Town), no ponto mais alto; o comércio e os moradores comuns no centro; os pobres na Periferia (Edge Town), junto à muralha externa. O que a cidade não quer ver sai pelo Grande Portão rumo ao Terminal Cinza (Gray Terminal), um lixão sempre em brasa onde os excluídos vivem do que os outros jogam fora. Quando um Nobre Mundial anunciou uma visita, o rei mandou queimá-lo com as pessoas ainda lá dentro — e Sabo, filho de nobres que havia fugido de tudo aquilo, não conseguiu impedir o incêndio."
+        }
+      }
+    }
+  ],
+  "arcIslands": [
+    {
+      "id": 1,
+      "arcId": 1,
+      "islandId": 1,
+      "order": 1
+    },
+    {
+      "id": 2,
+      "arcId": 1,
+      "islandId": 2,
+      "order": 2
+    }
+  ],
+  "characterVersions": [],
+  "events": [],
+  "eventParticipants": []
+}

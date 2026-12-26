@@ -7,9 +7,9 @@
     {
       "id": 1, "name": "Foosha Village", "slug": "foosha-village",
       "description": "A quiet windmill-dotted fishing village on Dawn Island, tucked into the Goa Kingdom's eastern coast. Foosha is Luffy's birthplace and the starting point of his journey — the place where he first crossed paths with Red-Haired Shanks and set out alone ten years later to make good on the promise he made him.",
-      "coordinateX": 0, "coordinateY": 0, "coordinateZ": 0,
-      "rotationY": 0, "scale": 1,
-      "modelUrl": "", "thumbnailUrl": "/thumbs/foosha-village.png",
+      "coordinateX": 4.8, "coordinateY": 0, "coordinateZ": -4.6,
+      "rotationY": 0, "scale": 0.317,
+      "modelUrl": "/models/foosha-village.glb", "thumbnailUrl": "/thumbs/foosha-village.png",
       "isActive": true,
       "translations": {
         "pt": {
