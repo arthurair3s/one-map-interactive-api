@@ -1,3 +1,4 @@
+using OnePieceMap.Application.Common.Exceptions;
 using OnePieceMap.Application.Features.CharacterVersions;
 using OnePieceMap.Application.Features.Wiki;
 using OnePieceMap.Domain.Entities;
@@ -17,16 +18,16 @@ public class WikiServiceTests
     {
         var context = TestDbContextFactory.Create();
 
-        var saga = new Saga { Name = "East Blue", Order = 1 };
+        var saga = new Saga { Name = "East Blue", Slug = "east-blue", Order = 1 };
         context.Sagas.Add(saga);
         await context.SaveChangesAsync();
 
         var arcs = new[]
         {
-            new Arc { SagaId = saga.Id, Name = "Romance Dawn", Order = 1, GlobalOrder = 1 },
-            new Arc { SagaId = saga.Id, Name = "Syrup Village", Order = 2, GlobalOrder = 3 },
-            new Arc { SagaId = saga.Id, Name = "Arlong Park", Order = 3, GlobalOrder = 6 },
-            new Arc { SagaId = saga.Id, Name = "Loguetown", Order = 4, GlobalOrder = 9 },
+            new Arc { SagaId = saga.Id, Name = "Romance Dawn", Slug = "romance-dawn", Order = 1, GlobalOrder = 1 },
+            new Arc { SagaId = saga.Id, Name = "Syrup Village", Slug = "syrup-village", Order = 2, GlobalOrder = 3 },
+            new Arc { SagaId = saga.Id, Name = "Arlong Park", Slug = "arlong-park", Order = 3, GlobalOrder = 6 },
+            new Arc { SagaId = saga.Id, Name = "Loguetown", Slug = "loguetown-arc", Order = 4, GlobalOrder = 9 },
         };
         context.Arcs.AddRange(arcs);
         await context.SaveChangesAsync();
@@ -109,16 +110,16 @@ public class WikiServiceTests
     {
         var context = TestDbContextFactory.Create();
 
-        var saga = new Saga { Name = "East Blue", Order = 1 };
+        var saga = new Saga { Name = "East Blue", Slug = "east-blue", Order = 1 };
         context.Sagas.Add(saga);
         await context.SaveChangesAsync();
 
         var arcs = new[]
         {
-            new Arc { SagaId = saga.Id, Name = "Romance Dawn", Order = 1, GlobalOrder = 1 },
-            new Arc { SagaId = saga.Id, Name = "Syrup Village", Order = 2, GlobalOrder = 3 },
-            new Arc { SagaId = saga.Id, Name = "Arlong Park", Order = 3, GlobalOrder = 6 },
-            new Arc { SagaId = saga.Id, Name = "Loguetown", Order = 4, GlobalOrder = 9 },
+            new Arc { SagaId = saga.Id, Name = "Romance Dawn", Slug = "romance-dawn", Order = 1, GlobalOrder = 1 },
+            new Arc { SagaId = saga.Id, Name = "Syrup Village", Slug = "syrup-village", Order = 2, GlobalOrder = 3 },
+            new Arc { SagaId = saga.Id, Name = "Arlong Park", Slug = "arlong-park", Order = 3, GlobalOrder = 6 },
+            new Arc { SagaId = saga.Id, Name = "Loguetown", Slug = "loguetown-arc", Order = 4, GlobalOrder = 9 },
         };
         context.Arcs.AddRange(arcs);
         await context.SaveChangesAsync();
@@ -220,5 +221,108 @@ public class WikiServiceTests
         var result = await service.GetCharacterDetailsBySlugAsync("nico-robin", arcIds[0], locale: "pt");
 
         Assert.Equal("Nico Robin (nome de teste)", result.Name);
+    }
+
+    // Arc/saga detail pages apply the same RN09 accumulation, but to a different subject:
+    // an arc's own position against the reader's progress (not a child island's visits),
+    // and which of a saga's arcs are visible (not which of an island's visits).
+    private static async Task<(WikiService Service, Arc[] Arcs)> SeedArcSagaAsync()
+    {
+        var context = TestDbContextFactory.Create();
+
+        var saga = new Saga { Name = "East Blue", Slug = "east-blue", Order = 1 };
+        context.Sagas.Add(saga);
+        await context.SaveChangesAsync();
+
+        var arcs = new[]
+        {
+            new Arc { SagaId = saga.Id, Name = "Romance Dawn", Slug = "romance-dawn", Order = 1, GlobalOrder = 1 },
+            new Arc { SagaId = saga.Id, Name = "Syrup Village", Slug = "syrup-village", Order = 2, GlobalOrder = 3 },
+            new Arc { SagaId = saga.Id, Name = "Loguetown", Slug = "loguetown", Order = 3, GlobalOrder = 9 },
+        };
+        context.Arcs.AddRange(arcs);
+        await context.SaveChangesAsync();
+
+        var island = new Island
+        {
+            Name = "Shells Town", Slug = "shells-town", Description = "...",
+            ModelUrl = "", ThumbnailUrl = "/shells-town.png", Scale = 1, IsActive = true
+        };
+        context.Islands.Add(island);
+        await context.SaveChangesAsync();
+
+        context.ArcIslands.Add(new ArcIsland { ArcId = arcs[0].Id, IslandId = island.Id, Order = 1 });
+        await context.SaveChangesAsync();
+
+        var faction = new Faction { Name = "Straw Hat Pirates", Slug = "straw-hat-pirates" };
+        context.Factions.Add(faction);
+        await context.SaveChangesAsync();
+
+        var character = new Character { Name = "Roronoa Zoro", Slug = "roronoa-zoro" };
+        context.Characters.Add(character);
+        await context.SaveChangesAsync();
+
+        context.CharacterVersions.Add(new CharacterVersion
+        {
+            CharacterId = character.Id, ArcId = arcs[0].Id, Alias = "Zoro", Epithet = "Pirate Hunter",
+            Bounty = 60_000_000, Status = CharacterStatus.Alive, FactionId = faction.Id,
+            ImageUrl = "/zoro.png", Description = "..."
+        });
+        await context.SaveChangesAsync();
+
+        var service = new WikiService(context, new CharacterVersionService(context));
+
+        return (service, arcs);
+    }
+
+    [Fact]
+    public async Task GetArcDetailsBySlug_ReturnsItsIslandsAndIntroducedCharacters()
+    {
+        var (service, arcs) = await SeedArcSagaAsync();
+
+        var result = await service.GetArcDetailsBySlugAsync("romance-dawn", arcs[0].Id);
+
+        Assert.Equal("Romance Dawn", result.Name);
+        Assert.Equal("East Blue", result.SagaName);
+        Assert.Equal(["Shells Town"], result.Islands.Select(i => i.Name));
+        Assert.Equal(["Zoro"], result.Characters.Select(c => c.Alias));
+    }
+
+    [Fact]
+    public async Task GetArcDetailsBySlug_UnknownSlug_ThrowsNotFound()
+    {
+        var (service, arcs) = await SeedArcSagaAsync();
+
+        await Assert.ThrowsAsync<NotFoundException>(
+            () => service.GetArcDetailsBySlugAsync("does-not-exist", arcs[0].Id));
+    }
+
+    [Fact]
+    public async Task GetArcDetailsBySlug_ArcAheadOfTheReadersProgress_ThrowsNotFound()
+    {
+        var (service, arcs) = await SeedArcSagaAsync();
+
+        // Loguetown (GlobalOrder 9) hasn't been reached yet at Romance Dawn (GlobalOrder 1).
+        await Assert.ThrowsAsync<NotFoundException>(
+            () => service.GetArcDetailsBySlugAsync("loguetown", arcs[0].Id));
+    }
+
+    [Fact]
+    public async Task GetSagaDetailsBySlug_OnlyListsArcsTheReaderHasReached()
+    {
+        var (service, arcs) = await SeedArcSagaAsync();
+
+        var result = await service.GetSagaDetailsBySlugAsync("east-blue", arcs[1].Id);
+
+        Assert.Equal(["Romance Dawn", "Syrup Village"], result.Arcs.Select(a => a.Name));
+    }
+
+    [Fact]
+    public async Task GetSagaDetailsBySlug_UnknownSlug_ThrowsNotFound()
+    {
+        var (service, arcs) = await SeedArcSagaAsync();
+
+        await Assert.ThrowsAsync<NotFoundException>(
+            () => service.GetSagaDetailsBySlugAsync("does-not-exist", arcs[0].Id));
     }
 }

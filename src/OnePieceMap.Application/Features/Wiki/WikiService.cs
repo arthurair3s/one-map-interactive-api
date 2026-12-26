@@ -15,7 +15,7 @@ public class WikiService(AppDbContext context, CharacterVersionService character
         var sagas = await context.Sagas.OrderBy(s => s.Order).ToListAsync();
 
         return sagas.Select(s => new WikiSagaDto(
-            s.Id, LocaleResolver.Resolve(s.Name, s.Translations, locale, t => t.Name), s.Order));
+            s.Id, LocaleResolver.Resolve(s.Name, s.Translations, locale, t => t.Name), s.Slug, s.Order));
     }
 
     public async Task<IEnumerable<WikiArcDto>> GetArcsAsync(int? sagaId, string? locale = null)
@@ -32,7 +32,7 @@ public class WikiService(AppDbContext context, CharacterVersionService character
         var arcs = await query.OrderBy(a => a.GlobalOrder).ToListAsync();
 
         return arcs.Select(a => new WikiArcDto(
-            a.Id, LocaleResolver.Resolve(a.Name, a.Translations, locale, t => t.Name), a.Order, a.GlobalOrder));
+            a.Id, LocaleResolver.Resolve(a.Name, a.Translations, locale, t => t.Name), a.Slug, a.Order, a.GlobalOrder));
     }
 
     // RN11: the map loads every island ever revealed in one shot (no arcId filter), each
@@ -195,6 +195,82 @@ public class WikiService(AppDbContext context, CharacterVersionService character
         var characterName = LocaleResolver.Resolve(character.Name, character.Translations, locale, t => t.Name);
 
         return new CharacterDetailsDto(character.Id, characterName, character.Slug, versionDtos);
+    }
+
+    // Slug variant for GET /wiki/arcs/{slug}/details: same public/readable-URL reasoning
+    // as GetIslandDetailsBySlugAsync/GetCharacterDetailsBySlugAsync.
+    public async Task<ArcDetailsDto> GetArcDetailsBySlugAsync(string slug, int arcId, string? locale = null)
+    {
+        var arc = await context.Arcs.Include(a => a.Saga).FirstOrDefaultAsync(a => a.Slug == slug)
+            ?? throw new NotFoundException($"Arc '{slug}' not found.");
+
+        var activeArc = await context.Arcs.FirstOrDefaultAsync(a => a.Id == arcId)
+            ?? throw new NotFoundException($"Arc {arcId} not found.");
+
+        // RN09, applied to the arc's own identity rather than a child collection: an arc
+        // further along than the reader has reached doesn't exist for them yet — the same
+        // 404 as a genuinely missing slug, so nothing about a future arc (not even that
+        // this page exists) leaks.
+        if (arc.GlobalOrder > activeArc.GlobalOrder)
+        {
+            throw new NotFoundException($"Arc '{slug}' not found.");
+        }
+
+        var arcName = LocaleResolver.Resolve(arc.Name, arc.Translations, locale, t => t.Name);
+        var sagaName = LocaleResolver.Resolve(arc.Saga.Name, arc.Saga.Translations, locale, t => t.Name);
+
+        var islands = await context.ArcIslands
+            .Include(ai => ai.Island)
+            .Where(ai => ai.ArcId == arc.Id)
+            .OrderBy(ai => ai.Order)
+            .Select(ai => ai.Island)
+            .ToListAsync();
+
+        var islandSummaries = islands.Select(i => new ArcIslandSummaryDto(
+            i.Id, i.Slug, LocaleResolver.Resolve(i.Name, i.Translations, locale, t => t.Name), i.ThumbnailUrl));
+
+        // Versions introduced/updated in this specific arc (CharacterVersion.ArcId == arc.Id)
+        // — not CharacterVersionService's "effective as of an arc" resolution (RN05), which
+        // answers a different question (which version is current), not "who's new here".
+        var versions = await context.CharacterVersions
+            .Include(cv => cv.Character)
+            .Include(cv => cv.Faction)
+            .Where(cv => cv.ArcId == arc.Id)
+            .ToListAsync();
+
+        var characters = versions.Select(v => new CharacterAppearanceDto(
+            v.CharacterId, v.Character.Slug,
+            LocaleResolver.Resolve(v.Character.Name, v.Character.Translations, locale, t => t.Name),
+            LocaleResolver.Resolve(v.Alias, v.Translations, locale, t => t.Alias),
+            LocaleResolver.Resolve(v.Epithet, v.Translations, locale, t => t.Epithet),
+            v.Bounty, v.Status.ToString(),
+            LocaleResolver.Resolve(v.Faction.Name, v.Faction.Translations, locale, t => t.Name),
+            v.ImageUrl));
+
+        return new ArcDetailsDto(arc.Id, arcName, arc.Slug, arc.SagaId, sagaName, islandSummaries, characters);
+    }
+
+    // Slug variant for GET /wiki/sagas/{slug}/details: same public/readable-URL reasoning
+    // as GetIslandDetailsBySlugAsync/GetCharacterDetailsBySlugAsync.
+    public async Task<SagaDetailsDto> GetSagaDetailsBySlugAsync(string slug, int arcId, string? locale = null)
+    {
+        var saga = await context.Sagas.Include(s => s.Arcs).FirstOrDefaultAsync(s => s.Slug == slug)
+            ?? throw new NotFoundException($"Saga '{slug}' not found.");
+
+        var activeArc = await context.Arcs.FirstOrDefaultAsync(a => a.Id == arcId)
+            ?? throw new NotFoundException($"Arc {arcId} not found.");
+
+        var sagaName = LocaleResolver.Resolve(saga.Name, saga.Translations, locale, t => t.Name);
+
+        // RN09: only arcs the reader has already reached — same accumulation rule as
+        // everywhere else, applied here to which of the saga's arcs are visible.
+        var arcSummaries = saga.Arcs
+            .Where(a => a.GlobalOrder <= activeArc.GlobalOrder)
+            .OrderBy(a => a.GlobalOrder)
+            .Select(a => new SagaArcSummaryDto(
+                a.Id, a.Slug, LocaleResolver.Resolve(a.Name, a.Translations, locale, t => t.Name), a.GlobalOrder));
+
+        return new SagaDetailsDto(saga.Id, sagaName, saga.Slug, arcSummaries);
     }
 
     private async Task EnsureArcExistsAsync(int arcId)

@@ -12,11 +12,11 @@ public class SagaServiceTests
     {
         var context = TestDbContextFactory.Create();
 
-        var saga = new Saga { Name = "East Blue", Order = 1 };
+        var saga = new Saga { Name = "East Blue", Slug = "east-blue", Order = 1 };
         context.Sagas.Add(saga);
         await context.SaveChangesAsync();
 
-        context.Arcs.Add(new Arc { SagaId = saga.Id, Name = "Romance Dawn", Order = 1, GlobalOrder = 1 });
+        context.Arcs.Add(new Arc { SagaId = saga.Id, Name = "Romance Dawn", Slug = "romance-dawn", Order = 1, GlobalOrder = 1 });
         await context.SaveChangesAsync();
 
         var service = new SagaService(context);
@@ -29,7 +29,7 @@ public class SagaServiceTests
     {
         var context = TestDbContextFactory.Create();
 
-        var saga = new Saga { Name = "East Blue", Order = 1 };
+        var saga = new Saga { Name = "East Blue", Slug = "east-blue", Order = 1 };
         context.Sagas.Add(saga);
         await context.SaveChangesAsync();
 

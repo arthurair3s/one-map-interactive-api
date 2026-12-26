@@ -42,12 +42,19 @@ namespace OnePieceMap.Infrastructure.Migrations
                     b.Property<int>("SagaId")
                         .HasColumnType("integer");
 
+                    b.Property<string>("Slug")
+                        .IsRequired()
+                        .HasColumnType("text");
+
                     b.Property<string>("Translations")
                         .HasColumnType("jsonb");
 
                     b.HasKey("Id");
 
                     b.HasIndex("GlobalOrder")
+                        .IsUnique();
+
+                    b.HasIndex("Slug")
                         .IsUnique();
 
                     b.HasIndex("SagaId", "Order")
@@ -323,6 +330,10 @@ namespace OnePieceMap.Infrastructure.Migrations
                     b.Property<int>("Order")
                         .HasColumnType("integer");
 
+                    b.Property<string>("Slug")
+                        .IsRequired()
+                        .HasColumnType("text");
+
                     b.Property<string>("Translations")
                         .HasColumnType("jsonb");
 
@@ -332,6 +343,9 @@ namespace OnePieceMap.Infrastructure.Migrations
                         .IsUnique();
 
                     b.HasIndex("Order")
+                        .IsUnique();
+
+                    b.HasIndex("Slug")
                         .IsUnique();
 
                     b.ToTable("Sagas");

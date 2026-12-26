@@ -33,12 +33,13 @@ public class ArcService(AppDbContext context)
     public async Task<ArcDto> CreateAsync(CreateArcDto dto)
     {
         await EnsureSagaExistsAsync(dto.SagaId);
-        await EnsureUniqueAsync(dto.SagaId, dto.Order, dto.GlobalOrder, excludingId: null);
+        await EnsureUniqueAsync(dto.SagaId, dto.Order, dto.GlobalOrder, dto.Slug, excludingId: null);
 
         var arc = new Arc
         {
             SagaId = dto.SagaId,
             Name = dto.Name,
+            Slug = dto.Slug,
             Order = dto.Order,
             GlobalOrder = dto.GlobalOrder,
             Translations = dto.Translations
@@ -55,10 +56,11 @@ public class ArcService(AppDbContext context)
             ?? throw new NotFoundException($"Arc {id} not found.");
 
         await EnsureSagaExistsAsync(dto.SagaId);
-        await EnsureUniqueAsync(dto.SagaId, dto.Order, dto.GlobalOrder, excludingId: id);
+        await EnsureUniqueAsync(dto.SagaId, dto.Order, dto.GlobalOrder, dto.Slug, excludingId: id);
 
         arc.SagaId = dto.SagaId;
         arc.Name = dto.Name;
+        arc.Slug = dto.Slug;
         arc.Order = dto.Order;
         arc.GlobalOrder = dto.GlobalOrder;
         arc.Translations = dto.Translations;
@@ -98,21 +100,23 @@ public class ArcService(AppDbContext context)
         }
     }
 
-    // RN02: unique Order within the saga; GlobalOrder unique across all sagas.
-    private async Task EnsureUniqueAsync(int sagaId, int order, int globalOrder, int? excludingId)
+    // RN02: unique Order within the saga; GlobalOrder unique across all sagas; Slug unique across all arcs.
+    private async Task EnsureUniqueAsync(int sagaId, int order, int globalOrder, string slug, int? excludingId)
     {
         var conflict = await context.Arcs
             .Where(a => excludingId == null || a.Id != excludingId)
-            .Where(a => (a.SagaId == sagaId && a.Order == order) || a.GlobalOrder == globalOrder)
+            .Where(a => (a.SagaId == sagaId && a.Order == order) || a.GlobalOrder == globalOrder || a.Slug == slug)
             .FirstOrDefaultAsync();
 
         if (conflict is not null)
         {
-            var field = conflict.SagaId == sagaId && conflict.Order == order ? "Order (within this saga)" : "GlobalOrder";
+            var field = conflict.SagaId == sagaId && conflict.Order == order
+                ? "Order (within this saga)"
+                : conflict.GlobalOrder == globalOrder ? "GlobalOrder" : $"slug '{slug}'";
             throw new ConflictException($"Another arc already uses this {field}.");
         }
     }
 
     private static ArcDto ToDto(Arc a, string? locale = null) => new(
-        a.Id, a.SagaId, LocaleResolver.Resolve(a.Name, a.Translations, locale, t => t.Name), a.Order, a.GlobalOrder);
+        a.Id, a.SagaId, LocaleResolver.Resolve(a.Name, a.Translations, locale, t => t.Name), a.Slug, a.Order, a.GlobalOrder);
 }

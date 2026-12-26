@@ -33,9 +33,9 @@ public class SagaService(AppDbContext context)
 
     public async Task<SagaDto> CreateAsync(CreateSagaDto dto)
     {
-        await EnsureUniqueAsync(dto.Name, dto.Order, excludingId: null);
+        await EnsureUniqueAsync(dto.Name, dto.Order, dto.Slug, excludingId: null);
 
-        var saga = new Saga { Name = dto.Name, Order = dto.Order, Translations = dto.Translations };
+        var saga = new Saga { Name = dto.Name, Slug = dto.Slug, Order = dto.Order, Translations = dto.Translations };
         context.Sagas.Add(saga);
         await context.SaveChangesAsync();
 
@@ -47,9 +47,10 @@ public class SagaService(AppDbContext context)
         var saga = await context.Sagas.FindAsync(id)
             ?? throw new NotFoundException($"Saga {id} not found.");
 
-        await EnsureUniqueAsync(dto.Name, dto.Order, excludingId: id);
+        await EnsureUniqueAsync(dto.Name, dto.Order, dto.Slug, excludingId: id);
 
         saga.Name = dto.Name;
+        saga.Slug = dto.Slug;
         saga.Order = dto.Order;
         saga.Translations = dto.Translations;
         await context.SaveChangesAsync();
@@ -73,20 +74,20 @@ public class SagaService(AppDbContext context)
         await context.SaveChangesAsync();
     }
 
-    private async Task EnsureUniqueAsync(string name, int order, int? excludingId)
+    private async Task EnsureUniqueAsync(string name, int order, string slug, int? excludingId)
     {
         var conflict = await context.Sagas
             .Where(s => excludingId == null || s.Id != excludingId)
-            .Where(s => s.Name == name || s.Order == order)
+            .Where(s => s.Name == name || s.Order == order || s.Slug == slug)
             .FirstOrDefaultAsync();
 
         if (conflict is not null)
         {
-            var field = conflict.Name == name ? "Name" : "Order";
+            var field = conflict.Name == name ? "Name" : conflict.Order == order ? "Order" : $"slug '{slug}'";
             throw new ConflictException($"Another saga already uses this {field}.");
         }
     }
 
     private static SagaDto ToDto(Saga s, string? locale = null) => new(
-        s.Id, LocaleResolver.Resolve(s.Name, s.Translations, locale, t => t.Name), s.Order);
+        s.Id, LocaleResolver.Resolve(s.Name, s.Translations, locale, t => t.Name), s.Slug, s.Order);
 }

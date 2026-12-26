@@ -70,7 +70,7 @@ public class SeedRunner(AppDbContext context)
     // FactionId reach into the global rosters loaded once in RunAsync.
     private async Task SeedSagaAsync(SeedSagaFile data, Dictionary<int, Character> characters, Dictionary<int, Faction> factions)
     {
-        var saga = new Saga { Name = data.Saga.Name, Order = data.Saga.Order, Translations = data.Saga.Translations };
+        var saga = new Saga { Name = data.Saga.Name, Slug = data.Saga.Slug, Order = data.Saga.Order, Translations = data.Saga.Translations };
         context.Sagas.Add(saga);
         await context.SaveChangesAsync();
 
@@ -78,6 +78,7 @@ public class SeedRunner(AppDbContext context)
         {
             SagaId = saga.Id,
             Name = a.Name,
+            Slug = a.Slug,
             Order = a.Order,
             GlobalOrder = a.GlobalOrder,
             Translations = a.Translations

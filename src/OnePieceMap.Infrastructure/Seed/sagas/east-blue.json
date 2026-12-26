@@ -1,7 +1,7 @@
 {
-  "saga": { "id": 1, "name": "East Blue", "order": 1 },
+  "saga": { "id": 1, "name": "East Blue", "slug": "east-blue", "order": 1 },
   "arcs": [
-    { "id": 1, "name": "Romance Dawn", "order": 1, "globalOrder": 1 }
+    { "id": 1, "name": "Romance Dawn", "slug": "romance-dawn", "order": 1, "globalOrder": 1 }
   ],
   "islands": [
     {

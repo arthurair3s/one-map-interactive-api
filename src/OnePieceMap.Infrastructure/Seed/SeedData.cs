@@ -24,11 +24,11 @@ internal record SeedSagaFile(
     List<SeedEvent> Events,
     List<SeedEventParticipant> EventParticipants);
 
-internal record SeedSaga(int Id, string Name, int Order, Dictionary<string, SagaTranslation>? Translations = null);
+internal record SeedSaga(int Id, string Name, string Slug, int Order, Dictionary<string, SagaTranslation>? Translations = null);
 
 // No SagaId: exactly one saga per file, so the arc's saga is always "this file's saga" —
 // carrying a redundant reference would only be one more way for the data to disagree with itself.
-internal record SeedArc(int Id, string Name, int Order, int GlobalOrder, Dictionary<string, ArcTranslation>? Translations = null);
+internal record SeedArc(int Id, string Name, string Slug, int Order, int GlobalOrder, Dictionary<string, ArcTranslation>? Translations = null);
 
 internal record SeedIsland(
     int Id, string Name, string Slug, string Description,

@@ -13,13 +13,13 @@ public class CharacterVersionServiceTests
     {
         var context = TestDbContextFactory.Create();
 
-        var saga = new Saga { Name = "East Blue", Order = 1 };
+        var saga = new Saga { Name = "East Blue", Slug = "east-blue", Order = 1 };
         context.Sagas.Add(saga);
         await context.SaveChangesAsync();
 
-        var romanceDawn = new Arc { SagaId = saga.Id, Name = "Romance Dawn", Order = 1, GlobalOrder = 1 };
-        var orangeTown = new Arc { SagaId = saga.Id, Name = "Orange Town", Order = 2, GlobalOrder = 2 };
-        var syrupVillage = new Arc { SagaId = saga.Id, Name = "Syrup Village", Order = 3, GlobalOrder = 3 };
+        var romanceDawn = new Arc { SagaId = saga.Id, Name = "Romance Dawn", Slug = "romance-dawn", Order = 1, GlobalOrder = 1 };
+        var orangeTown = new Arc { SagaId = saga.Id, Name = "Orange Town", Slug = "orange-town", Order = 2, GlobalOrder = 2 };
+        var syrupVillage = new Arc { SagaId = saga.Id, Name = "Syrup Village", Slug = "syrup-village", Order = 3, GlobalOrder = 3 };
         context.Arcs.AddRange(romanceDawn, orangeTown, syrupVillage);
         await context.SaveChangesAsync();
 
@@ -85,12 +85,12 @@ public class CharacterVersionServiceTests
     {
         var context = TestDbContextFactory.Create();
 
-        var saga = new Saga { Name = "East Blue", Order = 1 };
+        var saga = new Saga { Name = "East Blue", Slug = "east-blue", Order = 1 };
         context.Sagas.Add(saga);
         await context.SaveChangesAsync();
 
-        var romanceDawn = new Arc { SagaId = saga.Id, Name = "Romance Dawn", Order = 1, GlobalOrder = 1 };
-        var arlongPark = new Arc { SagaId = saga.Id, Name = "Arlong Park", Order = 5, GlobalOrder = 5 };
+        var romanceDawn = new Arc { SagaId = saga.Id, Name = "Romance Dawn", Slug = "romance-dawn", Order = 1, GlobalOrder = 1 };
+        var arlongPark = new Arc { SagaId = saga.Id, Name = "Arlong Park", Slug = "arlong-park", Order = 5, GlobalOrder = 5 };
         context.Arcs.AddRange(romanceDawn, arlongPark);
         await context.SaveChangesAsync();
 

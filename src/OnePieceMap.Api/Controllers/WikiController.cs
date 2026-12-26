@@ -71,4 +71,34 @@ public class WikiController(WikiService service) : ControllerBase
 
         return Ok(await service.GetCharacterDetailsBySlugAsync(slug, arcId!.Value, locale));
     }
+
+    /// <summary>Arc details addressed by slug: its saga, the islands visited, and the characters introduced/updated in it. An arc further along than <c>arcId</c> has reached returns 404, same as a missing slug. RN08, RN09, RN12.</summary>
+    [HttpGet("arcs/{slug}/details")]
+    [ProducesResponseType(typeof(ArcDetailsDto), StatusCodes.Status200OK)]
+    [ProducesResponseType(StatusCodes.Status400BadRequest)]
+    [ProducesResponseType(StatusCodes.Status404NotFound)]
+    public async Task<ActionResult<ArcDetailsDto>> GetArcDetailsBySlug(string slug, [FromQuery] int? arcId, [FromQuery] string? locale = null)
+    {
+        if (this.RequireQueryParam(arcId, nameof(arcId)) is { } invalid)
+        {
+            return invalid;
+        }
+
+        return Ok(await service.GetArcDetailsBySlugAsync(slug, arcId!.Value, locale));
+    }
+
+    /// <summary>Saga details addressed by slug: its arcs, filtered to only the ones the reader has already reached (Arc.GlobalOrder &lt;= arcId). RN08, RN09, RN12.</summary>
+    [HttpGet("sagas/{slug}/details")]
+    [ProducesResponseType(typeof(SagaDetailsDto), StatusCodes.Status200OK)]
+    [ProducesResponseType(StatusCodes.Status400BadRequest)]
+    [ProducesResponseType(StatusCodes.Status404NotFound)]
+    public async Task<ActionResult<SagaDetailsDto>> GetSagaDetailsBySlug(string slug, [FromQuery] int? arcId, [FromQuery] string? locale = null)
+    {
+        if (this.RequireQueryParam(arcId, nameof(arcId)) is { } invalid)
+        {
+            return invalid;
+        }
+
+        return Ok(await service.GetSagaDetailsBySlugAsync(slug, arcId!.Value, locale));
+    }
 }
