@@ -98,7 +98,7 @@
     {
       "id": 7, "name": "Baratie", "slug": "baratie",
       "description": "A restaurant that sails the East Blue, built in the shape of a fish, with the head at the bow and the tail at the stern. Its owner is Zeff, once a pirate captain, and his cooks fight as well as they cook. Anyone who is hungry can eat here, whatever side of the law they are on. When customers cross the line, a wooden deck rises around the ship and becomes an arena.",
-      "coordinateX": -1080.7, "coordinateY": 0, "coordinateZ": 704,
+      "coordinateX": -1081.3, "coordinateY": 0, "coordinateZ": 704,
       "rotationY": 0, "scale": 0.427,
       "modelUrl": "/models/baratie.glb", "thumbnailUrl": "/thumbs/baratie.png",
       "isActive": true,
