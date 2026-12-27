@@ -39,6 +39,11 @@
     { "id": 37, "name": "Bell-mère", "slug": "bell-mere" },
     { "id": 38, "name": "Nojiko", "slug": "nojiko" },
     { "id": 39, "name": "Genzo", "slug": "genzo" },
-    { "id": 40, "name": "Nezumi", "slug": "nezumi" }
+    { "id": 40, "name": "Nezumi", "slug": "nezumi" },
+    { "id": 41, "name": "Gold Roger", "slug": "gold-roger" },
+    { "id": 42, "name": "Smoker", "slug": "smoker" },
+    { "id": 43, "name": "Tashigi", "slug": "tashigi" },
+    { "id": 44, "name": "Ipponmatsu", "slug": "ipponmatsu" },
+    { "id": 45, "name": "Dragon", "slug": "dragon" }
   ]
 }

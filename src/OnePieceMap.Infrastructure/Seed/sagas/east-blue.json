@@ -7,7 +7,8 @@
     { "id": 3, "name": "Syrup Village", "slug": "syrup-village", "order": 3, "globalOrder": 3,
       "translations": { "pt": { "name": "Vila Syrup (Syrup Village)" } } },
     { "id": 4, "name": "Baratie", "slug": "baratie", "order": 4, "globalOrder": 4 },
-    { "id": 5, "name": "Arlong Park", "slug": "arlong-park", "order": 5, "globalOrder": 5 }
+    { "id": 5, "name": "Arlong Park", "slug": "arlong-park", "order": 5, "globalOrder": 5 },
+    { "id": 6, "name": "Loguetown", "slug": "loguetown", "order": 6, "globalOrder": 6 }
   ],
   "islands": [
     {
@@ -135,6 +136,20 @@
           "description": "Uma torre de cinco andares atrás de uma muralha de pedra, com uma piscina que se abre para o mar. Arlong a construiu com o dinheiro que tira das vinte cidades e vilas que domina, e é daqui que planeja conquistar todo o East Blue. No último andar há uma sala cheia de cartas náuticas. Todas foram desenhadas por Nami."
         }
       }
+    },
+    {
+      "id": 10, "name": "Loguetown", "slug": "loguetown",
+      "description": "The last stop in the East Blue before the Grand Line, on the Polestar Islands. People call it the town of the beginning and the end: Gold Roger, the King of the Pirates, was born here and was executed in its main square. The platform where he died still stands, and pirates come to see it before they set out. Lately, none of them has managed to leave, because the Marine in charge of the town does not let any get away.",
+      "coordinateX": -2658.1, "coordinateY": 0, "coordinateZ": 840.3,
+      "rotationY": 0, "scale": 1.913,
+      "modelUrl": "/models/loguetown.glb", "thumbnailUrl": "/thumbs/loguetown.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Loguetown",
+          "description": "A última parada do East Blue antes da Grand Line, nas Ilhas Polestar. É chamada de cidade do começo e do fim: Gold Roger, o Rei dos Piratas, nasceu aqui e foi executado na praça principal. A plataforma onde ele morreu continua de pé, e os piratas vêm vê-la antes de partir. Nos últimos tempos, nenhum conseguiu ir embora, porque o marinheiro que comanda a cidade não deixa ninguém escapar."
+        }
+      }
     }
   ],
   "arcIslands": [
@@ -146,7 +161,8 @@
     { "id": 6, "arcId": 3, "islandId": 6, "order": 2 },
     { "id": 7, "arcId": 4, "islandId": 7, "order": 1 },
     { "id": 8, "arcId": 5, "islandId": 8, "order": 1 },
-    { "id": 9, "arcId": 5, "islandId": 9, "order": 2 }
+    { "id": 9, "arcId": 5, "islandId": 9, "order": 2 },
+    { "id": 10, "arcId": 6, "islandId": 10, "order": 1 }
   ],
   "characterVersions": [
     {
@@ -638,6 +654,114 @@
         "pt": {
           "alias": "Nezumi", "epithet": "",
           "description": "Um capitão da Marinha com bigodes de rato e um preço à altura. Recebe dinheiro de Arlong para que o sofrimento das ilhas não apareça em nenhum relatório."
+        }
+      }
+    },
+    {
+      "id": 42, "characterId": 41, "arcId": 6,
+      "alias": "Gold Roger", "epithet": "King of the Pirates", "bounty": null, "status": "Deceased",
+      "factionId": 11, "imageUrl": "/portraits/gold-roger-1.png",
+      "description": "The only man ever called King of the Pirates. He had everything the world could offer: wealth, fame and power. He was born in Loguetown and was executed there, twenty-two years before Luffy's visit, with a smile on his face. His last words sent people all over the world out to sea.",
+      "translations": {
+        "pt": {
+          "alias": "Gold Roger", "epithet": "Rei dos Piratas",
+          "description": "O único homem que já foi chamado de Rei dos Piratas. Teve tudo o que o mundo podia oferecer: riqueza, fama e poder. Nasceu em Loguetown e foi executado lá, vinte e dois anos antes da visita de Luffy, com um sorriso no rosto. Suas últimas palavras levaram gente do mundo inteiro para o mar."
+        }
+      }
+    },
+    {
+      "id": 43, "characterId": 1, "arcId": 6,
+      "alias": "Luffy", "epithet": "Straw Hat", "bounty": 30000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/luffy-2.png",
+      "description": "After defeating Buggy, Krieg and Arlong, he gets his first bounty: thirty million berries, the highest in the East Blue. He could not be happier about it. In Loguetown he climbs the platform where the King of the Pirates died, only to see what Roger saw, and nearly dies there too. He smiles when he thinks it is over.",
+      "translations": {
+        "pt": {
+          "alias": "Luffy", "epithet": "Chapéu de Palha",
+          "description": "Depois de derrotar Buggy, Krieg e Arlong, recebe a sua primeira recompensa: trinta milhões de berries, a maior do East Blue. Não poderia estar mais feliz. Em Loguetown, sobe na plataforma onde o Rei dos Piratas morreu, só para ver o que Roger viu, e quase morre ali também. Quando acha que é o fim, sorri."
+        }
+      }
+    },
+    {
+      "id": 44, "characterId": 4, "arcId": 6,
+      "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/zoro-2.png",
+      "description": "Mihawk left him with a single sword, the one that belonged to Kuina, his childhood friend. In Loguetown he goes back to fighting with three. One of the new blades is said to be cursed, so he bets his own arm against the curse and wins.",
+      "translations": {
+        "pt": {
+          "alias": "Roronoa Zoro", "epithet": "Caçador de Piratas",
+          "description": "Mihawk o deixou com uma única espada, a que era de Kuina, sua amiga de infância. Em Loguetown, volta a lutar com três. Dizem que uma das lâminas novas é amaldiçoada, então ele aposta o próprio braço contra a maldição e ganha."
+        }
+      }
+    },
+    {
+      "id": 45, "characterId": 42, "arcId": 6,
+      "alias": "Smoker", "epithet": "White Hunter", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "/portraits/smoker-1.png",
+      "description": "The Marine captain in charge of Loguetown. He smokes two cigars at once, does not care much for orders and has never let a pirate leave his town. The Smoke-Smoke Fruit (Moku Moku no Mi) turns his body into smoke: punches and blades go right through him, while he can grab whoever he wants.",
+      "translations": {
+        "pt": {
+          "alias": "Smoker", "epithet": "Caçador Branco",
+          "description": "O capitão da Marinha que comanda Loguetown. Fuma dois charutos ao mesmo tempo, não liga muito para ordens e nunca deixou um pirata sair da sua cidade. A Fruta Moku Moku (Smoke-Smoke Fruit) transforma o corpo dele em fumaça: socos e lâminas o atravessam, enquanto ele agarra quem quiser."
+        }
+      }
+    },
+    {
+      "id": 46, "characterId": 43, "arcId": 6,
+      "alias": "Tashigi", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "/portraits/tashigi-1.png",
+      "description": "A Marine swordswoman who works under Smoker. She is clumsy, can hardly see without her glasses and knows the great swords of the world by heart. It bothers her that so many of them are in the hands of criminals, and she means to recover them. She looks exactly like Kuina, and Zoro cannot get used to it.",
+      "translations": {
+        "pt": {
+          "alias": "Tashigi", "epithet": "",
+          "description": "Uma espadachim da Marinha que trabalha para Smoker. É desastrada, mal enxerga sem os óculos e conhece de cor as grandes espadas do mundo. Não se conforma que tantas estejam nas mãos de criminosos e quer recuperá-las. É idêntica a Kuina, e Zoro não consegue se acostumar com isso."
+        }
+      }
+    },
+    {
+      "id": 47, "characterId": 44, "arcId": 6,
+      "alias": "Ipponmatsu", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/ipponmatsu-1.png",
+      "description": "The owner of an old arms shop in Loguetown. He tries to buy Zoro's sword for far less than it is worth, but he knows courage when he sees it.",
+      "translations": {
+        "pt": {
+          "alias": "Ipponmatsu", "epithet": "",
+          "description": "O dono de uma antiga loja de armas de Loguetown. Tenta comprar a espada de Zoro por muito menos do que ela vale, mas reconhece coragem quando vê."
+        }
+      }
+    },
+    {
+      "id": 48, "characterId": 3, "arcId": 6,
+      "alias": "Alvida", "epithet": "Iron Mace", "bounty": 5000000, "status": "Alive",
+      "factionId": 2, "imageUrl": "/portraits/alvida-2.png",
+      "description": "Nobody recognizes her anymore. The Smooth-Smooth Fruit (Sube Sube no Mi) made her slim and her skin so slippery that no blow can land on it. She was looking for Luffy, the only man who ever hit her, when she met Buggy, and the two joined forces.",
+      "translations": {
+        "pt": {
+          "alias": "Alvida", "epithet": "Maça de Ferro",
+          "description": "Ninguém mais a reconhece. A Fruta Sube Sube (Smooth-Smooth Fruit) a deixou esbelta e com a pele tão lisa que nenhum golpe a acerta. Procurava Luffy, o único homem que já bateu nela, quando encontrou Buggy, e os dois se uniram."
+        }
+      }
+    },
+    {
+      "id": 49, "characterId": 11, "arcId": 6,
+      "alias": "Buggy", "epithet": "the Clown", "bounty": 15000000, "status": "Alive",
+      "factionId": 6, "imageUrl": "/portraits/buggy-2.png",
+      "description": "Luffy sent him flying without most of his body, and he had to make a long journey, tiny and alone, to put himself back together. He holds Luffy responsible for every minute of it. In Loguetown he plans a flashy revenge: a public execution on the same platform where Gold Roger died.",
+      "translations": {
+        "pt": {
+          "alias": "Buggy", "epithet": "o Palhaço",
+          "description": "Luffy o mandou pelos ares sem a maior parte do corpo, e ele precisou fazer uma longa viagem, minúsculo e sozinho, até se recompor. Culpa Luffy por cada minuto dela. Em Loguetown, prepara uma vingança espalhafatosa: uma execução pública na mesma plataforma onde Gold Roger morreu."
+        }
+      }
+    },
+    {
+      "id": 50, "characterId": 45, "arcId": 6,
+      "alias": "Dragon", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/dragon-1.png",
+      "description": "A hooded man who walks through the storm in Loguetown. Smoker knows his name and is alarmed to see him. He stops the captain with one hand, says that the world is waiting for an answer, and helps Luffy get away. He does not explain why.",
+      "translations": {
+        "pt": {
+          "alias": "Dragon", "epithet": "",
+          "description": "Um homem encapuzado que caminha pela tempestade em Loguetown. Smoker sabe o nome dele e se assusta ao vê-lo. Com uma só mão, detém o capitão, diz que o mundo está esperando uma resposta e ajuda Luffy a escapar. Não explica por quê."
         }
       }
     }
@@ -1346,6 +1470,116 @@
           "description": "Nezumi aparece para ficar com o tesouro de Arlong e com o mérito pela derrota dele. Zoro e os outros lhe dão a recepção que ele merece. Nami dá o último golpe e ordena que devolva o dinheiro que levou. Ele foge jurando que a tripulação vai se arrepender e a denuncia ao quartel-general da Marinha."
         }
       }
+    },
+    {
+      "id": 65, "arcIslandId": 10, "order": 1, "type": "Lore",
+      "title": "The Execution of Gold Roger",
+      "description": "Twenty-two years earlier, the King of the Pirates climbs the platform in the main square of the town where he was born. With a smile, he tells the crowd that he left his whole treasure in one place, and that whoever wants it can go and look for it. He dies moments later, and the age of pirates begins.",
+      "translations": {
+        "pt": {
+          "title": "A Execução de Gold Roger",
+          "description": "Vinte e dois anos antes, o Rei dos Piratas sobe na plataforma da praça principal, na cidade onde nasceu. Sorrindo, diz à multidão que deixou todo o seu tesouro em um só lugar, e que quem quiser pode ir procurar. Morre logo depois, e começa a era dos piratas."
+        }
+      }
+    },
+    {
+      "id": 66, "arcIslandId": 10, "order": 2, "type": "Lore",
+      "title": "Thirty Million Berries",
+      "description": "The newspaper brings Luffy's first wanted poster: thirty million berries, more than anyone else in the East Blue. Luffy celebrates, and Usopp is proud that the back of his own head is in the picture. Nami is the only one worried. Then an island comes into view. Before crossing into the Grand Line, they decide to stop in the town where Roger was born and died.",
+      "translations": {
+        "pt": {
+          "title": "Trinta Milhões de Berries",
+          "description": "O jornal traz o primeiro cartaz de procurado de Luffy: trinta milhões de berries, mais do que qualquer outro no East Blue. Luffy comemora, e Usopp fica orgulhoso porque a sua nuca aparece na foto. Só Nami se preocupa. Então uma ilha surge no horizonte. Antes de entrar na Grand Line, eles decidem parar na cidade onde Roger nasceu e morreu."
+        }
+      }
+    },
+    {
+      "id": 67, "arcIslandId": 10, "order": 3, "type": "Lore",
+      "title": "A Familiar Face",
+      "description": "Two pirates corner a young woman in the street to avenge their captain, and she takes them both down with her sword. Then she trips and loses her glasses. Zoro picks them up for her and freezes: she has the face of Kuina, the friend who died when they were children.",
+      "translations": {
+        "pt": {
+          "title": "Um Rosto Conhecido",
+          "description": "Dois piratas cercam uma jovem na rua para vingar o capitão deles, e ela derruba os dois com a espada. Depois tropeça e perde os óculos. Zoro os pega para ela e congela: a moça tem o rosto de Kuina, a amiga que morreu quando os dois eram crianças."
+        }
+      }
+    },
+    {
+      "id": 68, "arcIslandId": 10, "order": 4, "type": "Lore",
+      "title": "The Cursed Sword",
+      "description": "Zoro has a hundred thousand berries to replace two swords. Ipponmatsu tries to trick him into selling the third, until Tashigi walks in and says what it is worth: Wado Ichimonji is one of the finest blades in the world. In a barrel of cheap swords Zoro picks Sandai Kitetsu, which is said to kill its owners. He throws it into the air and holds out his arm. The blade spins past without cutting him. Ipponmatsu gives it to him for free, along with Yubashiri, the best sword in the shop.",
+      "translations": {
+        "pt": {
+          "title": "A Espada Amaldiçoada",
+          "description": "Zoro tem cem mil berries para repor duas espadas. Ipponmatsu tenta enganá-lo para comprar a terceira, até que Tashigi entra e diz quanto ela vale: a Wado Ichimonji é uma das melhores lâminas do mundo. Num barril de espadas baratas, Zoro escolhe a Sandai Kitetsu, que dizem matar os próprios donos. Ele a joga para o alto e estende o braço. A lâmina gira e passa sem cortá-lo. Ipponmatsu lhe dá a espada de graça, junto com a Yubashiri, a melhor da loja."
+        }
+      }
+    },
+    {
+      "id": 69, "arcIslandId": 10, "order": 5, "type": "Lore",
+      "title": "Two Old Enemies",
+      "description": "Luffy climbs the execution platform to see the view that Roger saw. A beautiful woman says that she has been looking for him, and he has no idea who she is. Buggy has to explain it: she is Alvida. The two have come for revenge. Cabaji locks Luffy's head and hands in a wooden stock, and Buggy announces the show to the whole square.",
+      "translations": {
+        "pt": {
+          "title": "Dois Velhos Inimigos",
+          "description": "Luffy sobe na plataforma de execução para ver a vista que Roger viu. Uma mulher bonita diz que estava à procura dele, e ele não faz ideia de quem seja. Buggy precisa explicar: é Alvida. Os dois vieram se vingar. Cabaji prende a cabeça e as mãos de Luffy numa trava de madeira, e Buggy anuncia o espetáculo para a praça inteira."
+        }
+      }
+    },
+    {
+      "id": 70, "arcIslandId": 10, "order": 6, "type": "Lore",
+      "title": "The Smile on the Platform",
+      "description": "Smoker surrounds the square and waits: let the pirates finish each other off. Luffy shouts to everyone that he is going to be King of the Pirates. Zoro and Sanji fight their way through the crowd, but they are too far away. When the sword comes down, Luffy smiles and says that he is dead. Lightning strikes at that very moment and brings the platform down in flames. Luffy gets up and puts on his hat. Smoker has seen that smile only once before, on Roger's face.",
+      "translations": {
+        "pt": {
+          "title": "O Sorriso na Plataforma",
+          "description": "Smoker cerca a praça e espera: que os piratas acabem uns com os outros. Luffy grita para todos que vai ser o Rei dos Piratas. Zoro e Sanji abrem caminho lutando, mas estão longe demais. Quando a espada desce, Luffy sorri e diz que morreu. Um raio cai nesse exato momento e derruba a plataforma em chamas. Luffy se levanta e põe o chapéu. Smoker só tinha visto aquele sorriso uma vez, no rosto de Roger."
+        }
+      }
+    },
+    {
+      "id": 71, "arcIslandId": 10, "order": 7, "type": "Combat",
+      "title": "Fire in the Rain",
+      "description": "Nami feels a violent storm coming and goes back to the ship with Usopp, to have everything ready for the escape. Mohji and his lion, Richie, got there first, with orders to burn the Going Merry. The rain puts out their fire before it even starts, and Usopp deals with the rest.",
+      "translations": {
+        "pt": {
+          "title": "Fogo na Chuva",
+          "description": "Nami sente que vem uma tempestade violenta e volta para o navio com Usopp, para deixar tudo pronto para a fuga. Mohji e seu leão, Richie, chegaram antes, com ordens de queimar o Going Merry. A chuva apaga o fogo antes mesmo de ele começar, e Usopp cuida do resto."
+        }
+      }
+    },
+    {
+      "id": 72, "arcIslandId": 10, "order": 8, "type": "Combat",
+      "title": "Zoro Against Tashigi",
+      "description": "Tashigi has found out that the man she helped is Roronoa Zoro, and she blocks the street to take Wado Ichimonji from him. He disarms her and refuses to give up the sword or to strike her down. She thinks that he is holding back because she is a woman. He answers that the problem is her face, and runs on.",
+      "translations": {
+        "pt": {
+          "title": "Zoro Contra Tashigi",
+          "description": "Tashigi descobriu que o homem que ajudou é Roronoa Zoro e fecha a rua para tomar dele a Wado Ichimonji. Ele a desarma e se recusa a entregar a espada ou a feri-la. Ela acha que ele se segura por ela ser mulher. Zoro responde que o problema é o rosto dela e segue correndo."
+        }
+      }
+    },
+    {
+      "id": 73, "arcIslandId": 10, "order": 9, "type": "Combat",
+      "title": "Smoke and Wind",
+      "description": "The storm has soaked the Marines' gunpowder, so Smoker goes after the pirates himself. He catches Buggy and Alvida in a net and beats Luffy and Sanji, whose blows pass right through him. He already has Luffy pinned to the ground when a hooded man grabs his weapon. It is Dragon. A sudden gust sweeps the whole town, blows everyone away and opens the road to the port. Buggy and Alvida escape too.",
+      "translations": {
+        "pt": {
+          "title": "Fumaça e Vento",
+          "description": "A tempestade encharcou a pólvora da Marinha, então Smoker vai atrás dos piratas pessoalmente. Prende Buggy e Alvida numa rede e derrota Luffy e Sanji, cujos golpes o atravessam. Já tem Luffy imobilizado no chão quando um homem encapuzado segura a sua arma. É Dragon. Uma rajada repentina varre a cidade, joga todos longe e abre o caminho para o porto. Buggy e Alvida também escapam."
+        }
+      }
+    },
+    {
+      "id": 74, "arcIslandId": 10, "order": 10, "type": "Lore",
+      "title": "Five Dreams",
+      "description": "In the middle of the storm, a lighthouse shows the way to the Grand Line. The five gather around a barrel, and each puts a foot on it and says what they are going after. Sanji: the All Blue. Luffy: to be King of the Pirates. Zoro: to be the greatest swordsman in the world. Nami: to draw a map of the whole world. Usopp: to become a brave warrior of the sea. Behind them, Smoker, Tashigi, Buggy and Alvida have all decided to follow.",
+      "translations": {
+        "pt": {
+          "title": "Cinco Sonhos",
+          "description": "No meio da tempestade, um farol mostra o caminho da Grand Line. Os cinco se reúnem em volta de um barril, e cada um apoia o pé nele e diz o que vai buscar. Sanji: o All Blue. Luffy: ser o Rei dos Piratas. Zoro: ser o maior espadachim do mundo. Nami: desenhar o mapa do mundo inteiro. Usopp: se tornar um bravo guerreiro do mar. Atrás deles, Smoker, Tashigi, Buggy e Alvida decidiram ir também."
+        }
+      }
     }
   ],
   "eventParticipants": [
@@ -1617,6 +1851,43 @@
     { "eventId": 64, "characterVersionId": 41 },
     { "eventId": 64, "characterVersionId": 5 },
     { "eventId": 64, "characterVersionId": 33 },
-    { "eventId": 64, "characterVersionId": 1 }
+    { "eventId": 64, "characterVersionId": 1 },
+    { "eventId": 65, "characterVersionId": 42 },
+    { "eventId": 66, "characterVersionId": 43 },
+    { "eventId": 66, "characterVersionId": 17 },
+    { "eventId": 66, "characterVersionId": 33 },
+    { "eventId": 66, "characterVersionId": 22 },
+    { "eventId": 66, "characterVersionId": 44 },
+    { "eventId": 67, "characterVersionId": 44 },
+    { "eventId": 67, "characterVersionId": 46 },
+    { "eventId": 68, "characterVersionId": 44 },
+    { "eventId": 68, "characterVersionId": 47 },
+    { "eventId": 68, "characterVersionId": 46 },
+    { "eventId": 69, "characterVersionId": 43 },
+    { "eventId": 69, "characterVersionId": 48 },
+    { "eventId": 69, "characterVersionId": 49 },
+    { "eventId": 69, "characterVersionId": 13 },
+    { "eventId": 70, "characterVersionId": 43 },
+    { "eventId": 70, "characterVersionId": 49 },
+    { "eventId": 70, "characterVersionId": 44 },
+    { "eventId": 70, "characterVersionId": 22 },
+    { "eventId": 70, "characterVersionId": 45 },
+    { "eventId": 70, "characterVersionId": 46 },
+    { "eventId": 71, "characterVersionId": 12 },
+    { "eventId": 71, "characterVersionId": 17 },
+    { "eventId": 71, "characterVersionId": 33 },
+    { "eventId": 72, "characterVersionId": 44 },
+    { "eventId": 72, "characterVersionId": 46 },
+    { "eventId": 73, "characterVersionId": 45 },
+    { "eventId": 73, "characterVersionId": 43 },
+    { "eventId": 73, "characterVersionId": 22 },
+    { "eventId": 73, "characterVersionId": 50 },
+    { "eventId": 73, "characterVersionId": 49 },
+    { "eventId": 73, "characterVersionId": 48 },
+    { "eventId": 74, "characterVersionId": 43 },
+    { "eventId": 74, "characterVersionId": 44 },
+    { "eventId": 74, "characterVersionId": 33 },
+    { "eventId": 74, "characterVersionId": 17 },
+    { "eventId": 74, "characterVersionId": 22 }
   ]
 }

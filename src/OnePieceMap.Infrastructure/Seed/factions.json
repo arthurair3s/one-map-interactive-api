@@ -19,6 +19,8 @@
     { "id": 9, "name": "Krieg Pirates", "slug": "krieg-pirates",
       "translations": { "pt": { "name": "Piratas do Krieg" } } },
     { "id": 10, "name": "Arlong Pirates", "slug": "arlong-pirates",
-      "translations": { "pt": { "name": "Piratas do Arlong" } } }
+      "translations": { "pt": { "name": "Piratas do Arlong" } } },
+    { "id": 11, "name": "Roger Pirates", "slug": "roger-pirates",
+      "translations": { "pt": { "name": "Piratas do Roger" } } }
   ]
 }
