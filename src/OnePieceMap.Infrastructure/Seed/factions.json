@@ -11,6 +11,8 @@
     { "id": 5, "name": "Unaffiliated", "slug": "unaffiliated",
       "translations": { "pt": { "name": "Sem Facção" } } },
     { "id": 6, "name": "Buggy Pirates", "slug": "buggy-pirates",
-      "translations": { "pt": { "name": "Piratas do Buggy" } } }
+      "translations": { "pt": { "name": "Piratas do Buggy" } } },
+    { "id": 7, "name": "Black Cat Pirates", "slug": "black-cat-pirates",
+      "translations": { "pt": { "name": "Piratas do Gato Preto" } } }
   ]
 }

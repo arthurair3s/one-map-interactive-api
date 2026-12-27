@@ -77,6 +77,20 @@
           "description": "Uma ilha de mata fechada onde não mora ninguém, ou quase. Os bichos daqui parecem dois animais em um: um leão com cara de porco, uma cobra com orelhas de coelho, um cachorro com crista de galo. Há vinte anos, piratas atrás de tesouro fogem assustados com uma voz que troveja entre as árvores. Ela é de Gaimon, um náufrago preso dentro de um baú, que guarda a ilha e os cinco baús no alto da grande rocha."
         }
       }
+    },
+    {
+      "id": 6, "name": "Syrup Village", "slug": "syrup-village",
+      "description": "A quiet village in the Gecko Islands, set on top of an island ringed by cliffs. Only two slopes lead up from the sea, and they look exactly alike. The largest house belongs to Kaya, a young heiress who has been ill since she lost her parents. Every morning, a boy named Usopp runs through the streets shouting that pirates are coming. Nobody believes him anymore, and that is a problem on the day it turns out to be true.",
+      "coordinateX": -1384.9, "coordinateY": 0, "coordinateZ": 196.9,
+      "rotationY": 0, "scale": 1.621,
+      "modelUrl": "/models/syrup-village.glb", "thumbnailUrl": "/thumbs/syrup-village.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Vila Syrup (Syrup Village)",
+          "description": "Uma vila tranquila das Ilhas Gecko, no alto de uma ilha cercada de penhascos. Só duas ladeiras sobem do mar, e uma é igual à outra. A maior casa é de Kaya, uma jovem herdeira que vive doente desde que perdeu os pais. Toda manhã, um garoto chamado Usopp corre pelas ruas gritando que os piratas estão chegando. Ninguém mais acredita nele, e isso vira um problema no dia em que é verdade."
+        }
+      }
     }
   ],
   "arcIslands": [
@@ -84,7 +98,8 @@
     { "id": 3, "arcId": 1, "islandId": 3, "order": 2 },
     { "id": 2, "arcId": 1, "islandId": 2, "order": 3 },
     { "id": 4, "arcId": 2, "islandId": 4, "order": 1 },
-    { "id": 5, "arcId": 3, "islandId": 5, "order": 1 }
+    { "id": 5, "arcId": 3, "islandId": 5, "order": 1 },
+    { "id": 6, "arcId": 3, "islandId": 6, "order": 2 }
   ],
   "characterVersions": [
     {
@@ -276,6 +291,66 @@
         "pt": {
           "alias": "Gaimon", "epithet": "",
           "description": "Um ex-pirata que caiu dentro de um baú vazio há vinte anos e nunca mais saiu. A tripulação foi embora sem ele, e o cabelo não parou de crescer desde então. Com uma pistola e uma voz assustadora, afasta os intrusos dos baús que nunca mais conseguiu alcançar. Quando descobre a verdade sobre eles, fica mesmo assim, pelos animais que se tornaram seus amigos."
+        }
+      }
+    },
+    {
+      "id": 17, "characterId": 17, "arcId": 3,
+      "alias": "Usopp", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/usopp-1.png",
+      "description": "The biggest liar in Syrup Village and a remarkable shot with a slingshot. He is the son of Yasopp, a sharpshooter who left to sail with Shanks, and he dreams of becoming a brave pirate himself. He is afraid of almost everything. When real pirates threaten the village that never believes him, he stands in their way all the same, and at the end he leaves with Luffy's crew.",
+      "translations": {
+        "pt": {
+          "alias": "Usopp", "epithet": "",
+          "description": "O maior mentiroso da Vila Syrup e um atirador e tanto com o estilingue. É filho de Yasopp, um atirador que partiu para navegar com Shanks, e sonha em ser também um pirata corajoso. Tem medo de quase tudo. Quando piratas de verdade ameaçam a vila que nunca acredita nele, entra na frente deles mesmo assim e, no fim, parte com a tripulação de Luffy."
+        }
+      }
+    },
+    {
+      "id": 18, "characterId": 18, "arcId": 3,
+      "alias": "Kaya", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/kaya-1.png",
+      "description": "The young owner of the mansion on the hill, orphaned and in poor health. Usopp's made-up adventures, told at her window, are the best part of her day. She refuses to believe him when he warns her about her butler. Once she learns the truth, she goes to face the pirates herself, and decides that she will study to become a doctor.",
+      "translations": {
+        "pt": {
+          "alias": "Kaya", "epithet": "",
+          "description": "A jovem dona da mansão na colina, órfã e de saúde frágil. As aventuras inventadas que Usopp conta na janela dela são a melhor parte do seu dia. Não acredita quando ele a alerta sobre o mordomo. Ao descobrir a verdade, vai ela mesma encarar os piratas, e decide que vai estudar para ser médica."
+        }
+      }
+    },
+    {
+      "id": 19, "characterId": 19, "arcId": 3,
+      "alias": "Kuro", "epithet": "of a Hundred Plans", "bounty": 16000000, "status": "Alive",
+      "factionId": 7, "imageUrl": "/portraits/kuro-1.png",
+      "description": "A pirate captain famous for schemes worked out to the last detail. Ready to leave piracy behind, he faked his own death and spent three years as Klahadore, Kaya's devoted butler, waiting for the right moment to take her fortune. He fights with bladed gloves called Cat Claws and moves without a sound. To him, his own crew is just one more thing to throw away.",
+      "translations": {
+        "pt": {
+          "alias": "Kuro", "epithet": "dos Cem Planos",
+          "description": "Um capitão pirata famoso por planos calculados até o último detalhe. Disposto a largar a pirataria, forjou a própria morte e passou três anos como Klahadore, o mordomo dedicado de Kaya, à espera da hora certa de tomar a fortuna dela. Luta com as Garras de Gato, luvas com lâminas nos dedos, e se move sem fazer barulho. Para ele, a própria tripulação é só mais uma coisa a descartar."
+        }
+      }
+    },
+    {
+      "id": 20, "characterId": 20, "arcId": 3,
+      "alias": "Jango", "epithet": "One-Two", "bounty": 9000000, "status": "Alive",
+      "factionId": 7, "imageUrl": "/portraits/jango-1.png",
+      "description": "A hypnotist who took over the Black Cat Pirates when Kuro disappeared. He swings a sharp-edged ring on a string, counts \"one, two, Jango\", and whoever is watching does as he says. Quite often that includes himself.",
+      "translations": {
+        "pt": {
+          "alias": "Jango", "epithet": "Um-Dois",
+          "description": "Um hipnotizador que assumiu os Piratas do Gato Preto quando Kuro sumiu. Balança um anel de borda afiada num barbante, conta \"um, dois, Jango\", e quem estiver olhando faz o que ele manda. Muitas vezes, isso inclui ele mesmo."
+        }
+      }
+    },
+    {
+      "id": 21, "characterId": 21, "arcId": 3,
+      "alias": "Merry", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/merry-1.png",
+      "description": "Kaya's loyal butler, and the designer of the ship that bears his name. Kuro cuts him down on the night before the raid, but he survives long enough to tell Kaya the truth, and recovers to see the Going Merry set sail.",
+      "translations": {
+        "pt": {
+          "alias": "Merry", "epithet": "",
+          "description": "O mordomo leal de Kaya e o projetista do navio que leva o seu nome. Kuro o fere gravemente na noite anterior ao ataque, mas ele resiste, conta a verdade a Kaya e se recupera a tempo de ver o Going Merry partir."
         }
       }
     }
@@ -544,6 +619,138 @@
           "description": "Luffy escala a rocha para trazer o tesouro e encontra os cinco baús vazios. Convida Gaimon a entrar para a tripulação e procurar o One Piece. Gaimon se emociona, mas recusa: alguém precisa proteger os animais da ilha, e são eles o tesouro que importa de verdade para ele."
         }
       }
+    },
+    {
+      "id": 25, "arcIslandId": 6, "order": 1, "type": "Lore",
+      "title": "The Captain of Eight Thousand Men",
+      "description": "Luffy, Zoro and Nami land in search of a real ship. A boy with a slingshot tries to scare them off, claiming to be the captain of eight thousand pirates. In truth his crew is three children. Usopp ends up having lunch with them, and they hear about Kaya, the only person in the village rich enough to own a ship.",
+      "translations": {
+        "pt": {
+          "title": "O Capitão de Oito Mil Homens",
+          "description": "Luffy, Zoro e Nami desembarcam à procura de um navio de verdade. Um garoto de estilingue tenta espantá-los, dizendo ser o capitão de oito mil piratas. Na verdade, a tripulação dele são três crianças. Usopp acaba almoçando com eles, que ouvem falar de Kaya, a única pessoa da vila rica o bastante para ter um navio."
+        }
+      }
+    },
+    {
+      "id": 26, "arcIslandId": 6, "order": 2, "type": "Lore",
+      "title": "The Butler and the Pirate's Son",
+      "description": "Usopp is cheering Kaya up with one of his stories when Luffy jumps the gate to ask her for a ship. Her butler, Klahadore, throws everyone out and sneers at Usopp for having a pirate as a father. Usopp, who is proud of his father, punches him in the face.",
+      "translations": {
+        "pt": {
+          "title": "O Mordomo e o Filho do Pirata",
+          "description": "Usopp anima Kaya com uma de suas histórias quando Luffy pula o portão para pedir um navio a ela. O mordomo, Klahadore, expulsa todo mundo e zomba de Usopp por ter um pirata como pai. Usopp, que tem orgulho do pai, dá um soco na cara dele."
+        }
+      }
+    },
+    {
+      "id": 27, "arcIslandId": 6, "order": 3, "type": "Lore",
+      "title": "Kuro's Plan",
+      "description": "From the top of a cliff, Luffy and Usopp overhear Klahadore talking to a hypnotist called Jango. The butler is Captain Kuro, a pirate everyone believes dead. At dawn his old crew will raid the village. Jango will hypnotize Kaya into leaving everything to her butler, and then she will die in what looks like an accident.",
+      "translations": {
+        "pt": {
+          "title": "O Plano de Kuro",
+          "description": "Do alto de um penhasco, Luffy e Usopp ouvem Klahadore conversar com um hipnotizador chamado Jango. O mordomo é o Capitão Kuro, um pirata que todos julgam morto. Ao amanhecer, sua antiga tripulação vai atacar a vila. Jango vai hipnotizar Kaya para que deixe tudo ao mordomo, e então ela vai morrer no que parecerá um acidente."
+        }
+      }
+    },
+    {
+      "id": 28, "arcIslandId": 6, "order": 4, "type": "Lore",
+      "title": "Nobody Believes a Liar",
+      "description": "Usopp runs to warn the village, but he has shouted that same warning every morning for years. The villagers chase him, Kaya slaps him, and he comes away with a bullet wound in his arm. He decides to stop the pirates himself, so that the raid ends up as one more of his lies. Luffy, Zoro and Nami offer to fight beside him.",
+      "translations": {
+        "pt": {
+          "title": "Ninguém Acredita num Mentiroso",
+          "description": "Usopp corre para avisar a vila, mas há anos grita esse mesmo aviso toda manhã. Os moradores o perseguem, Kaya lhe dá um tapa, e ele sai de lá com um tiro no braço. Decide então deter os piratas sozinho, para que o ataque acabe sendo só mais uma de suas mentiras. Luffy, Zoro e Nami se oferecem para lutar ao lado dele."
+        }
+      }
+    },
+    {
+      "id": 29, "arcIslandId": 6, "order": 5, "type": "Combat",
+      "title": "The Wrong Slope",
+      "description": "The four of them pour oil down the slope and wait for dawn, but the pirates come up the other one, on the north coast. Usopp and Nami have to hold them off alone. Nami had slipped on the oil and sent Zoro sliding down in her place, and Luffy, running ahead, got lost in the woods.",
+      "translations": {
+        "pt": {
+          "title": "A Ladeira Errada",
+          "description": "Os quatro derramam óleo na ladeira e esperam o amanhecer, mas os piratas chegam pela outra, na costa norte. Usopp e Nami têm que segurá-los sozinhos. Nami tinha escorregado no óleo e feito Zoro deslizar no lugar dela, e Luffy, que saiu correndo na frente, se perdeu na mata."
+        }
+      }
+    },
+    {
+      "id": 30, "arcIslandId": 6, "order": 6, "type": "Combat",
+      "title": "Zoro Against the Nyaban Brothers",
+      "description": "Jango sends in Sham and Buchi, the ship's two guards, who play the coward until they are close enough to strike. Sham steals two of Zoro's swords. Nami kicks them back to him and is cut by Jango's ring for it. With all three swords in hand, Zoro takes both brothers down.",
+      "translations": {
+        "pt": {
+          "title": "Zoro Contra os Irmãos Nyaban",
+          "description": "Jango manda para a luta Sham e Buchi, os dois guardas do navio, que se fingem de covardes até chegar perto o bastante para atacar. Sham rouba duas espadas de Zoro. Nami as chuta de volta para ele e, por isso, é ferida pelo anel de Jango. Com as três espadas, Zoro derruba os dois irmãos."
+        }
+      }
+    },
+    {
+      "id": 31, "arcIslandId": 6, "order": 7, "type": "Lore",
+      "title": "Kaya Faces Her Butler",
+      "description": "Kaya finds Merry badly wounded and hears from him that everything Usopp said was true. Ill as she is, she goes to the slope, apologizes to Usopp and offers Kuro her whole fortune if he will leave. He turns her down: the money is only half of what he wants. The other half is a quiet life in the village, with nobody left who knows who he is.",
+      "translations": {
+        "pt": {
+          "title": "Kaya Encara o Mordomo",
+          "description": "Kaya encontra Merry gravemente ferido e ouve dele que tudo o que Usopp disse era verdade. Mesmo doente, vai até a ladeira, pede desculpas a Usopp e oferece a Kuro toda a sua fortuna para que ele vá embora. Ele recusa: o dinheiro é só metade do que quer. A outra metade é uma vida tranquila na vila, sem ninguém que saiba quem ele é."
+        }
+      }
+    },
+    {
+      "id": 32, "arcIslandId": 6, "order": 8, "type": "Combat",
+      "title": "The Chase Through the Forest",
+      "description": "Usopp orders his three young friends to get Kaya away from there. Jango catches up with them in the forest, and she agrees to sign the will if he spares the boys. Badly hurt, Usopp goes after them with Zoro, who cuts the branches out of the way, and a single shot from the slingshot brings Jango down.",
+      "translations": {
+        "pt": {
+          "title": "A Perseguição na Floresta",
+          "description": "Usopp manda os três pequenos amigos levarem Kaya para longe dali. Jango os alcança na floresta, e ela aceita assinar o testamento se ele poupar os meninos. Muito ferido, Usopp vai atrás deles com Zoro, que corta os galhos do caminho, e um único tiro de estilingue derruba Jango."
+        }
+      }
+    },
+    {
+      "id": 33, "arcIslandId": 6, "order": 9, "type": "Combat",
+      "title": "Luffy Defeats Kuro",
+      "description": "Kuro reveals the last part of his plan: his own crew has to die too, so that no one is left who knows his name. He attacks at such speed that he cuts down his men without even seeing them. Furious, Luffy breaks one of his claws, wraps his arms around him so he can't run, and finishes him with a headbutt.",
+      "translations": {
+        "pt": {
+          "title": "Luffy Derrota Kuro",
+          "description": "Kuro revela a última parte do plano: a própria tripulação também tem que morrer, para não sobrar ninguém que conheça o seu nome. Ataca tão rápido que corta os seus homens sem nem enxergá-los. Furioso, Luffy quebra uma das garras dele, o prende com os braços para que não fuja e acaba com a luta numa cabeçada."
+        }
+      }
+    },
+    {
+      "id": 34, "arcIslandId": 6, "order": 10, "type": "Lore",
+      "title": "Usopp's Best Lie",
+      "description": "The pirates are gone, and the village never noticed a thing. Usopp asks everyone to keep it that way: people are better off believing it was one more of his lies. Then he tells the three boys that he is setting out to be a real pirate, and breaks up the Usopp Pirates.",
+      "translations": {
+        "pt": {
+          "title": "A Melhor Mentira de Usopp",
+          "description": "Os piratas foram embora, e a vila não percebeu nada. Usopp pede que continue assim: é melhor que as pessoas pensem que foi só mais uma mentira dele. Depois conta aos três meninos que vai partir para ser um pirata de verdade e desfaz os Piratas do Usopp."
+        }
+      }
+    },
+    {
+      "id": 35, "arcIslandId": 6, "order": 11, "type": "Lore",
+      "title": "The First Lie",
+      "description": "Merry tells Kaya how it all began. When Usopp was little, his mother, Banchina, lay dying, and he ran in shouting that the pirates had come: that his father was home to fetch them. She knew it wasn't true, and she died proud of her husband. The boy went on shouting it every morning.",
+      "translations": {
+        "pt": {
+          "title": "A Primeira Mentira",
+          "description": "Merry conta a Kaya como tudo começou. Quando Usopp era pequeno, sua mãe, Banchina, estava morrendo, e ele entrou gritando que os piratas tinham chegado: que o pai tinha voltado para buscá-los. Ela sabia que não era verdade e morreu orgulhosa do marido. O menino continuou gritando aquilo toda manhã."
+        }
+      }
+    },
+    {
+      "id": 36, "arcIslandId": 6, "order": 12, "type": "Lore",
+      "title": "The Going Merry",
+      "description": "To thank them, Kaya gives Luffy's crew a ship: the Going Merry, designed by Merry, with a sheep's head on the bow. Usopp comes down the slope with a huge pack, ready to leave alone. Luffy and Zoro tell him to hurry up and get on board: as far as they are concerned, he is already part of the crew.",
+      "translations": {
+        "pt": {
+          "title": "O Going Merry",
+          "description": "Para agradecer, Kaya dá um navio à tripulação de Luffy: o Going Merry, projetado por Merry, com uma cabeça de carneiro na proa. Usopp desce a ladeira com uma mochila enorme, pronto para partir sozinho. Luffy e Zoro mandam que ele suba logo a bordo: para eles, Usopp já é da tripulação."
+        }
+      }
     }
   ],
   "eventParticipants": [
@@ -619,6 +826,58 @@
     { "eventId": 23, "characterVersionId": 10 },
     { "eventId": 24, "characterVersionId": 1 },
     { "eventId": 24, "characterVersionId": 16 },
-    { "eventId": 24, "characterVersionId": 10 }
+    { "eventId": 24, "characterVersionId": 10 },
+    { "eventId": 25, "characterVersionId": 17 },
+    { "eventId": 25, "characterVersionId": 1 },
+    { "eventId": 25, "characterVersionId": 5 },
+    { "eventId": 25, "characterVersionId": 10 },
+    { "eventId": 26, "characterVersionId": 17 },
+    { "eventId": 26, "characterVersionId": 18 },
+    { "eventId": 26, "characterVersionId": 19 },
+    { "eventId": 26, "characterVersionId": 1 },
+    { "eventId": 26, "characterVersionId": 5 },
+    { "eventId": 26, "characterVersionId": 10 },
+    { "eventId": 27, "characterVersionId": 1 },
+    { "eventId": 27, "characterVersionId": 17 },
+    { "eventId": 27, "characterVersionId": 19 },
+    { "eventId": 27, "characterVersionId": 20 },
+    { "eventId": 28, "characterVersionId": 17 },
+    { "eventId": 28, "characterVersionId": 18 },
+    { "eventId": 28, "characterVersionId": 1 },
+    { "eventId": 28, "characterVersionId": 5 },
+    { "eventId": 28, "characterVersionId": 10 },
+    { "eventId": 29, "characterVersionId": 17 },
+    { "eventId": 29, "characterVersionId": 10 },
+    { "eventId": 29, "characterVersionId": 5 },
+    { "eventId": 29, "characterVersionId": 1 },
+    { "eventId": 29, "characterVersionId": 20 },
+    { "eventId": 30, "characterVersionId": 5 },
+    { "eventId": 30, "characterVersionId": 10 },
+    { "eventId": 30, "characterVersionId": 20 },
+    { "eventId": 31, "characterVersionId": 18 },
+    { "eventId": 31, "characterVersionId": 21 },
+    { "eventId": 31, "characterVersionId": 19 },
+    { "eventId": 31, "characterVersionId": 17 },
+    { "eventId": 31, "characterVersionId": 1 },
+    { "eventId": 32, "characterVersionId": 17 },
+    { "eventId": 32, "characterVersionId": 18 },
+    { "eventId": 32, "characterVersionId": 20 },
+    { "eventId": 32, "characterVersionId": 5 },
+    { "eventId": 33, "characterVersionId": 1 },
+    { "eventId": 33, "characterVersionId": 19 },
+    { "eventId": 34, "characterVersionId": 17 },
+    { "eventId": 34, "characterVersionId": 18 },
+    { "eventId": 34, "characterVersionId": 1 },
+    { "eventId": 34, "characterVersionId": 5 },
+    { "eventId": 34, "characterVersionId": 10 },
+    { "eventId": 35, "characterVersionId": 21 },
+    { "eventId": 35, "characterVersionId": 18 },
+    { "eventId": 35, "characterVersionId": 17 },
+    { "eventId": 36, "characterVersionId": 17 },
+    { "eventId": 36, "characterVersionId": 1 },
+    { "eventId": 36, "characterVersionId": 5 },
+    { "eventId": 36, "characterVersionId": 10 },
+    { "eventId": 36, "characterVersionId": 18 },
+    { "eventId": 36, "characterVersionId": 21 }
   ]
 }
