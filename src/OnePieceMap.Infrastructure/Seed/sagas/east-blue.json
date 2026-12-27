@@ -70,7 +70,7 @@
     {
       "id": 5, "name": "Island of Rare Animals", "slug": "island-of-rare-animals",
       "description": "A forested island with no people on it, or almost none. The animals here look like two creatures in one: a lion with a pig's face, a snake with rabbit ears, a dog with a rooster's comb. For twenty years, pirates looking for treasure have been scared off by a voice booming from the trees. It belongs to Gaimon, a castaway stuck inside a treasure chest, who guards the island and the five chests on top of its great rock.",
-      "coordinateX": -990, "coordinateY": 0, "coordinateZ": 201.7,
+      "coordinateX": -990, "coordinateY": 0, "coordinateZ": 201.5,
       "rotationY": 0, "scale": 0.75,
       "modelUrl": "/models/island-of-rare-animals.glb", "thumbnailUrl": "/thumbs/island-of-rare-animals.png",
       "isActive": true,
