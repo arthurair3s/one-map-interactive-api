@@ -14,6 +14,7 @@
     { "id": 12, "name": "Mohji", "slug": "mohji" },
     { "id": 13, "name": "Cabaji", "slug": "cabaji" },
     { "id": 14, "name": "Boodle", "slug": "boodle" },
-    { "id": 15, "name": "Chouchou", "slug": "chouchou" }
+    { "id": 15, "name": "Chouchou", "slug": "chouchou" },
+    { "id": 16, "name": "Gaimon", "slug": "gaimon" }
   ]
 }

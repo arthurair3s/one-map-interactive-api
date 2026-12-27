@@ -3,7 +3,9 @@
   "arcs": [
     { "id": 1, "name": "Romance Dawn", "slug": "romance-dawn", "order": 1, "globalOrder": 1 },
     { "id": 2, "name": "Orange Town", "slug": "orange-town", "order": 2, "globalOrder": 2,
-      "translations": { "pt": { "name": "Cidade Laranja (Orange Town)" } } }
+      "translations": { "pt": { "name": "Cidade Laranja (Orange Town)" } } },
+    { "id": 3, "name": "Syrup Village", "slug": "syrup-village", "order": 3, "globalOrder": 3,
+      "translations": { "pt": { "name": "Vila Syrup (Syrup Village)" } } }
   ],
   "islands": [
     {
@@ -61,13 +63,28 @@
           "description": "Uma cidade portuária das Ilhas Organ, de casas altas com madeira aparente e uma praça com fonte. Há cerca de quarenta anos, Boodle e outros sobreviventes de uma cidade destruída por piratas limparam este terreno vazio e ergueram um novo lar. Agora as ruas estão desertas: Buggy, o Palhaço, tomou a taverna, e os moradores se escondem num abrigo fora da cidade. O único que nunca saiu é Chouchou, um cachorrinho que ainda guarda a loja de ração do dono falecido."
         }
       }
+    },
+    {
+      "id": 5, "name": "Island of Rare Animals", "slug": "island-of-rare-animals",
+      "description": "A forested island with no people on it, or almost none. The animals here look like two creatures in one: a lion with a pig's face, a snake with rabbit ears, a dog with a rooster's comb. For twenty years, pirates looking for treasure have been scared off by a voice booming from the trees. It belongs to Gaimon, a castaway stuck inside a treasure chest, who guards the island and the five chests on top of its great rock.",
+      "coordinateX": -990, "coordinateY": 0, "coordinateZ": 201.7,
+      "rotationY": 0, "scale": 0.75,
+      "modelUrl": "/models/island-of-rare-animals.glb", "thumbnailUrl": "/thumbs/island-of-rare-animals.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Ilha dos Animais Raros (Island of Rare Animals)",
+          "description": "Uma ilha de mata fechada onde não mora ninguém, ou quase. Os bichos daqui parecem dois animais em um: um leão com cara de porco, uma cobra com orelhas de coelho, um cachorro com crista de galo. Há vinte anos, piratas atrás de tesouro fogem assustados com uma voz que troveja entre as árvores. Ela é de Gaimon, um náufrago preso dentro de um baú, que guarda a ilha e os cinco baús no alto da grande rocha."
+        }
+      }
     }
   ],
   "arcIslands": [
     { "id": 1, "arcId": 1, "islandId": 1, "order": 1 },
     { "id": 3, "arcId": 1, "islandId": 3, "order": 2 },
     { "id": 2, "arcId": 1, "islandId": 2, "order": 3 },
-    { "id": 4, "arcId": 2, "islandId": 4, "order": 1 }
+    { "id": 4, "arcId": 2, "islandId": 4, "order": 1 },
+    { "id": 5, "arcId": 3, "islandId": 5, "order": 1 }
   ],
   "characterVersions": [
     {
@@ -247,6 +264,18 @@
         "pt": {
           "alias": "Chouchou", "epithet": "",
           "description": "Um cachorrinho branco que guarda a loja de ração deixada pelo dono falecido. O prefeito conta que a loja é o tesouro dele, a última lembrança do dono. Para defendê-la, encara até um leão."
+        }
+      }
+    },
+    {
+      "id": 16, "characterId": 16, "arcId": 3,
+      "alias": "Gaimon", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/gaimon-1.png",
+      "description": "A former pirate who fell into an empty treasure chest twenty years ago and never got out. His crew sailed away without him, and his hair has been growing ever since. With a pistol and a frightening voice, he keeps intruders away from the chests he could never reach again. When he learns the truth about them, he stays anyway, for the animals that became his friends.",
+      "translations": {
+        "pt": {
+          "alias": "Gaimon", "epithet": "",
+          "description": "Um ex-pirata que caiu dentro de um baú vazio há vinte anos e nunca mais saiu. A tripulação foi embora sem ele, e o cabelo não parou de crescer desde então. Com uma pistola e uma voz assustadora, afasta os intrusos dos baús que nunca mais conseguiu alcançar. Quando descobre a verdade sobre eles, fica mesmo assim, pelos animais que se tornaram seus amigos."
         }
       }
     }
@@ -482,6 +511,39 @@
           "description": "Os moradores voltam e encontram o prefeito desacordado. Luffy admite que foi ele e que é pirata, e a multidão persegue os três até o porto. Chouchou bloqueia a rua para que eles escapem. Boodle acorda a tempo de gritar um agradecimento, e Luffy deixa para trás a sua parte do tesouro, para reconstruir a cidade."
         }
       }
+    },
+    {
+      "id": 22, "arcIslandId": 5, "order": 1, "type": "Lore",
+      "title": "The Voice in the Forest",
+      "description": "Luffy and Nami go ashore while Zoro sleeps. They find animals unlike any other and hear a booming voice ordering them to leave. A shot rings out, and it bounces off Luffy's rubber body. They follow it back to a treasure chest with hair, which gets up and runs.",
+      "translations": {
+        "pt": {
+          "title": "A Voz na Floresta",
+          "description": "Luffy e Nami desembarcam enquanto Zoro dorme. Encontram animais como nenhum outro e ouvem uma voz de trovão mandando que vão embora. Um tiro é disparado e ricocheteia no corpo de borracha de Luffy. Eles seguem o rastro até um baú com cabelo, que se levanta e sai correndo."
+        }
+      }
+    },
+    {
+      "id": 23, "arcIslandId": 5, "order": 2, "type": "Lore",
+      "title": "Twenty Years in a Chest",
+      "description": "Gaimon tells them his story. His crew searched the island for three weeks and gave up. He alone climbed the great rock and spotted five treasure chests at the top, but slipped and fell into an empty one below. When he woke up, his ship was gone. He has guarded that treasure ever since, unable to climb back up.",
+      "translations": {
+        "pt": {
+          "title": "Vinte Anos Dentro de um Baú",
+          "description": "Gaimon conta a sua história. A tripulação dele procurou pela ilha durante três semanas e desistiu. Só ele escalou a grande rocha e viu cinco baús no topo, mas escorregou e caiu dentro de um baú vazio lá embaixo. Quando acordou, o navio tinha partido. Desde então guarda aquele tesouro, sem conseguir subir de novo."
+        }
+      }
+    },
+    {
+      "id": 24, "arcIslandId": 5, "order": 3, "type": "Lore",
+      "title": "Five Empty Chests",
+      "description": "Luffy climbs the rock to bring the treasure down and finds all five chests empty. He invites Gaimon to join his crew and look for the One Piece. Gaimon is moved, but turns him down: someone has to protect the island's animals, and they are the treasure he really cares about.",
+      "translations": {
+        "pt": {
+          "title": "Cinco Baús Vazios",
+          "description": "Luffy escala a rocha para trazer o tesouro e encontra os cinco baús vazios. Convida Gaimon a entrar para a tripulação e procurar o One Piece. Gaimon se emociona, mas recusa: alguém precisa proteger os animais da ilha, e são eles o tesouro que importa de verdade para ele."
+        }
+      }
     }
   ],
   "eventParticipants": [
@@ -548,6 +610,15 @@
     { "eventId": 21, "characterVersionId": 5 },
     { "eventId": 21, "characterVersionId": 10 },
     { "eventId": 21, "characterVersionId": 14 },
-    { "eventId": 21, "characterVersionId": 15 }
+    { "eventId": 21, "characterVersionId": 15 },
+    { "eventId": 22, "characterVersionId": 1 },
+    { "eventId": 22, "characterVersionId": 10 },
+    { "eventId": 22, "characterVersionId": 16 },
+    { "eventId": 23, "characterVersionId": 16 },
+    { "eventId": 23, "characterVersionId": 1 },
+    { "eventId": 23, "characterVersionId": 10 },
+    { "eventId": 24, "characterVersionId": 1 },
+    { "eventId": 24, "characterVersionId": 16 },
+    { "eventId": 24, "characterVersionId": 10 }
   ]
 }
