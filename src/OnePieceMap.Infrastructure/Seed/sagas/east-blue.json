@@ -1,7 +1,9 @@
 {
   "saga": { "id": 1, "name": "East Blue", "slug": "east-blue", "order": 1 },
   "arcs": [
-    { "id": 1, "name": "Romance Dawn", "slug": "romance-dawn", "order": 1, "globalOrder": 1 }
+    { "id": 1, "name": "Romance Dawn", "slug": "romance-dawn", "order": 1, "globalOrder": 1 },
+    { "id": 2, "name": "Orange Town", "slug": "orange-town", "order": 2, "globalOrder": 2,
+      "translations": { "pt": { "name": "Cidade Laranja (Orange Town)" } } }
   ],
   "islands": [
     {
@@ -45,12 +47,27 @@
           "description": "Uma ilhota coberta de mata, no East Blue, onde os Piratas de Alvida se escondem entre um ataque e outro. É ali que atraca o navio deles, enfeitado com uma cabeça de cisne e corações. Coby passou dois anos ali como grumete de Alvida, contra a vontade, construindo em segredo um barquinho no meio da mata, sem nunca ter coragem de usá-lo. Tudo mudou no dia em que ele rolou um barril para dentro do esconderijo e Luffy saltou de lá."
         }
       }
+    },
+    {
+      "id": 4, "name": "Orange Town", "slug": "orange-town",
+      "description": "A port town in the Organ Islands, known for its tall timbered houses and its fountain square. Some forty years ago, Boodle and other survivors of a town destroyed by pirates cleared this empty land and built a new home on it. Now the streets are deserted: Buggy the Clown has moved into the tavern, and the townspeople are hiding in a shelter outside town. The only one who never left is Chouchou, a little dog still guarding his late owner's pet food shop.",
+      "coordinateX": -841.5, "coordinateY": 0, "coordinateZ": 113.1,
+      "rotationY": 0, "scale": 0.579,
+      "modelUrl": "/models/orange-town.glb", "thumbnailUrl": "/thumbs/orange-town.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Cidade Laranja (Orange Town)",
+          "description": "Uma cidade portuária das Ilhas Organ, de casas altas com madeira aparente e uma praça com fonte. Há cerca de quarenta anos, Boodle e outros sobreviventes de uma cidade destruída por piratas limparam este terreno vazio e ergueram um novo lar. Agora as ruas estão desertas: Buggy, o Palhaço, tomou a taverna, e os moradores se escondem num abrigo fora da cidade. O único que nunca saiu é Chouchou, um cachorrinho que ainda guarda a loja de ração do dono falecido."
+        }
+      }
     }
   ],
   "arcIslands": [
     { "id": 1, "arcId": 1, "islandId": 1, "order": 1 },
     { "id": 3, "arcId": 1, "islandId": 3, "order": 2 },
-    { "id": 2, "arcId": 1, "islandId": 2, "order": 3 }
+    { "id": 2, "arcId": 1, "islandId": 2, "order": 3 },
+    { "id": 4, "arcId": 2, "islandId": 4, "order": 1 }
   ],
   "characterVersions": [
     {
@@ -158,6 +175,78 @@
         "pt": {
           "alias": "Ririka", "epithet": "",
           "description": "Mãe de Rika e dona do bar local de Cidade das Conchas, uma presença que os fuzileiros de Morgan nunca conseguiram calar de vez. Ela e Rika são as primeiras a comemorar quando a tripulação de Luffy põe fim à tirania dele."
+        }
+      }
+    },
+    {
+      "id": 10, "characterId": 10, "arcId": 2,
+      "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/nami-1.png",
+      "description": "A quick-witted thief and gifted navigator who steals only from pirates. She is saving up 100 million berries to buy a certain village, and she hates pirates for taking someone dear to her. She hands Luffy over to Buggy to get close to his treasure, but can't bring herself to kill for it. By the end she sails with Luffy and Zoro, insisting that it is only a partnership.",
+      "translations": {
+        "pt": {
+          "alias": "Nami", "epithet": "",
+          "description": "Uma ladra esperta e navegadora talentosa que só rouba de piratas. Junta 100 milhões de berries para comprar uma certa vila e odeia piratas, que lhe tiraram alguém querido. Entrega Luffy a Buggy para chegar perto do tesouro dele, mas não consegue matar por isso. No fim, parte com Luffy e Zoro, insistindo que é só uma parceria."
+        }
+      }
+    },
+    {
+      "id": 11, "characterId": 11, "arcId": 2,
+      "alias": "Buggy", "epithet": "the Clown", "bounty": 15000000, "status": "Alive",
+      "factionId": 6, "imageUrl": "/portraits/buggy-1.png",
+      "description": "Captain of the Buggy Pirates, with a big red nose and no patience for anyone who mentions it. The Chop-Chop Fruit lets him split his body into floating pieces, so blades can't hurt him. He once served on the same ship as Shanks and has never forgiven him: the fruit he swallowed by accident cost him a treasure map and his ability to swim.",
+      "translations": {
+        "pt": {
+          "alias": "Buggy", "epithet": "o Palhaço",
+          "description": "Capitão dos Piratas do Buggy, de narigão vermelho e nenhuma paciência com quem fala dele. A Fruta Bara Bara (Chop-Chop Fruit) permite que ele divida o corpo em pedaços que flutuam, e por isso lâminas não o ferem. Já serviu no mesmo navio que Shanks e nunca o perdoou: a fruta que engoliu sem querer lhe custou um mapa do tesouro e a capacidade de nadar."
+        }
+      }
+    },
+    {
+      "id": 12, "characterId": 12, "arcId": 2,
+      "alias": "Mohji", "epithet": "Beast Tamer", "bounty": null, "status": "Alive",
+      "factionId": 6, "imageUrl": "/portraits/mohji-1.png",
+      "description": "The Buggy Pirates' beast tamer, who rides into battle on his lion, Richie. He burns down the pet food shop just because its guard dog stood in his way, and Luffy makes him pay for it.",
+      "translations": {
+        "pt": {
+          "alias": "Mohji", "epithet": "Domador de Feras",
+          "description": "O domador de feras dos Piratas do Buggy, que luta montado em seu leão, Richie. Incendeia a loja de ração só porque o cachorro que a guardava ficou no caminho, e Luffy o faz pagar por isso."
+        }
+      }
+    },
+    {
+      "id": 13, "characterId": 13, "arcId": 2,
+      "alias": "Cabaji", "epithet": "Acrobat", "bounty": null, "status": "Alive",
+      "factionId": 6, "imageUrl": "/portraits/cabaji-1.png",
+      "description": "The Buggy Pirates' swordsman, who mixes circus tricks into his fighting. He challenges the wounded Zoro and keeps aiming at his injury, and loses anyway.",
+      "translations": {
+        "pt": {
+          "alias": "Cabaji", "epithet": "Acrobata",
+          "description": "O espadachim dos Piratas do Buggy, que mistura truques de circo à luta. Enfrenta Zoro já ferido, mira sempre no machucado e perde mesmo assim."
+        }
+      }
+    },
+    {
+      "id": 14, "characterId": 14, "arcId": 2,
+      "alias": "Boodle", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/boodle-1.png",
+      "description": "The mayor of Orange Town and one of the people who built it from nothing. He sneaks back past the pirates to feed Chouchou, and when Buggy starts firing on the town, he goes to face him alone.",
+      "translations": {
+        "pt": {
+          "alias": "Boodle", "epithet": "",
+          "description": "O prefeito da Cidade Laranja e um dos que a ergueram do nada. Volta escondido dos piratas para alimentar Chouchou e, quando Buggy começa a atirar na cidade, vai enfrentá-lo sozinho."
+        }
+      }
+    },
+    {
+      "id": 15, "characterId": 15, "arcId": 2,
+      "alias": "Chouchou", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/chouchou-1.png",
+      "description": "A small white dog who guards the pet food shop his late owner left behind. The mayor says the shop is his treasure, the last thing he has left of him. He faces a lion to defend it.",
+      "translations": {
+        "pt": {
+          "alias": "Chouchou", "epithet": "",
+          "description": "Um cachorrinho branco que guarda a loja de ração deixada pelo dono falecido. O prefeito conta que a loja é o tesouro dele, a última lembrança do dono. Para defendê-la, encara até um leão."
         }
       }
     }
@@ -294,6 +383,105 @@
           "description": "Coby fica para trás para começar seu treinamento na Marinha sob o novo comando da base, enquanto Luffy e Zoro partem juntos de Cidade das Conchas num pequeno barco, os dois primeiros membros da tripulação em busca do resto dela."
         }
       }
+    },
+    {
+      "id": 13, "arcIslandId": 4, "order": 1, "type": "Lore",
+      "title": "Nami Steals Buggy's Map",
+      "description": "A young thief slips away from the Buggy Pirates with their map of the Grand Line. Luffy drops out of the sky in the middle of the chase, and she tells the pirates that he is her boss. After he beats them, she introduces herself and proposes a team-up.",
+      "translations": {
+        "pt": {
+          "title": "Nami Rouba o Mapa de Buggy",
+          "description": "Uma jovem ladra escapa dos Piratas do Buggy levando o mapa deles da Grand Line. Luffy cai do céu no meio da perseguição, e ela diz aos piratas que ele é o chefe dela. Depois que ele os derrota, ela se apresenta e propõe uma parceria."
+        }
+      }
+    },
+    {
+      "id": 14, "arcIslandId": 4, "order": 2, "type": "Lore",
+      "title": "Nami Hands Luffy Over to Buggy",
+      "description": "Nami learns that Luffy is a pirate and walks away from the deal. To get close to Buggy's treasure, she ties Luffy up and delivers him to the tavern along with the map, claiming she is tired of her boss. Luffy ends up in a cage.",
+      "translations": {
+        "pt": {
+          "title": "Nami Entrega Luffy a Buggy",
+          "description": "Nami descobre que Luffy é pirata e desiste da parceria. Para chegar perto do tesouro de Buggy, amarra Luffy e o entrega na taverna junto com o mapa, dizendo que se cansou do chefe. Luffy acaba numa jaula."
+        }
+      }
+    },
+    {
+      "id": 15, "arcIslandId": 4, "order": 3, "type": "Combat",
+      "title": "The Buggy Ball and the Escape",
+      "description": "Buggy shows off his special cannonball by flattening a whole row of empty houses, then orders Nami to fire the next one at Luffy. She turns on the pirates instead. Zoro arrives and cuts Buggy to pieces, only to be stabbed by one of his floating hands. Wounded, he still carries Luffy off, cage and all.",
+      "translations": {
+        "pt": {
+          "title": "A Buggy Ball e a Fuga",
+          "description": "Buggy exibe sua bala de canhão especial derrubando uma fileira inteira de casas vazias e manda Nami disparar a próxima em Luffy. Ela se volta contra os piratas. Zoro chega e corta Buggy em pedaços, mas é esfaqueado por uma das mãos flutuantes dele. Mesmo ferido, carrega Luffy dali com jaula e tudo."
+        }
+      }
+    },
+    {
+      "id": 16, "arcIslandId": 4, "order": 4, "type": "Combat",
+      "title": "Chouchou Defends the Shop",
+      "description": "Mohji and his lion come after Luffy, and Chouchou stands in front of the pet food shop, refusing to move. Mohji sets it on fire. Luffy defeats the lion and its tamer, and brings the dog the one package of food he could save from the flames.",
+      "translations": {
+        "pt": {
+          "title": "Chouchou Defende a Loja",
+          "description": "Mohji e seu leão vêm atrás de Luffy, e Chouchou para na frente da loja de ração, sem arredar pé. Mohji põe fogo nela. Luffy derrota o leão e o domador, e leva ao cachorro o único pacote de comida que conseguiu salvar das chamas."
+        }
+      }
+    },
+    {
+      "id": 17, "arcIslandId": 4, "order": 5, "type": "Combat",
+      "title": "Boodle Stands Up to Buggy",
+      "description": "Buggy fires on the town again, and Boodle decides he has hidden long enough. He challenges the pirates alone and is caught by the throat. Luffy frees him and knocks him out to keep him from getting killed. Then he puffs himself up like a balloon and bounces the next Buggy Ball back into the tavern.",
+      "translations": {
+        "pt": {
+          "title": "Boodle Enfrenta Buggy",
+          "description": "Buggy volta a atirar na cidade, e Boodle decide que já se escondeu demais. Desafia os piratas sozinho e é agarrado pela garganta. Luffy o solta e o deixa desacordado, para que ele não morra lutando. Depois incha como um balão e rebate a Buggy Ball seguinte de volta para a taverna."
+        }
+      }
+    },
+    {
+      "id": 18, "arcIslandId": 4, "order": 6, "type": "Combat",
+      "title": "Zoro Defeats Cabaji",
+      "description": "Cabaji goes after Luffy, but Zoro steps in, still bleeding from Buggy's knife. The acrobat keeps striking at the wound. Angry, Zoro decides to fight in earnest, wins with his three-sword technique and falls asleep on the spot.",
+      "translations": {
+        "pt": {
+          "title": "Zoro Derrota Cabaji",
+          "description": "Cabaji parte para cima de Luffy, mas Zoro entra na frente, ainda sangrando da facada de Buggy. O acrobata insiste em golpear o ferimento. Irritado, Zoro decide lutar para valer, vence com sua técnica de três espadas e cai no sono ali mesmo."
+        }
+      }
+    },
+    {
+      "id": 19, "arcIslandId": 4, "order": 7, "type": "Lore",
+      "title": "Buggy's Grudge Against Shanks",
+      "description": "Years earlier, Buggy and Shanks were young crewmates who bickered all the time. Buggy hid a map to a sunken treasure and planned to sell a Devil Fruit in secret. Shanks startled him, and he swallowed it. The map blew into the sea, and Buggy, no longer able to swim, was saved from drowning by Shanks.",
+      "translations": {
+        "pt": {
+          "title": "A Mágoa de Buggy com Shanks",
+          "description": "Anos antes, Buggy e Shanks eram jovens companheiros de navio que viviam discutindo. Buggy escondeu o mapa de um tesouro no fundo do mar e planejava vender uma Akuma no Mi em segredo. Shanks lhe deu um susto, e ele a engoliu. O mapa voou para o mar, e Buggy, que já não podia nadar, foi salvo do afogamento por Shanks."
+        }
+      }
+    },
+    {
+      "id": 20, "arcIslandId": 4, "order": 8, "type": "Combat",
+      "title": "Luffy Defeats Buggy",
+      "description": "Buggy damages the straw hat, and Luffy loses his temper. When Buggy sends his upper half after Nami and the stolen treasure, she ties up most of his scattered pieces. All that comes back together is his head, hands and feet, and Luffy launches him into the sky.",
+      "translations": {
+        "pt": {
+          "title": "Luffy Derrota Buggy",
+          "description": "Buggy estraga o chapéu de palha, e Luffy perde a paciência. Quando Buggy manda a metade de cima do corpo atrás de Nami e do tesouro roubado, ela amarra quase todos os pedaços soltos dele. Só a cabeça, as mãos e os pés voltam a se juntar, e Luffy o lança para o céu."
+        }
+      }
+    },
+    {
+      "id": 21, "arcIslandId": 4, "order": 9, "type": "Lore",
+      "title": "Chased Out of Orange Town",
+      "description": "The townspeople return to find their mayor unconscious. Luffy admits he did it and that he is a pirate, and the crowd chases the three of them to the harbor. Chouchou blocks the street to let them get away. Boodle wakes up in time to shout his thanks, and Luffy leaves his share of the treasure behind to rebuild the town.",
+      "translations": {
+        "pt": {
+          "title": "Expulsos da Cidade Laranja",
+          "description": "Os moradores voltam e encontram o prefeito desacordado. Luffy admite que foi ele e que é pirata, e a multidão persegue os três até o porto. Chouchou bloqueia a rua para que eles escapem. Boodle acorda a tempo de gritar um agradecimento, e Luffy deixa para trás a sua parte do tesouro, para reconstruir a cidade."
+        }
+      }
     }
   ],
   "eventParticipants": [
@@ -329,6 +517,37 @@
     { "eventId": 11, "characterVersionId": 9 },
     { "eventId": 12, "characterVersionId": 1 },
     { "eventId": 12, "characterVersionId": 5 },
-    { "eventId": 12, "characterVersionId": 3 }
+    { "eventId": 12, "characterVersionId": 3 },
+    { "eventId": 13, "characterVersionId": 1 },
+    { "eventId": 13, "characterVersionId": 10 },
+    { "eventId": 14, "characterVersionId": 1 },
+    { "eventId": 14, "characterVersionId": 10 },
+    { "eventId": 14, "characterVersionId": 11 },
+    { "eventId": 15, "characterVersionId": 1 },
+    { "eventId": 15, "characterVersionId": 5 },
+    { "eventId": 15, "characterVersionId": 10 },
+    { "eventId": 15, "characterVersionId": 11 },
+    { "eventId": 16, "characterVersionId": 1 },
+    { "eventId": 16, "characterVersionId": 12 },
+    { "eventId": 16, "characterVersionId": 15 },
+    { "eventId": 16, "characterVersionId": 10 },
+    { "eventId": 16, "characterVersionId": 14 },
+    { "eventId": 17, "characterVersionId": 1 },
+    { "eventId": 17, "characterVersionId": 14 },
+    { "eventId": 17, "characterVersionId": 11 },
+    { "eventId": 17, "characterVersionId": 10 },
+    { "eventId": 18, "characterVersionId": 5 },
+    { "eventId": 18, "characterVersionId": 13 },
+    { "eventId": 18, "characterVersionId": 1 },
+    { "eventId": 19, "characterVersionId": 11 },
+    { "eventId": 19, "characterVersionId": 2 },
+    { "eventId": 20, "characterVersionId": 1 },
+    { "eventId": 20, "characterVersionId": 11 },
+    { "eventId": 20, "characterVersionId": 10 },
+    { "eventId": 21, "characterVersionId": 1 },
+    { "eventId": 21, "characterVersionId": 5 },
+    { "eventId": 21, "characterVersionId": 10 },
+    { "eventId": 21, "characterVersionId": 14 },
+    { "eventId": 21, "characterVersionId": 15 }
   ]
 }

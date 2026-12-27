@@ -8,6 +8,12 @@
     { "id": 6, "name": "Morgan", "slug": "morgan" },
     { "id": 7, "name": "Shanks", "slug": "shanks" },
     { "id": 8, "name": "Rika", "slug": "rika" },
-    { "id": 9, "name": "Ririka", "slug": "ririka" }
+    { "id": 9, "name": "Ririka", "slug": "ririka" },
+    { "id": 10, "name": "Nami", "slug": "nami" },
+    { "id": 11, "name": "Buggy", "slug": "buggy" },
+    { "id": 12, "name": "Mohji", "slug": "mohji" },
+    { "id": 13, "name": "Cabaji", "slug": "cabaji" },
+    { "id": 14, "name": "Boodle", "slug": "boodle" },
+    { "id": 15, "name": "Chouchou", "slug": "chouchou" }
   ]
 }

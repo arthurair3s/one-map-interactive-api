@@ -9,6 +9,8 @@
     { "id": 4, "name": "Red Hair Pirates", "slug": "red-hair-pirates",
       "translations": { "pt": { "name": "Piratas Ruivos" } } },
     { "id": 5, "name": "Unaffiliated", "slug": "unaffiliated",
-      "translations": { "pt": { "name": "Sem Facção" } } }
+      "translations": { "pt": { "name": "Sem Facção" } } },
+    { "id": 6, "name": "Buggy Pirates", "slug": "buggy-pirates",
+      "translations": { "pt": { "name": "Piratas do Buggy" } } }
   ]
 }
