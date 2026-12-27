@@ -6,7 +6,8 @@
       "translations": { "pt": { "name": "Cidade Laranja (Orange Town)" } } },
     { "id": 3, "name": "Syrup Village", "slug": "syrup-village", "order": 3, "globalOrder": 3,
       "translations": { "pt": { "name": "Vila Syrup (Syrup Village)" } } },
-    { "id": 4, "name": "Baratie", "slug": "baratie", "order": 4, "globalOrder": 4 }
+    { "id": 4, "name": "Baratie", "slug": "baratie", "order": 4, "globalOrder": 4 },
+    { "id": 5, "name": "Arlong Park", "slug": "arlong-park", "order": 5, "globalOrder": 5 }
   ],
   "islands": [
     {
@@ -106,6 +107,34 @@
           "description": "Um restaurante que navega pelo East Blue, construído em forma de peixe, com a cabeça na proa e a cauda na popa. O dono é Zeff, que já foi capitão pirata, e os cozinheiros dele brigam tão bem quanto cozinham. Quem tem fome pode comer aqui, esteja do lado da lei ou não. Quando a clientela passa dos limites, um convés de madeira se ergue em volta do navio e vira uma arena."
         }
       }
+    },
+    {
+      "id": 8, "name": "Cocoyasi Village", "slug": "cocoyasi-village",
+      "description": "A farming village on the Conomi Islands, with pale houses, palm trees and a tangerine grove on a small hill. This is where Nami grew up. For eight years everyone here has paid Arlong a monthly tribute for the right to stay alive, like the other towns and villages around. Nobody says it out loud, but the whole village is waiting for one girl to buy its freedom.",
+      "coordinateX": -2101.1, "coordinateY": 0, "coordinateZ": 150.7,
+      "rotationY": 0, "scale": 0.678,
+      "modelUrl": "/models/cocoyasi-village.glb", "thumbnailUrl": "/thumbs/cocoyasi-village.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Vila Cocoyasi (Cocoyasi Village)",
+          "description": "Uma vila de agricultores nas Ilhas Conomi, com casas claras, palmeiras e um pomar de tangerinas num morrinho. Foi aqui que Nami cresceu. Há oito anos todos pagam a Arlong um tributo mensal pelo direito de continuar vivos, assim como nas outras cidades e vilas em volta. Ninguém diz em voz alta, mas a vila inteira espera que uma garota compre a sua liberdade."
+        }
+      }
+    },
+    {
+      "id": 9, "name": "Arlong Park", "slug": "arlong-park",
+      "description": "A five-story tower behind a stone wall, with a pool that opens to the sea. Arlong built it with the money he takes from the twenty towns and villages he rules, and from here he plans to conquer the whole East Blue. On the top floor there is a room full of sea charts. Every one of them was drawn by Nami.",
+      "coordinateX": -2134.1, "coordinateY": 0, "coordinateZ": 105.7,
+      "rotationY": 0, "scale": 0.635,
+      "modelUrl": "/models/arlong-park.glb", "thumbnailUrl": "/thumbs/arlong-park.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Arlong Park",
+          "description": "Uma torre de cinco andares atrás de uma muralha de pedra, com uma piscina que se abre para o mar. Arlong a construiu com o dinheiro que tira das vinte cidades e vilas que domina, e é daqui que planeja conquistar todo o East Blue. No último andar há uma sala cheia de cartas náuticas. Todas foram desenhadas por Nami."
+        }
+      }
     }
   ],
   "arcIslands": [
@@ -115,7 +144,9 @@
     { "id": 4, "arcId": 2, "islandId": 4, "order": 1 },
     { "id": 5, "arcId": 3, "islandId": 5, "order": 1 },
     { "id": 6, "arcId": 3, "islandId": 6, "order": 2 },
-    { "id": 7, "arcId": 4, "islandId": 7, "order": 1 }
+    { "id": 7, "arcId": 4, "islandId": 7, "order": 1 },
+    { "id": 8, "arcId": 5, "islandId": 8, "order": 1 },
+    { "id": 9, "arcId": 5, "islandId": 9, "order": 2 }
   ],
   "characterVersions": [
     {
@@ -499,6 +530,114 @@
         "pt": {
           "alias": "Fullbody", "epithet": "Punho de Ferro",
           "description": "Um tenente vaidoso da Marinha que vai ao Baratie para impressionar a acompanhante. Entende pouco de vinho e menos ainda da hora de ficar quieto."
+        }
+      }
+    },
+    {
+      "id": 33, "characterId": 10, "arcId": 5,
+      "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/nami-2.png",
+      "description": "At ten she made a deal with the man who killed her mother: a hundred million berries for her village. For eight years she drew maps for Arlong, robbed pirates and let everyone think that she had sold herself. When the deal turns out to be a lie, she asks for help for the first time. She joins Luffy's crew for good, as its navigator, still dreaming of a map of the whole world.",
+      "translations": {
+        "pt": {
+          "alias": "Nami", "epithet": "",
+          "description": "Aos dez anos, fez um acordo com o homem que matou a sua mãe: cem milhões de berries pela sua vila. Durante oito anos desenhou mapas para Arlong, roubou piratas e deixou que todos pensassem que tinha se vendido. Quando o acordo se revela uma mentira, pede ajuda pela primeira vez. Entra de vez para a tripulação de Luffy, como navegadora, ainda sonhando com um mapa do mundo inteiro."
+        }
+      }
+    },
+    {
+      "id": 34, "characterId": 33, "arcId": 5,
+      "alias": "Arlong", "epithet": "the Saw", "bounty": 20000000, "status": "Alive",
+      "factionId": 10, "imageUrl": "/portraits/arlong-1.png",
+      "description": "A sawshark fish-man with the highest bounty in the East Blue. He believes that fish-men were born to rule and treats humans as an inferior race that has to pay to live. He keeps his word only in the way that suits him. He bites through stone and wields a huge saw-toothed sword, Kiribachi.",
+      "translations": {
+        "pt": {
+          "alias": "Arlong", "epithet": "o Serra",
+          "description": "Um homem-peixe tubarão-serra com a maior recompensa do East Blue. Acredita que os homens-peixe nasceram para mandar e trata os humanos como uma raça inferior, que precisa pagar para viver. Só cumpre a palavra do jeito que lhe convém. Morde pedra e empunha uma enorme espada de dentes de serra, a Kiribachi."
+        }
+      }
+    },
+    {
+      "id": 35, "characterId": 34, "arcId": 5,
+      "alias": "Hatchan", "epithet": "Six-Sword Style", "bounty": 8000000, "status": "Alive",
+      "factionId": 10, "imageUrl": "/portraits/hatchan-1.png",
+      "description": "An octopus fish-man who fights with six swords, one in each arm. He is cheerful and easily distracted, and gives Zoro a ride to the village without realizing who he is.",
+      "translations": {
+        "pt": {
+          "alias": "Hatchan", "epithet": "Estilo de Seis Espadas",
+          "description": "Um homem-peixe polvo que luta com seis espadas, uma em cada braço. É alegre, se distrai fácil e chega a dar carona a Zoro até a vila sem perceber quem ele é."
+        }
+      }
+    },
+    {
+      "id": 36, "characterId": 35, "arcId": 5,
+      "alias": "Kuroobi", "epithet": "", "bounty": 9000000, "status": "Alive",
+      "factionId": 10, "imageUrl": "/portraits/kuroobi-1.png",
+      "description": "A ray fish-man and a master of Fish-Man Karate, whose blows hit harder underwater. Of Arlong's officers, he is the one who trusts Nami the least.",
+      "translations": {
+        "pt": {
+          "alias": "Kuroobi", "epithet": "",
+          "description": "Um homem-peixe arraia, mestre do Karatê dos Homens-Peixe, com golpes que batem mais forte debaixo d'água. Dos oficiais de Arlong, é o que menos confia em Nami."
+        }
+      }
+    },
+    {
+      "id": 37, "characterId": 36, "arcId": 5,
+      "alias": "Chew", "epithet": "", "bounty": 5500000, "status": "Alive",
+      "factionId": 10, "imageUrl": "/portraits/chew-1.png",
+      "description": "A fish-man who spits water with the force of a bullet. He chases Usopp away from the battle, sure that it will be an easy win.",
+      "translations": {
+        "pt": {
+          "alias": "Chew", "epithet": "",
+          "description": "Um homem-peixe que cospe água com a força de uma bala. Persegue Usopp para longe da batalha, certo de que vai ser uma vitória fácil."
+        }
+      }
+    },
+    {
+      "id": 38, "characterId": 37, "arcId": 5,
+      "alias": "Bell-mère", "epithet": "", "bounty": null, "status": "Deceased",
+      "factionId": 5, "imageUrl": "/portraits/bell-mere-1.png",
+      "description": "A former Marine who grew tangerines in Cocoyasi and raised two girls she found on a battlefield. Stubborn, poor and proud of her daughters. She died so that nobody could say she was not their mother.",
+      "translations": {
+        "pt": {
+          "alias": "Bell-mère", "epithet": "",
+          "description": "Uma ex-marinheira que plantava tangerinas em Cocoyasi e criou duas meninas que encontrou num campo de batalha. Teimosa, pobre e orgulhosa das filhas. Morreu para que ninguém pudesse dizer que não era a mãe delas."
+        }
+      }
+    },
+    {
+      "id": 39, "characterId": 38, "arcId": 5,
+      "alias": "Nojiko", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/nojiko-1.png",
+      "description": "Nami's older sister, raised by the same mother and just as stubborn. She looks after the tangerine grove and was the only person Nami trusted with the truth.",
+      "translations": {
+        "pt": {
+          "alias": "Nojiko", "epithet": "",
+          "description": "A irmã mais velha de Nami, criada pela mesma mãe e tão teimosa quanto ela. Cuida do pomar de tangerinas e foi a única pessoa a quem Nami confiou a verdade."
+        }
+      }
+    },
+    {
+      "id": 40, "characterId": 39, "arcId": 5,
+      "alias": "Genzo", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/genzo-1.png",
+      "description": "The village policeman, with a pinwheel on his hat and scars from the day he tried to stop Arlong from killing Bell-mère. He spent years pretending to despise the girl he was most proud of.",
+      "translations": {
+        "pt": {
+          "alias": "Genzo", "epithet": "",
+          "description": "O policial da vila, com um cata-vento no chapéu e cicatrizes do dia em que tentou impedir Arlong de matar Bell-mère. Passou anos fingindo desprezar a garota de quem mais se orgulhava."
+        }
+      }
+    },
+    {
+      "id": 41, "characterId": 40, "arcId": 5,
+      "alias": "Nezumi", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "/portraits/nezumi-1.png",
+      "description": "A Marine captain with whiskers like a mouse and a price to match. He takes Arlong's money to keep the islands' suffering out of every report.",
+      "translations": {
+        "pt": {
+          "alias": "Nezumi", "epithet": "",
+          "description": "Um capitão da Marinha com bigodes de rato e um preço à altura. Recebe dinheiro de Arlong para que o sofrimento das ilhas não apareça em nenhum relatório."
         }
       }
     }
@@ -1020,6 +1159,193 @@
           "description": "Yosaku volta com notícias de Nami, e Sanji decide partir com eles. Depois de tantos anos aos gritos, nem ele nem Zeff sabem se despedir. Da sacada, o velho só avisa para ele não pegar um resfriado. Sanji desaba, se curva e agradece por tudo. Os dois se separam em lágrimas, e os cozinheiros também."
         }
       }
+    },
+    {
+      "id": 48, "arcIslandId": 8, "order": 1, "type": "Lore",
+      "title": "Bell-mère's Daughters",
+      "description": "Bell-mère was a Marine who came back from a battlefield with two orphans in her arms: Nojiko, still a small child, and Nami, a baby. She raised them on her own, living off a tangerine grove and almost always short of money. Nami drew maps and dreamed of charting the whole world. One day, in an argument, she said that they were not a real family, and Bell-mère slapped her. Nami ran off to Genzo's house.",
+      "translations": {
+        "pt": {
+          "title": "As Filhas de Bell-mère",
+          "description": "Bell-mère era uma marinheira que voltou de um campo de batalha com duas órfãs nos braços: Nojiko, ainda pequena, e Nami, um bebê. Criou as duas sozinha, vivendo de um pomar de tangerinas e quase sempre sem dinheiro. Nami desenhava mapas e sonhava em mapear o mundo inteiro. Um dia, numa discussão, disse que elas não eram uma família de verdade, e Bell-mère lhe deu um tapa. Nami fugiu para a casa de Genzo."
+        }
+      }
+    },
+    {
+      "id": 49, "arcIslandId": 8, "order": 2, "type": "Lore",
+      "title": "The Price of a Life",
+      "description": "Then Arlong landed on the island and set a price: a hundred thousand berries per adult and fifty thousand per child, every month. Whoever could not pay would die. Bell-mère's house was hidden among the trees, and Genzo wanted the girls to slip away unnoticed. She had just enough money for herself. She handed it over for her two daughters instead, because she would not deny being their mother, and Arlong shot her in front of them.",
+      "translations": {
+        "pt": {
+          "title": "O Preço de uma Vida",
+          "description": "Foi então que Arlong desembarcou na ilha e estabeleceu um preço: cem mil berries por adulto e cinquenta mil por criança, todo mês. Quem não pudesse pagar morreria. A casa de Bell-mère ficava escondida entre as árvores, e Genzo queria que as meninas fugissem sem ninguém notar. Ela tinha dinheiro só para si mesma. Preferiu entregá-lo pelas duas filhas, porque não aceitou negar que era mãe delas, e Arlong atirou nela na frente das meninas."
+        }
+      }
+    },
+    {
+      "id": 50, "arcIslandId": 8, "order": 3, "type": "Lore",
+      "title": "A Hundred Million Berries",
+      "description": "Arlong saw Nami's maps and took her away to draw for him. She came back with his mark on her shoulder and her pockets full of money, and the village turned its back on her. She told the truth only to Nojiko: she had made a deal to buy Cocoyasi for a hundred million berries, and she would steal from pirates until she had it all. She was ten years old.",
+      "translations": {
+        "pt": {
+          "title": "Cem Milhões de Berries",
+          "description": "Arlong viu os mapas de Nami e a levou embora para desenhar para ele. Ela voltou com a marca dele no ombro e os bolsos cheios de dinheiro, e a vila lhe virou as costas. Contou a verdade só para Nojiko: tinha feito um acordo para comprar Cocoyasi por cem milhões de berries, e roubaria de piratas até juntar tudo. Tinha dez anos."
+        }
+      }
+    },
+    {
+      "id": 51, "arcIslandId": 8, "order": 4, "type": "Lore",
+      "title": "Usopp Saves Genzo",
+      "description": "Usopp goes ashore looking for Nami and walks through Gosa, a whole town left in ruins because it failed to pay. Nojiko knocks him out before he gets himself killed. Then Arlong comes to Cocoyasi to execute Genzo, who was found with a weapon. Usopp fires at the fish-man from a rooftop, regrets it at once, and runs for his life. Genzo is still alive.",
+      "translations": {
+        "pt": {
+          "title": "Usopp Salva Genzo",
+          "description": "Usopp desembarca à procura de Nami e atravessa Gosa, uma cidade inteira deixada em ruínas por não conseguir pagar. Nojiko o põe para dormir antes que ele acabe morto. Depois Arlong vai a Cocoyasi executar Genzo, que foi pego com uma arma. Do alto de um telhado, Usopp atira no homem-peixe, se arrepende na mesma hora e corre para salvar a pele. Genzo continua vivo."
+        }
+      }
+    },
+    {
+      "id": 52, "arcIslandId": 8, "order": 5, "type": "Lore",
+      "title": "The Stolen Savings",
+      "description": "Nami is only seven million short when a Marine captain, Nezumi, comes for the money she has been hiding. He says it is stolen property. He is on Arlong's payroll, and Nojiko is shot trying to stop him. Arlong laughs at Nami's accusation: he never broke the deal, he only let somebody else take the money. She can always start over from zero.",
+      "translations": {
+        "pt": {
+          "title": "O Dinheiro Roubado",
+          "description": "Faltam só sete milhões para Nami quando um capitão da Marinha, Nezumi, aparece atrás do dinheiro que ela vinha escondendo. Diz que é produto de roubo. Ele é pago por Arlong, e Nojiko leva um tiro tentando impedi-lo. Arlong ri da acusação de Nami: não quebrou o acordo, só deixou que outra pessoa levasse o dinheiro. Ela sempre pode recomeçar do zero."
+        }
+      }
+    },
+    {
+      "id": 53, "arcIslandId": 8, "order": 6, "type": "Lore",
+      "title": "Help Me",
+      "description": "The villagers take up arms to face Arlong. Genzo tells Nami what none of them had ever told her: they knew about her deal all along, from Nojiko, and kept quiet so as not to weigh on her even more. Alone, she stabs the mark on her shoulder again and again until Luffy holds her hand. In tears, she asks him for help. He puts his straw hat on her head and sets off for Arlong Park with Zoro, Sanji and Usopp.",
+      "translations": {
+        "pt": {
+          "title": "Me Ajuda",
+          "description": "Os moradores pegam em armas para enfrentar Arlong. Genzo conta a Nami o que nenhum deles tinha contado: todos sabiam do acordo, por Nojiko, e ficaram calados para não pesar ainda mais sobre ela. Sozinha, ela crava a faca na marca do ombro, de novo e de novo, até Luffy segurar a sua mão. Aos prantos, pede ajuda a ele. Luffy põe o chapéu de palha na cabeça dela e parte para Arlong Park com Zoro, Sanji e Usopp."
+        }
+      }
+    },
+    {
+      "id": 54, "arcIslandId": 8, "order": 7, "type": "Lore",
+      "title": "The Pinwheel",
+      "description": "The whole village celebrates its freedom. Nami covers Arlong's mark with a new tattoo, a tangerine and a pinwheel, and decides at Bell-mère's grave that she is going to be a pirate. Genzo had always worn a pinwheel on his hat, because it was the only thing that made her laugh when she was a baby. He leaves it on the grave. Nobody here needs it to smile anymore.",
+      "translations": {
+        "pt": {
+          "title": "O Cata-Vento",
+          "description": "A vila inteira comemora a liberdade. Nami cobre a marca de Arlong com uma nova tatuagem, uma tangerina e um cata-vento, e decide diante do túmulo de Bell-mère que vai ser pirata. Genzo sempre usou um cata-vento no chapéu, porque era a única coisa que a fazia rir quando era bebê. Ele o deixa no túmulo. Ninguém ali precisa mais dele para sorrir."
+        }
+      }
+    },
+    {
+      "id": 55, "arcIslandId": 8, "order": 8, "type": "Lore",
+      "title": "A Thief's Goodbye",
+      "description": "At dawn the village gathers at the shore to say thank you, and Nami runs straight through the crowd without stopping. Only when she is already on her way to the Going Merry do they notice what she did: she left them all the money she had saved, and took every one of their wallets. She waves goodbye from the ship. Johnny and Yosaku go back to bounty hunting, and the crew sails on with a navigator.",
+      "translations": {
+        "pt": {
+          "title": "A Despedida de uma Ladra",
+          "description": "Ao amanhecer, a vila se reúne na praia para agradecer, e Nami atravessa a multidão correndo, sem parar. Só quando ela já está indo para o Going Merry eles percebem o que aconteceu: Nami deixou para a vila todo o dinheiro que tinha juntado e levou a carteira de cada um. Do navio, ela se despede acenando. Johnny e Yosaku voltam a caçar recompensas, e a tripulação segue viagem com uma navegadora."
+        }
+      }
+    },
+    {
+      "id": 56, "arcIslandId": 9, "order": 1, "type": "Lore",
+      "title": "The Woman with Arlong's Mark",
+      "description": "Zoro is captured and brought before Arlong, and he finds out that Nami is an officer of the crew that rules the island. To test her, he throws himself into the pool with his hands tied. She dives in and pulls him out. Later, when nobody is looking, she sets him free and tells him to stay out of it.",
+      "translations": {
+        "pt": {
+          "title": "A Mulher com a Marca de Arlong",
+          "description": "Zoro é capturado, levado até Arlong e descobre que Nami é uma oficial do bando que manda na ilha. Para testá-la, se joga na piscina com as mãos amarradas. Ela mergulha e o tira de lá. Mais tarde, quando ninguém está olhando, o solta e manda que ele não se meta."
+        }
+      }
+    },
+    {
+      "id": 57, "arcIslandId": 9, "order": 2, "type": "Lore",
+      "title": "Nami Kills Usopp",
+      "description": "The fish-men catch Usopp and begin to suspect that Nami is protecting her old friends. To prove her loyalty, she stabs him in front of everyone and pushes him into the water. Johnny sees it from the bushes and takes the news to Luffy, who does not believe a word of it. He is right: the blade went through Nami's own hand, and Usopp swam away without a scratch.",
+      "translations": {
+        "pt": {
+          "title": "Nami Mata Usopp",
+          "description": "Os homens-peixe pegam Usopp e começam a desconfiar que Nami está protegendo os antigos companheiros. Para provar lealdade, ela o esfaqueia na frente de todos e o empurra na água. Johnny vê tudo do meio dos arbustos e leva a notícia a Luffy, que não acredita em nada daquilo. Ele tem razão: a lâmina atravessou a mão da própria Nami, e Usopp saiu nadando sem um arranhão."
+        }
+      }
+    },
+    {
+      "id": 58, "arcIslandId": 9, "order": 3, "type": "Combat",
+      "title": "Luffy Breaks the Gate",
+      "description": "Johnny and Yosaku are guarding the entrance, beaten up, so that the villagers do not throw their lives away. They step aside for Luffy, who tears down the gate and sends Arlong flying into a wall with one punch, for making his navigator cry. Hatchan calls Momoo, a giant sea cow. Luffy plants his feet in the ground, grabs it by the horns and spins it around, sweeping the fish-men away.",
+      "translations": {
+        "pt": {
+          "title": "Luffy Derruba o Portão",
+          "description": "Johnny e Yosaku guardam a entrada, machucados, para que os moradores não joguem a vida fora. Eles abrem passagem para Luffy, que derruba o portão e joga Arlong contra uma parede com um soco, por ter feito a sua navegadora chorar. Hatchan chama Momoo, uma vaca-marinha gigante. Luffy finca os pés no chão, a agarra pelos chifres e a faz girar, varrendo os homens-peixe do pátio."
+        }
+      }
+    },
+    {
+      "id": 59, "arcIslandId": 9, "order": 4, "type": "Lore",
+      "title": "At the Bottom of the Water",
+      "description": "Luffy's feet are stuck in the concrete, and Arlong uses it against him: he throws him into the water with the block still attached. Somebody who ate a Devil Fruit cannot swim. Genzo and Nojiko dive in after him and stretch his neck until his head is out of the water, so that he can breathe. Later Sanji breaks the rock and sets him free.",
+      "translations": {
+        "pt": {
+          "title": "No Fundo da Água",
+          "description": "Os pés de Luffy ficam presos no concreto, e Arlong se aproveita disso: joga-o na água com o bloco ainda grudado. Quem comeu uma Akuma no Mi não sabe nadar. Genzo e Nojiko mergulham atrás dele e esticam o seu pescoço até a cabeça sair da água, para que possa respirar. Mais tarde, Sanji quebra a pedra e o solta."
+        }
+      }
+    },
+    {
+      "id": 60, "arcIslandId": 9, "order": 5, "type": "Combat",
+      "title": "Zoro Against Six Swords",
+      "description": "Zoro can barely stand. The wound Mihawk gave him opens up again in the middle of the fight. Hatchan has six arms and a sword in each. Zoro starts with a single blade, asks Johnny and Yosaku to lend him theirs, and takes him down.",
+      "translations": {
+        "pt": {
+          "title": "Zoro Contra Seis Espadas",
+          "description": "Zoro mal se aguenta em pé. O ferimento que Mihawk lhe deixou volta a se abrir no meio da luta. Hatchan tem seis braços e uma espada em cada um. Zoro começa com uma só lâmina, pede as de Johnny e Yosaku emprestadas e o derruba."
+        }
+      }
+    },
+    {
+      "id": 61, "arcIslandId": 9, "order": 6, "type": "Combat",
+      "title": "Sanji Fights Underwater",
+      "description": "To reach Luffy, Sanji jumps into the water, exactly where a fish-man is strongest. Kuroobi drags him deeper and deeper, and Sanji escapes by going for his gills. Back on dry land, he kicks him through the building.",
+      "translations": {
+        "pt": {
+          "title": "Sanji Luta Debaixo d'Água",
+          "description": "Para alcançar Luffy, Sanji pula na água, justamente onde um homem-peixe é mais forte. Kuroobi o arrasta cada vez mais para o fundo, e Sanji escapa atacando as guelras dele. De volta à terra firme, o atira para dentro do prédio com um chute."
+        }
+      }
+    },
+    {
+      "id": 62, "arcIslandId": 9, "order": 7, "type": "Combat",
+      "title": "Usopp Stops Pretending",
+      "description": "Chased by Chew, Usopp plays dead, and it works. Then he thinks about the others, who are fighting for real, and is ashamed. He goes back, soaks the fish-man in alcohol, sets him on fire and finishes the job with a hammer. This time he does not run.",
+      "translations": {
+        "pt": {
+          "title": "Usopp Para de Fingir",
+          "description": "Perseguido por Chew, Usopp se finge de morto, e funciona. Então pensa nos outros, que estão lutando de verdade, e sente vergonha. Volta, encharca o homem-peixe de álcool, põe fogo nele e termina o serviço com um martelo. Desta vez, ele não foge."
+        }
+      }
+    },
+    {
+      "id": 63, "arcIslandId": 9, "order": 8, "type": "Combat",
+      "title": "The Map Room",
+      "description": "Arlong breaks stone with his teeth, and a new set grows every time he loses one. The fight takes them to the top floor, to the room where Nami drew for eight years. Luffy picks up her pen, stained with blood, and understands. He breaks the desk, the charts and the walls, and brings Arlong down through every floor. The tower collapses. From the rubble, he shouts to Nami that she is his friend.",
+      "translations": {
+        "pt": {
+          "title": "A Sala dos Mapas",
+          "description": "Arlong quebra pedra com os dentes, e uma dentadura nova cresce cada vez que ele perde a anterior. A luta os leva ao último andar, à sala onde Nami desenhou durante oito anos. Luffy pega a caneta dela, manchada de sangue, e entende. Quebra a mesa, os mapas e as paredes, e desce com Arlong por todos os andares. A torre desaba. Do meio dos escombros, ele grita para Nami que ela é sua companheira."
+        }
+      }
+    },
+    {
+      "id": 64, "arcIslandId": 9, "order": 9, "type": "Combat",
+      "title": "Nezumi Comes for the Money",
+      "description": "Nezumi shows up to claim Arlong's treasure and the credit for his defeat. Zoro and the others give him the welcome he deserves. Nami lands the last blow and orders him to give back the money he took. He runs away swearing that the crew will regret it, and reports them to Marine headquarters.",
+      "translations": {
+        "pt": {
+          "title": "Nezumi Vem Buscar o Dinheiro",
+          "description": "Nezumi aparece para ficar com o tesouro de Arlong e com o mérito pela derrota dele. Zoro e os outros lhe dão a recepção que ele merece. Nami dá o último golpe e ordena que devolva o dinheiro que levou. Ele foge jurando que a tripulação vai se arrepender e a denuncia ao quartel-general da Marinha."
+        }
+      }
     }
   ],
   "eventParticipants": [
@@ -1210,6 +1536,87 @@
     { "eventId": 47, "characterVersionId": 24 },
     { "eventId": 47, "characterVersionId": 25 },
     { "eventId": 47, "characterVersionId": 1 },
-    { "eventId": 47, "characterVersionId": 31 }
+    { "eventId": 47, "characterVersionId": 31 },
+    { "eventId": 48, "characterVersionId": 38 },
+    { "eventId": 48, "characterVersionId": 33 },
+    { "eventId": 48, "characterVersionId": 39 },
+    { "eventId": 48, "characterVersionId": 40 },
+    { "eventId": 49, "characterVersionId": 34 },
+    { "eventId": 49, "characterVersionId": 38 },
+    { "eventId": 49, "characterVersionId": 33 },
+    { "eventId": 49, "characterVersionId": 39 },
+    { "eventId": 49, "characterVersionId": 40 },
+    { "eventId": 50, "characterVersionId": 33 },
+    { "eventId": 50, "characterVersionId": 34 },
+    { "eventId": 50, "characterVersionId": 39 },
+    { "eventId": 50, "characterVersionId": 40 },
+    { "eventId": 51, "characterVersionId": 17 },
+    { "eventId": 51, "characterVersionId": 39 },
+    { "eventId": 51, "characterVersionId": 40 },
+    { "eventId": 51, "characterVersionId": 34 },
+    { "eventId": 52, "characterVersionId": 41 },
+    { "eventId": 52, "characterVersionId": 33 },
+    { "eventId": 52, "characterVersionId": 39 },
+    { "eventId": 52, "characterVersionId": 40 },
+    { "eventId": 52, "characterVersionId": 34 },
+    { "eventId": 53, "characterVersionId": 33 },
+    { "eventId": 53, "characterVersionId": 40 },
+    { "eventId": 53, "characterVersionId": 1 },
+    { "eventId": 53, "characterVersionId": 5 },
+    { "eventId": 53, "characterVersionId": 22 },
+    { "eventId": 53, "characterVersionId": 17 },
+    { "eventId": 54, "characterVersionId": 33 },
+    { "eventId": 54, "characterVersionId": 39 },
+    { "eventId": 54, "characterVersionId": 40 },
+    { "eventId": 54, "characterVersionId": 1 },
+    { "eventId": 55, "characterVersionId": 33 },
+    { "eventId": 55, "characterVersionId": 40 },
+    { "eventId": 55, "characterVersionId": 39 },
+    { "eventId": 55, "characterVersionId": 1 },
+    { "eventId": 55, "characterVersionId": 5 },
+    { "eventId": 55, "characterVersionId": 22 },
+    { "eventId": 55, "characterVersionId": 17 },
+    { "eventId": 55, "characterVersionId": 30 },
+    { "eventId": 55, "characterVersionId": 31 },
+    { "eventId": 56, "characterVersionId": 5 },
+    { "eventId": 56, "characterVersionId": 33 },
+    { "eventId": 56, "characterVersionId": 34 },
+    { "eventId": 56, "characterVersionId": 30 },
+    { "eventId": 56, "characterVersionId": 17 },
+    { "eventId": 57, "characterVersionId": 33 },
+    { "eventId": 57, "characterVersionId": 17 },
+    { "eventId": 57, "characterVersionId": 34 },
+    { "eventId": 57, "characterVersionId": 37 },
+    { "eventId": 57, "characterVersionId": 36 },
+    { "eventId": 57, "characterVersionId": 30 },
+    { "eventId": 58, "characterVersionId": 1 },
+    { "eventId": 58, "characterVersionId": 34 },
+    { "eventId": 58, "characterVersionId": 35 },
+    { "eventId": 58, "characterVersionId": 5 },
+    { "eventId": 58, "characterVersionId": 22 },
+    { "eventId": 58, "characterVersionId": 17 },
+    { "eventId": 58, "characterVersionId": 30 },
+    { "eventId": 58, "characterVersionId": 31 },
+    { "eventId": 59, "characterVersionId": 1 },
+    { "eventId": 59, "characterVersionId": 34 },
+    { "eventId": 59, "characterVersionId": 40 },
+    { "eventId": 59, "characterVersionId": 39 },
+    { "eventId": 59, "characterVersionId": 22 },
+    { "eventId": 60, "characterVersionId": 5 },
+    { "eventId": 60, "characterVersionId": 35 },
+    { "eventId": 60, "characterVersionId": 30 },
+    { "eventId": 60, "characterVersionId": 31 },
+    { "eventId": 61, "characterVersionId": 22 },
+    { "eventId": 61, "characterVersionId": 36 },
+    { "eventId": 61, "characterVersionId": 1 },
+    { "eventId": 62, "characterVersionId": 17 },
+    { "eventId": 62, "characterVersionId": 37 },
+    { "eventId": 63, "characterVersionId": 1 },
+    { "eventId": 63, "characterVersionId": 34 },
+    { "eventId": 63, "characterVersionId": 33 },
+    { "eventId": 64, "characterVersionId": 41 },
+    { "eventId": 64, "characterVersionId": 5 },
+    { "eventId": 64, "characterVersionId": 33 },
+    { "eventId": 64, "characterVersionId": 1 }
   ]
 }

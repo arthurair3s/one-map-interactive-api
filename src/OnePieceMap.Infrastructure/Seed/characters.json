@@ -31,6 +31,14 @@
     { "id": 29, "name": "Dracule Mihawk", "slug": "mihawk" },
     { "id": 30, "name": "Johnny", "slug": "johnny" },
     { "id": 31, "name": "Yosaku", "slug": "yosaku" },
-    { "id": 32, "name": "Fullbody", "slug": "fullbody" }
+    { "id": 32, "name": "Fullbody", "slug": "fullbody" },
+    { "id": 33, "name": "Arlong", "slug": "arlong" },
+    { "id": 34, "name": "Hatchan", "slug": "hatchan" },
+    { "id": 35, "name": "Kuroobi", "slug": "kuroobi" },
+    { "id": 36, "name": "Chew", "slug": "chew" },
+    { "id": 37, "name": "Bell-mère", "slug": "bell-mere" },
+    { "id": 38, "name": "Nojiko", "slug": "nojiko" },
+    { "id": 39, "name": "Genzo", "slug": "genzo" },
+    { "id": 40, "name": "Nezumi", "slug": "nezumi" }
   ]
 }
