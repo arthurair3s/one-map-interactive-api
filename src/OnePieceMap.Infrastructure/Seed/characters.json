@@ -20,6 +20,17 @@
     { "id": 18, "name": "Kaya", "slug": "kaya" },
     { "id": 19, "name": "Kuro", "slug": "kuro" },
     { "id": 20, "name": "Jango", "slug": "jango" },
-    { "id": 21, "name": "Merry", "slug": "merry" }
+    { "id": 21, "name": "Merry", "slug": "merry" },
+    { "id": 22, "name": "Sanji", "slug": "sanji" },
+    { "id": 23, "name": "Zeff", "slug": "zeff" },
+    { "id": 24, "name": "Patty", "slug": "patty" },
+    { "id": 25, "name": "Carne", "slug": "carne" },
+    { "id": 26, "name": "Krieg", "slug": "krieg" },
+    { "id": 27, "name": "Gin", "slug": "gin" },
+    { "id": 28, "name": "Pearl", "slug": "pearl" },
+    { "id": 29, "name": "Dracule Mihawk", "slug": "mihawk" },
+    { "id": 30, "name": "Johnny", "slug": "johnny" },
+    { "id": 31, "name": "Yosaku", "slug": "yosaku" },
+    { "id": 32, "name": "Fullbody", "slug": "fullbody" }
   ]
 }

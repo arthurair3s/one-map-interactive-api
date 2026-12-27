@@ -5,7 +5,8 @@
     { "id": 2, "name": "Orange Town", "slug": "orange-town", "order": 2, "globalOrder": 2,
       "translations": { "pt": { "name": "Cidade Laranja (Orange Town)" } } },
     { "id": 3, "name": "Syrup Village", "slug": "syrup-village", "order": 3, "globalOrder": 3,
-      "translations": { "pt": { "name": "Vila Syrup (Syrup Village)" } } }
+      "translations": { "pt": { "name": "Vila Syrup (Syrup Village)" } } },
+    { "id": 4, "name": "Baratie", "slug": "baratie", "order": 4, "globalOrder": 4 }
   ],
   "islands": [
     {
@@ -91,6 +92,20 @@
           "description": "Uma vila tranquila das Ilhas Gecko, no alto de uma ilha cercada de penhascos. Só duas ladeiras sobem do mar, e uma é igual à outra. A maior casa é de Kaya, uma jovem herdeira que vive doente desde que perdeu os pais. Toda manhã, um garoto chamado Usopp corre pelas ruas gritando que os piratas estão chegando. Ninguém mais acredita nele, e isso vira um problema no dia em que é verdade."
         }
       }
+    },
+    {
+      "id": 7, "name": "Baratie", "slug": "baratie",
+      "description": "A restaurant that sails the East Blue, built in the shape of a fish, with the head at the bow and the tail at the stern. Its owner is Zeff, once a pirate captain, and his cooks fight as well as they cook. Anyone who is hungry can eat here, whatever side of the law they are on. When customers cross the line, a wooden deck rises around the ship and becomes an arena.",
+      "coordinateX": -1080.7, "coordinateY": 0, "coordinateZ": 704,
+      "rotationY": 0, "scale": 0.427,
+      "modelUrl": "/models/baratie.glb", "thumbnailUrl": "/thumbs/baratie.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Baratie",
+          "description": "Um restaurante que navega pelo East Blue, construído em forma de peixe, com a cabeça na proa e a cauda na popa. O dono é Zeff, que já foi capitão pirata, e os cozinheiros dele brigam tão bem quanto cozinham. Quem tem fome pode comer aqui, esteja do lado da lei ou não. Quando a clientela passa dos limites, um convés de madeira se ergue em volta do navio e vira uma arena."
+        }
+      }
     }
   ],
   "arcIslands": [
@@ -99,7 +114,8 @@
     { "id": 2, "arcId": 1, "islandId": 2, "order": 3 },
     { "id": 4, "arcId": 2, "islandId": 4, "order": 1 },
     { "id": 5, "arcId": 3, "islandId": 5, "order": 1 },
-    { "id": 6, "arcId": 3, "islandId": 6, "order": 2 }
+    { "id": 6, "arcId": 3, "islandId": 6, "order": 2 },
+    { "id": 7, "arcId": 4, "islandId": 7, "order": 1 }
   ],
   "characterVersions": [
     {
@@ -351,6 +367,138 @@
         "pt": {
           "alias": "Merry", "epithet": "",
           "description": "O mordomo leal de Kaya e o projetista do navio que leva o seu nome. Kuro o fere gravemente na noite anterior ao ataque, mas ele resiste, conta a verdade a Kaya e se recupera a tempo de ver o Going Merry partir."
+        }
+      }
+    },
+    {
+      "id": 22, "characterId": 22, "arcId": 4,
+      "alias": "Sanji", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/sanji-1.png",
+      "description": "The sous chef of the Baratie. He fights only with his legs, because a cook's hands are for cooking, and he cannot stand to see food wasted or a person go hungry. As a boy he nearly starved to death beside Zeff, and he feels he owes the old man his life. His dream is to find the All Blue, a sea where fish from every ocean swim together.",
+      "translations": {
+        "pt": {
+          "alias": "Sanji", "epithet": "",
+          "description": "O subchefe do Baratie. Luta só com as pernas, porque as mãos de um cozinheiro são para cozinhar, e não suporta ver comida desperdiçada nem gente com fome. Quando menino, quase morreu de fome ao lado de Zeff, e sente que deve a vida ao velho. Seu sonho é encontrar o All Blue, um mar onde nadam juntos os peixes de todos os oceanos."
+        }
+      }
+    },
+    {
+      "id": 23, "characterId": 23, "arcId": 4,
+      "alias": "Zeff", "epithet": "Red-Leg", "bounty": null, "status": "Alive",
+      "factionId": 8, "imageUrl": "/portraits/zeff-1.png",
+      "description": "The owner and head chef of the Baratie, a former pirate captain who sailed the Grand Line and was feared for his kicks. He lost a leg in a shipwreck and gave up piracy. He raised Sanji with shouting and kicks, and taught him everything he knows, in the kitchen and in a fight.",
+      "translations": {
+        "pt": {
+          "alias": "Zeff", "epithet": "Perna Vermelha",
+          "description": "O dono e chefe de cozinha do Baratie, um ex-capitão pirata que navegou pela Grand Line e era temido pelos seus chutes. Perdeu uma perna num naufrágio e largou a pirataria. Criou Sanji aos gritos e pontapés, e lhe ensinou tudo o que sabe, na cozinha e na briga."
+        }
+      }
+    },
+    {
+      "id": 24, "characterId": 24, "arcId": 4,
+      "alias": "Patty", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 8, "imageUrl": "/portraits/patty-1.png",
+      "description": "A burly cook who treats paying customers like royalty and throws out everybody else. He argues with Sanji all day long. When Krieg attacks, he is one of the first to go out and defend the restaurant.",
+      "translations": {
+        "pt": {
+          "alias": "Patty", "epithet": "",
+          "description": "Um cozinheiro grandalhão que trata como rei quem paga a conta e põe todos os outros para fora. Discute com Sanji o dia inteiro. Quando Krieg ataca, é um dos primeiros a sair para defender o restaurante."
+        }
+      }
+    },
+    {
+      "id": 25, "characterId": 25, "arcId": 4,
+      "alias": "Carne", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 8, "imageUrl": "/portraits/carne-1.png",
+      "description": "A senior cook who works and fights side by side with Patty. The two of them pilot the ship's fish head, which comes loose and turns into a small gunboat.",
+      "translations": {
+        "pt": {
+          "alias": "Carne", "epithet": "",
+          "description": "Um cozinheiro veterano que trabalha e luta ao lado de Patty. Os dois pilotam a cabeça de peixe do navio, que se solta e vira um pequeno barco com canhão."
+        }
+      }
+    },
+    {
+      "id": 26, "characterId": 26, "arcId": 4,
+      "alias": "Don Krieg", "epithet": "Foul-Play", "bounty": 17000000, "status": "Alive",
+      "factionId": 9, "imageUrl": "/portraits/krieg-1.png",
+      "description": "The commander of the largest pirate fleet in the East Blue, with fifty ships and five thousand men. He trusts in numbers, in his armor and in hidden weapons, and a promise means nothing to him. A single man destroyed his fleet on the Grand Line. He comes back starving, with only his flagship left, and plans to try again.",
+      "translations": {
+        "pt": {
+          "alias": "Don Krieg", "epithet": "Golpe Baixo",
+          "description": "O comandante da maior frota pirata do East Blue, com cinquenta navios e cinco mil homens. Confia nos números, na armadura e em armas escondidas, e para ele uma promessa não vale nada. Um único homem destruiu a sua frota na Grand Line. Volta morrendo de fome, só com o navio principal, e planeja tentar de novo."
+        }
+      }
+    },
+    {
+      "id": 27, "characterId": 27, "arcId": 4,
+      "alias": "Gin", "epithet": "Man-Demon", "bounty": 12000000, "status": "Alive",
+      "factionId": 9, "imageUrl": "/portraits/gin-1.png",
+      "description": "Krieg's combat commander, who fights with a pair of tonfas tipped with iron balls. He admires his captain above anyone else. He was starving when Sanji gave him a plate of food and asked for nothing, and that kindness puts him between two loyalties.",
+      "translations": {
+        "pt": {
+          "alias": "Gin", "epithet": "Homem-Demônio",
+          "description": "O comandante de combate de Krieg, que luta com um par de tonfas com bolas de ferro na ponta. Admira o capitão acima de qualquer pessoa. Estava morrendo de fome quando Sanji lhe deu um prato de comida sem pedir nada em troca, e essa gentileza o deixa dividido entre duas lealdades."
+        }
+      }
+    },
+    {
+      "id": 28, "characterId": 28, "arcId": 4,
+      "alias": "Pearl", "epithet": "Iron Wall", "bounty": null, "status": "Alive",
+      "factionId": 9, "imageUrl": "/portraits/pearl-1.png",
+      "description": "The commander of Krieg's second unit, covered in iron shields from head to toe. He is proud of never having bled in a fight. When it finally happens, he panics and sets everything around him on fire.",
+      "translations": {
+        "pt": {
+          "alias": "Pearl", "epithet": "Parede de Ferro",
+          "description": "O comandante da segunda unidade de Krieg, coberto de escudos de ferro dos pés à cabeça. Tem orgulho de nunca ter sangrado numa luta. Quando isso enfim acontece, entra em pânico e põe fogo em tudo à sua volta."
+        }
+      }
+    },
+    {
+      "id": 29, "characterId": 29, "arcId": 4,
+      "alias": "Dracule Mihawk", "epithet": "Hawk-Eyes", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/mihawk-1.png",
+      "description": "The strongest swordsman in the world, the man Zoro has sworn to surpass. He travels alone in a boat shaped like a coffin and carries a black sword taller than most people. He destroyed Krieg's fleet by himself and followed the last ship all the way to the East Blue.",
+      "translations": {
+        "pt": {
+          "alias": "Dracule Mihawk", "epithet": "Olhos de Falcão",
+          "description": "O espadachim mais forte do mundo, o homem que Zoro jurou superar. Viaja sozinho num barco em forma de caixão e carrega uma espada negra maior que a maioria das pessoas. Destruiu sozinho a frota de Krieg e seguiu o último navio até o East Blue."
+        }
+      }
+    },
+    {
+      "id": 30, "characterId": 30, "arcId": 4,
+      "alias": "Johnny", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/johnny-1.png",
+      "description": "A bounty hunter who used to work with Zoro. He is the one who tells the crew about a restaurant on the sea where they might find a cook.",
+      "translations": {
+        "pt": {
+          "alias": "Johnny", "epithet": "",
+          "description": "Um caçador de recompensas que trabalhava com Zoro. É ele quem conta à tripulação que existe um restaurante no mar onde talvez encontrem um cozinheiro."
+        }
+      }
+    },
+    {
+      "id": 31, "characterId": 31, "arcId": 4,
+      "alias": "Yosaku", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/yosaku-1.png",
+      "description": "Johnny's partner. He is close to death when the crew meets him, and Nami saves him because she recognizes scurvy, the illness of sailors who go too long without fresh fruit. Later he brings back the news of where she went.",
+      "translations": {
+        "pt": {
+          "alias": "Yosaku", "epithet": "",
+          "description": "O parceiro de Johnny. Está quase morrendo quando a tripulação o conhece, e Nami o salva porque reconhece o escorbuto, a doença de quem passa tempo demais no mar sem frutas frescas. Mais tarde, é ele quem traz a notícia de para onde ela foi."
+        }
+      }
+    },
+    {
+      "id": 32, "characterId": 32, "arcId": 4,
+      "alias": "Fullbody", "epithet": "Ironfist", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "/portraits/fullbody-1.png",
+      "description": "A vain Marine lieutenant who comes to the Baratie to impress his date. He knows very little about wine and even less about when to stop talking.",
+      "translations": {
+        "pt": {
+          "alias": "Fullbody", "epithet": "Punho de Ferro",
+          "description": "Um tenente vaidoso da Marinha que vai ao Baratie para impressionar a acompanhante. Entende pouco de vinho e menos ainda da hora de ficar quieto."
         }
       }
     }
@@ -751,6 +899,127 @@
           "description": "Para agradecer, Kaya dá um navio à tripulação de Luffy: o Going Merry, projetado por Merry, com uma cabeça de carneiro na proa. Usopp desce a ladeira com uma mochila enorme, pronto para partir sozinho. Luffy e Zoro mandam que ele suba logo a bordo: para eles, Usopp já é da tripulação."
         }
       }
+    },
+    {
+      "id": 37, "arcIslandId": 7, "order": 1, "type": "Lore",
+      "title": "A Cannonball for the Restaurant",
+      "description": "The crew still has nobody who can cook, so Johnny and Yosaku guide them to a restaurant at sea. As they arrive, a Marine ship fires on the Going Merry. Luffy bounces the cannonball away, and it crashes into the Baratie and hurts Zeff. To pay for the damage, he has to work there for a year.",
+      "translations": {
+        "pt": {
+          "title": "Uma Bala de Canhão no Restaurante",
+          "description": "A tripulação continua sem ninguém que saiba cozinhar, e Johnny e Yosaku a guiam até um restaurante no mar. Na chegada, um navio da Marinha atira no Going Merry. Luffy rebate a bala de canhão, que acerta o Baratie e machuca Zeff. Para pagar o prejuízo, vai ter que trabalhar ali por um ano."
+        }
+      }
+    },
+    {
+      "id": 38, "arcIslandId": 7, "order": 2, "type": "Lore",
+      "title": "A Plate for a Hungry Man",
+      "description": "Fullbody gets a wine wrong in front of his date, and Sanji corrects him. To get even, he drops a bug in his own soup and slams the table, ruining the meal, and Sanji kicks him to the floor. Then Gin stumbles in, starving and with no money, and Patty beats him and throws him out. Sanji takes him a plate of food outside. Luffy sees it and decides he has found his cook, but Sanji says no.",
+      "translations": {
+        "pt": {
+          "title": "Um Prato para Quem Tem Fome",
+          "description": "Fullbody erra o vinho na frente da acompanhante, e Sanji o corrige. Para se vingar, ele põe um inseto na própria sopa e golpeia a mesa, estragando a refeição, e Sanji o derruba a pontapés. Depois Gin entra cambaleando, faminto e sem dinheiro, e Patty lhe dá uma surra e o põe para fora. Sanji leva um prato de comida para ele do lado de fora. Luffy vê e decide que achou o seu cozinheiro, mas Sanji recusa."
+        }
+      }
+    },
+    {
+      "id": 39, "arcIslandId": 7, "order": 3, "type": "Lore",
+      "title": "Krieg Repays the Meal",
+      "description": "Gin comes back carrying his captain, who begs for something to eat. Everyone tells Sanji not to, and he feeds him anyway. As soon as he can stand, Krieg strikes Sanji, announces that he is taking the ship and demands food for his hundred men. Zeff hands it over himself. When Krieg realizes who he is talking to, he wants one more thing: the logbook Zeff kept on the Grand Line.",
+      "translations": {
+        "pt": {
+          "title": "Krieg Retribui a Refeição",
+          "description": "Gin volta carregando o seu capitão, que implora por comida. Todos dizem a Sanji que não faça isso, e ele o alimenta mesmo assim. Assim que consegue ficar de pé, Krieg golpeia Sanji, avisa que vai tomar o navio e exige comida para os seus cem homens. O próprio Zeff a entrega. Quando percebe com quem está falando, Krieg quer mais uma coisa: o diário de bordo que Zeff escreveu na Grand Line."
+        }
+      }
+    },
+    {
+      "id": 40, "arcIslandId": 7, "order": 4, "type": "Lore",
+      "title": "Nami Takes the Going Merry",
+      "description": "Krieg's galleon is suddenly sliced in two, and in the confusion the crew finds out that the Going Merry is gone. Nami threw Johnny and Yosaku into the water and sailed away with the ship and all the treasure. Luffy refuses to have any other navigator and wants her back.",
+      "translations": {
+        "pt": {
+          "title": "Nami Leva o Going Merry",
+          "description": "O galeão de Krieg é partido ao meio de repente, e no meio da confusão a tripulação descobre que o Going Merry sumiu. Nami jogou Johnny e Yosaku na água e partiu com o navio e todo o tesouro. Luffy não aceita outra navegadora e quer que ela volte."
+        }
+      }
+    },
+    {
+      "id": 41, "arcIslandId": 7, "order": 5, "type": "Combat",
+      "title": "Zoro Challenges the Best in the World",
+      "description": "The man who cut the galleon is Mihawk, and Zoro challenges him on the spot. Mihawk stops his three swords with a knife small enough to hang from his neck. Beaten, Zoro turns to take the last blow from the front, because a wound in the back is a swordsman's shame. Mihawk lets him live and says he will be waiting at the top. Badly wounded, Zoro promises Luffy that he will never lose again.",
+      "translations": {
+        "pt": {
+          "title": "Zoro Desafia o Melhor do Mundo",
+          "description": "O homem que cortou o galeão é Mihawk, e Zoro o desafia ali mesmo. Mihawk para as três espadas dele com uma faca tão pequena que cabe pendurada no pescoço. Vencido, Zoro se vira para receber o último golpe de frente, porque ferida nas costas é vergonha para um espadachim. Mihawk o deixa viver e diz que vai esperar por ele no topo. Gravemente ferido, Zoro promete a Luffy que nunca mais vai perder."
+        }
+      }
+    },
+    {
+      "id": 42, "arcIslandId": 7, "order": 6, "type": "Combat",
+      "title": "A Deck Made for Fighting",
+      "description": "Luffy and Zeff make a deal: if he defeats Krieg, his debt is paid. The others leave to go after Nami, and he stays. The cooks raise the wooden deck around the ship so the dining room stays in one piece, and Patty and Carne attack with the fish head. Pearl takes both of them down. Then Luffy makes him bleed for the first time, and he starts throwing fire everywhere.",
+      "translations": {
+        "pt": {
+          "title": "Um Convés Feito para Brigar",
+          "description": "Luffy e Zeff fazem um acordo: se ele derrotar Krieg, a dívida está paga. Os outros partem atrás de Nami, e ele fica. Os cozinheiros erguem o convés de madeira em volta do navio para poupar o salão, e Patty e Carne atacam com a cabeça de peixe. Pearl derruba os dois. Então Luffy o faz sangrar pela primeira vez, e ele começa a atirar fogo para todo lado."
+        }
+      }
+    },
+    {
+      "id": 43, "arcIslandId": 7, "order": 7, "type": "Lore",
+      "title": "Eighty-Five Days on a Rock",
+      "description": "Gin points a gun at Zeff, and Sanji takes a beating without fighting back. He would rather die than lose the restaurant. When he was a boy, a storm left him stranded on a bare rock with Zeff, the pirate who had attacked his ship. They were there for eighty-five days, and he was sure the old man still had food to spare. In truth Zeff had given him all of it, and had eaten his own leg to stay alive. Both of them dreamed of the All Blue.",
+      "translations": {
+        "pt": {
+          "title": "Oitenta e Cinco Dias Numa Rocha",
+          "description": "Gin aponta uma arma para Zeff, e Sanji apanha sem reagir. Prefere morrer a perder o restaurante. Quando era menino, uma tempestade o deixou preso numa rocha nua com Zeff, o pirata que tinha atacado o seu navio. Foram oitenta e cinco dias, e ele tinha certeza de que o velho ainda guardava comida de sobra. Na verdade, Zeff tinha lhe dado tudo e comido a própria perna para sobreviver. Os dois sonhavam com o All Blue."
+        }
+      }
+    },
+    {
+      "id": 44, "arcIslandId": 7, "order": 8, "type": "Combat",
+      "title": "Gin Cannot Do It",
+      "description": "Gin knocks Pearl out and says that he will be the one to finish Sanji. He wins the fight, but he remembers the plate of food and cannot strike the last blow. In tears, he asks Krieg to spare the restaurant. Krieg answers with poison gas, without caring who is in the way. Gin gives his own mask to Luffy and breathes in the poison.",
+      "translations": {
+        "pt": {
+          "title": "Gin Não Consegue",
+          "description": "Gin derruba Pearl e diz que quem vai acabar com Sanji é ele. Vence a luta, mas se lembra do prato de comida e não consegue dar o último golpe. Aos prantos, pede a Krieg que poupe o restaurante. Krieg responde com gás venenoso, sem se importar com quem está na frente. Gin dá a própria máscara a Luffy e respira o veneno."
+        }
+      }
+    },
+    {
+      "id": 45, "arcIslandId": 7, "order": 9, "type": "Combat",
+      "title": "Luffy Defeats Krieg",
+      "description": "Krieg throws everything he has at Luffy: bombs, spikes, and a huge lance that explodes on contact. Luffy keeps moving forward. He breaks the tip of the lance, then the armor that was supposed to be unbreakable, and even caught in an iron net he knocks Krieg out. He falls into the sea, and Sanji dives in to save him. When Krieg gets up again, out of his mind, it is Gin who stops him.",
+      "translations": {
+        "pt": {
+          "title": "Luffy Derrota Krieg",
+          "description": "Krieg joga em Luffy tudo o que tem: bombas, espinhos e uma lança enorme que explode ao tocar. Luffy continua avançando. Quebra a ponta da lança, depois a armadura que deveria ser inquebrável e, mesmo preso numa rede de ferro, derruba Krieg. Ele cai no mar, e Sanji mergulha para salvá-lo. Quando Krieg volta a se levantar, fora de si, é Gin quem o detém."
+        }
+      }
+    },
+    {
+      "id": 46, "arcIslandId": 7, "order": 10, "type": "Lore",
+      "title": "The Worst Soup in the World",
+      "description": "Gin takes Krieg away, and Luffy is free to go. At lunch, all the cooks say that Sanji's soup is disgusting, and Zeff agrees. The argument ends with Zeff knocking him down. Luffy tries the soup and finds it delicious. It was all an act, the only way they could think of to make him go after the All Blue. Zeff asks Luffy to take him along, and Sanji hears everything.",
+      "translations": {
+        "pt": {
+          "title": "A Pior Sopa do Mundo",
+          "description": "Gin leva Krieg embora, e Luffy está livre para partir. No almoço, todos os cozinheiros dizem que a sopa de Sanji está horrível, e Zeff concorda. A discussão termina com Zeff o derrubando com um soco. Luffy prova a sopa e acha uma delícia. Era tudo encenação, o único jeito que acharam de fazê-lo ir atrás do All Blue. Zeff pede a Luffy que o leve junto, e Sanji ouve tudo."
+        }
+      }
+    },
+    {
+      "id": 47, "arcIslandId": 7, "order": 11, "type": "Lore",
+      "title": "Don't Catch a Cold",
+      "description": "Yosaku comes back with news of Nami, and Sanji decides to leave with them. After all those years of shouting, neither he nor Zeff knows how to say goodbye. From his balcony, the old man only tells him not to catch a cold. Sanji breaks down, bows and thanks him for everything. The two part in tears, and so do the cooks.",
+      "translations": {
+        "pt": {
+          "title": "Não Vá Pegar um Resfriado",
+          "description": "Yosaku volta com notícias de Nami, e Sanji decide partir com eles. Depois de tantos anos aos gritos, nem ele nem Zeff sabem se despedir. Da sacada, o velho só avisa para ele não pegar um resfriado. Sanji desaba, se curva e agradece por tudo. Os dois se separam em lágrimas, e os cozinheiros também."
+        }
+      }
     }
   ],
   "eventParticipants": [
@@ -878,6 +1147,69 @@
     { "eventId": 36, "characterVersionId": 5 },
     { "eventId": 36, "characterVersionId": 10 },
     { "eventId": 36, "characterVersionId": 18 },
-    { "eventId": 36, "characterVersionId": 21 }
+    { "eventId": 36, "characterVersionId": 21 },
+    { "eventId": 37, "characterVersionId": 1 },
+    { "eventId": 37, "characterVersionId": 5 },
+    { "eventId": 37, "characterVersionId": 10 },
+    { "eventId": 37, "characterVersionId": 17 },
+    { "eventId": 37, "characterVersionId": 30 },
+    { "eventId": 37, "characterVersionId": 31 },
+    { "eventId": 37, "characterVersionId": 32 },
+    { "eventId": 37, "characterVersionId": 23 },
+    { "eventId": 38, "characterVersionId": 22 },
+    { "eventId": 38, "characterVersionId": 32 },
+    { "eventId": 38, "characterVersionId": 27 },
+    { "eventId": 38, "characterVersionId": 24 },
+    { "eventId": 38, "characterVersionId": 1 },
+    { "eventId": 39, "characterVersionId": 26 },
+    { "eventId": 39, "characterVersionId": 27 },
+    { "eventId": 39, "characterVersionId": 22 },
+    { "eventId": 39, "characterVersionId": 23 },
+    { "eventId": 39, "characterVersionId": 24 },
+    { "eventId": 39, "characterVersionId": 1 },
+    { "eventId": 40, "characterVersionId": 10 },
+    { "eventId": 40, "characterVersionId": 30 },
+    { "eventId": 40, "characterVersionId": 31 },
+    { "eventId": 40, "characterVersionId": 1 },
+    { "eventId": 40, "characterVersionId": 5 },
+    { "eventId": 40, "characterVersionId": 17 },
+    { "eventId": 41, "characterVersionId": 5 },
+    { "eventId": 41, "characterVersionId": 29 },
+    { "eventId": 41, "characterVersionId": 1 },
+    { "eventId": 41, "characterVersionId": 17 },
+    { "eventId": 41, "characterVersionId": 30 },
+    { "eventId": 41, "characterVersionId": 31 },
+    { "eventId": 42, "characterVersionId": 1 },
+    { "eventId": 42, "characterVersionId": 23 },
+    { "eventId": 42, "characterVersionId": 22 },
+    { "eventId": 42, "characterVersionId": 24 },
+    { "eventId": 42, "characterVersionId": 25 },
+    { "eventId": 42, "characterVersionId": 28 },
+    { "eventId": 42, "characterVersionId": 26 },
+    { "eventId": 43, "characterVersionId": 22 },
+    { "eventId": 43, "characterVersionId": 23 },
+    { "eventId": 43, "characterVersionId": 27 },
+    { "eventId": 43, "characterVersionId": 28 },
+    { "eventId": 44, "characterVersionId": 27 },
+    { "eventId": 44, "characterVersionId": 22 },
+    { "eventId": 44, "characterVersionId": 28 },
+    { "eventId": 44, "characterVersionId": 26 },
+    { "eventId": 44, "characterVersionId": 1 },
+    { "eventId": 45, "characterVersionId": 1 },
+    { "eventId": 45, "characterVersionId": 26 },
+    { "eventId": 45, "characterVersionId": 22 },
+    { "eventId": 45, "characterVersionId": 27 },
+    { "eventId": 45, "characterVersionId": 23 },
+    { "eventId": 46, "characterVersionId": 22 },
+    { "eventId": 46, "characterVersionId": 23 },
+    { "eventId": 46, "characterVersionId": 24 },
+    { "eventId": 46, "characterVersionId": 25 },
+    { "eventId": 46, "characterVersionId": 1 },
+    { "eventId": 47, "characterVersionId": 22 },
+    { "eventId": 47, "characterVersionId": 23 },
+    { "eventId": 47, "characterVersionId": 24 },
+    { "eventId": 47, "characterVersionId": 25 },
+    { "eventId": 47, "characterVersionId": 1 },
+    { "eventId": 47, "characterVersionId": 31 }
   ]
 }

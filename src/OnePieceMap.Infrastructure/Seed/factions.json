@@ -13,6 +13,10 @@
     { "id": 6, "name": "Buggy Pirates", "slug": "buggy-pirates",
       "translations": { "pt": { "name": "Piratas do Buggy" } } },
     { "id": 7, "name": "Black Cat Pirates", "slug": "black-cat-pirates",
-      "translations": { "pt": { "name": "Piratas do Gato Preto" } } }
+      "translations": { "pt": { "name": "Piratas do Gato Preto" } } },
+    { "id": 8, "name": "Baratie Cooks", "slug": "baratie-cooks",
+      "translations": { "pt": { "name": "Cozinheiros do Baratie" } } },
+    { "id": 9, "name": "Krieg Pirates", "slug": "krieg-pirates",
+      "translations": { "pt": { "name": "Piratas do Krieg" } } }
   ]
 }
