@@ -14,8 +14,8 @@
     {
       "id": 1, "name": "Foosha Village", "slug": "foosha-village",
       "description": "A quiet windmill-dotted fishing village on Dawn Island, tucked into the Goa Kingdom's eastern coast. Foosha is Luffy's birthplace and the starting point of his journey — the place where he first crossed paths with Red-Haired Shanks and set out alone ten years later to make good on the promise he made him.",
-      "coordinateX": 6.6, "coordinateY": 0, "coordinateZ": -5.2,
-      "rotationY": 0, "scale": 0.49,
+      "coordinateX": 5644.4, "coordinateY": 0, "coordinateZ": -2105.3,
+      "rotationY": 0, "scale": 0.98,
       "modelUrl": "/models/foosha-village.glb", "thumbnailUrl": "/thumbs/foosha-village.png",
       "isActive": true,
       "translations": {
@@ -28,8 +28,8 @@
     {
       "id": 2, "name": "Shells Town", "slug": "shells-town",
       "description": "A coastal town in the waters of Yotsuba Island that climbs a hillside up to the Marines' 153rd Branch: two striped towers bristling with cannons. For three years its commander, Captain Morgan, ruled by fear, taxing the people to raise a statue of himself on the roof of the base. Rika, a local girl, risked everything for one act of kindness: sneaking food to a swordsman tied up in the yard and left to starve. That swordsman, Roronoa Zoro, and the boy who freed him, Luffy, brought both the captain and his statue down.",
-      "coordinateX": -253.5, "coordinateY": 0, "coordinateZ": -153.6,
-      "rotationY": 0, "scale": 0.864,
+      "coordinateX": 4955.8, "coordinateY": 0, "coordinateZ": -2632.2,
+      "rotationY": 0, "scale": 1.729,
       "modelUrl": "/models/shells-town.glb", "thumbnailUrl": "/thumbs/shells-town.png",
       "isActive": true,
       "translations": {
@@ -42,8 +42,8 @@
     {
       "id": 3, "name": "Goat Island", "slug": "goat-island",
       "description": "A small, forest-covered island in the East Blue where the Alvida Pirates hide out between raids. Their ship, decorated with a swan's head and hearts, docks here. Koby spent two years here as Alvida's unwilling cabin boy, secretly building a little boat in the woods and never finding the nerve to use it. Everything changed the day he rolled a barrel into the hideout and Luffy burst out of it.",
-      "coordinateX": -166.4, "coordinateY": 0, "coordinateZ": -126.3,
-      "rotationY": 0, "scale": 0.575,
+      "coordinateX": 5154.9, "coordinateY": 0, "coordinateZ": -2426.3,
+      "rotationY": 0, "scale": 1.15,
       "modelUrl": "/models/goat-island.glb", "thumbnailUrl": "/thumbs/goat-island.png",
       "isActive": true,
       "translations": {
@@ -56,8 +56,8 @@
     {
       "id": 4, "name": "Orange Town", "slug": "orange-town",
       "description": "A port town in the Organ Islands, known for its tall timbered houses and its fountain square. Some forty years ago, Boodle and other survivors of a town destroyed by pirates cleared this empty land and built a new home on it. Now the streets are deserted: Buggy the Clown has moved into the tavern, and the townspeople are hiding in a shelter outside town. The only one who never left is Chouchou, a little dog still guarding his late owner's pet food shop.",
-      "coordinateX": -841.5, "coordinateY": 0, "coordinateZ": 113.1,
-      "rotationY": 0, "scale": 0.579,
+      "coordinateX": 2936.9, "coordinateY": 0, "coordinateZ": -1752.1,
+      "rotationY": 0, "scale": 1.158,
       "modelUrl": "/models/orange-town.glb", "thumbnailUrl": "/thumbs/orange-town.png",
       "isActive": true,
       "translations": {
@@ -70,8 +70,8 @@
     {
       "id": 5, "name": "Island of Rare Animals", "slug": "island-of-rare-animals",
       "description": "A forested island with no people on it, or almost none. The animals here look like two creatures in one: a lion with a pig's face, a snake with rabbit ears, a dog with a rooster's comb. For twenty years, pirates looking for treasure have been scared off by a voice booming from the trees. It belongs to Gaimon, a castaway stuck inside a treasure chest, who guards the island and the five chests on top of its great rock.",
-      "coordinateX": -990, "coordinateY": 0, "coordinateZ": 201.5,
-      "rotationY": 0, "scale": 0.75,
+      "coordinateX": 2707.9, "coordinateY": 0, "coordinateZ": -1452.4,
+      "rotationY": 0, "scale": 1.5,
       "modelUrl": "/models/island-of-rare-animals.glb", "thumbnailUrl": "/thumbs/island-of-rare-animals.png",
       "isActive": true,
       "translations": {
@@ -84,8 +84,8 @@
     {
       "id": 6, "name": "Syrup Village", "slug": "syrup-village",
       "description": "A quiet village in the Gecko Islands, set on top of an island ringed by cliffs. Only two slopes lead up from the sea, and they look exactly alike. The largest house belongs to Kaya, a young heiress who has been ill since she lost her parents. Every morning, a boy named Usopp runs through the streets shouting that pirates are coming. Nobody believes him anymore, and that is a problem on the day it turns out to be true.",
-      "coordinateX": -1384.9, "coordinateY": 0, "coordinateZ": 196.9,
-      "rotationY": 0, "scale": 1.621,
+      "coordinateX": 1534.5, "coordinateY": 0, "coordinateZ": -1466,
+      "rotationY": 0, "scale": 3.243,
       "modelUrl": "/models/syrup-village.glb", "thumbnailUrl": "/thumbs/syrup-village.png",
       "isActive": true,
       "translations": {
@@ -98,8 +98,8 @@
     {
       "id": 7, "name": "Baratie", "slug": "baratie",
       "description": "A restaurant that sails the East Blue, built in the shape of a fish, with the head at the bow and the tail at the stern. Its owner is Zeff, once a pirate captain, and his cooks fight as well as they cook. Anyone who is hungry can eat here, whatever side of the law they are on. When customers cross the line, a wooden deck rises around the ship and becomes an arena.",
-      "coordinateX": -1081.3, "coordinateY": 0, "coordinateZ": 704,
-      "rotationY": 0, "scale": 0.427,
+      "coordinateX": 1961.2, "coordinateY": 0, "coordinateZ": -1.1,
+      "rotationY": 0, "scale": 0.853,
       "modelUrl": "/models/baratie.glb", "thumbnailUrl": "/thumbs/baratie.png",
       "isActive": true,
       "translations": {
@@ -112,8 +112,8 @@
     {
       "id": 8, "name": "Cocoyasi Village", "slug": "cocoyasi-village",
       "description": "A farming village on the Conomi Islands, with pale houses, palm trees and a tangerine grove on a small hill. This is where Nami grew up. For eight years everyone here has paid Arlong a monthly tribute for the right to stay alive, like the other towns and villages around. Nobody says it out loud, but the whole village is waiting for one girl to buy its freedom.",
-      "coordinateX": -2101.1, "coordinateY": 0, "coordinateZ": 150.7,
-      "rotationY": 0, "scale": 0.678,
+      "coordinateX": -521.4, "coordinateY": 0, "coordinateZ": -1638.1,
+      "rotationY": 0, "scale": 1.355,
       "modelUrl": "/models/cocoyasi-village.glb", "thumbnailUrl": "/thumbs/cocoyasi-village.png",
       "isActive": true,
       "translations": {
@@ -126,8 +126,8 @@
     {
       "id": 9, "name": "Arlong Park", "slug": "arlong-park",
       "description": "A five-story tower behind a stone wall, with a pool that opens to the sea. Arlong built it with the money he takes from the twenty towns and villages he rules, and from here he plans to conquer the whole East Blue. On the top floor there is a room full of sea charts. Every one of them was drawn by Nami.",
-      "coordinateX": -2134.1, "coordinateY": 0, "coordinateZ": 105.7,
-      "rotationY": 0, "scale": 0.635,
+      "coordinateX": -587.4, "coordinateY": 0, "coordinateZ": -1728.1,
+      "rotationY": 0, "scale": 1.269,
       "modelUrl": "/models/arlong-park.glb", "thumbnailUrl": "/thumbs/arlong-park.png",
       "isActive": true,
       "translations": {
@@ -140,8 +140,8 @@
     {
       "id": 10, "name": "Loguetown", "slug": "loguetown",
       "description": "The last stop in the East Blue before the Grand Line, on the Polestar Islands. People call it the town of the beginning and the end: Gold Roger, the King of the Pirates, was born here and was executed in its main square. The platform where he died still stands, and pirates come to see it before they set out. Lately, none of them has managed to leave, because the Marine in charge of the town does not let any get away.",
-      "coordinateX": -2658.1, "coordinateY": 0, "coordinateZ": 840.3,
-      "rotationY": 0, "scale": 1.913,
+      "coordinateX": -2248.2, "coordinateY": 0, "coordinateZ": 445.2,
+      "rotationY": 0, "scale": 3.825,
       "modelUrl": "/models/loguetown.glb", "thumbnailUrl": "/thumbs/loguetown.png",
       "isActive": true,
       "translations": {
