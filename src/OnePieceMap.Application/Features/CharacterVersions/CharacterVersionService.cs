@@ -40,6 +40,7 @@ public class CharacterVersionService(AppDbContext context)
             Status = ParseStatus(dto.Status),
             Faction = faction,
             ImageUrl = dto.ImageUrl,
+            ImageCredit = dto.ImageCredit,
             Description = dto.Description,
             Translations = dto.Translations
         };
@@ -65,6 +66,7 @@ public class CharacterVersionService(AppDbContext context)
         version.Status = ParseStatus(dto.Status);
         version.Faction = faction;
         version.ImageUrl = dto.ImageUrl;
+        version.ImageCredit = dto.ImageCredit;
         version.Description = dto.Description;
         version.Translations = dto.Translations;
         await context.SaveChangesAsync();
@@ -146,6 +148,6 @@ public class CharacterVersionService(AppDbContext context)
         LocaleResolver.Resolve(cv.Epithet, cv.Translations, locale, t => t.Epithet),
         cv.Bounty, cv.Status.ToString(),
         LocaleResolver.Resolve(cv.Faction.Name, cv.Faction.Translations, locale, t => t.Name),
-        cv.ImageUrl,
+        cv.ImageUrl, cv.ImageCredit,
         LocaleResolver.Resolve(cv.Description, cv.Translations, locale, t => t.Description));
 }

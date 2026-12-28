@@ -152,6 +152,9 @@ namespace OnePieceMap.Infrastructure.Migrations
                     b.Property<int>("FactionId")
                         .HasColumnType("integer");
 
+                    b.Property<string>("ImageCredit")
+                        .HasColumnType("jsonb");
+
                     b.Property<string>("ImageUrl")
                         .IsRequired()
                         .HasColumnType("text");

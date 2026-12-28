@@ -1,3 +1,5 @@
+using OnePieceMap.Domain.Entities;
+
 namespace OnePieceMap.Application.Features.Wiki;
 
 public record IslandDetailsDto(
@@ -14,4 +16,4 @@ public record EventSummaryDto(
 
 public record CharacterAppearanceDto(
     int CharacterId, string Slug, string Name, string Alias, string Epithet,
-    long? Bounty, string Status, string Faction, string ImageUrl);
+    long? Bounty, string Status, string Faction, string ImageUrl, ImageCredit? ImageCredit);

@@ -49,7 +49,7 @@ internal record SeedFaction(
 internal record SeedCharacterVersion(
     int Id, int CharacterId, int ArcId, string Alias, string Epithet,
     long? Bounty, CharacterStatus Status, int FactionId, string ImageUrl, string Description,
-    Dictionary<string, CharacterVersionTranslation>? Translations = null);
+    Dictionary<string, CharacterVersionTranslation>? Translations = null, ImageCredit? ImageCredit = null);
 
 internal record SeedEvent(
     int Id, int ArcIslandId, string Title, string Description, EventType Type, int Order,

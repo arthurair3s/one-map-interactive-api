@@ -123,6 +123,7 @@ public class SeedRunner(AppDbContext context)
             Status = cv.Status,
             FactionId = factions[cv.FactionId].Id,
             ImageUrl = cv.ImageUrl,
+            ImageCredit = cv.ImageCredit,
             Description = cv.Description,
             Translations = cv.Translations
         });

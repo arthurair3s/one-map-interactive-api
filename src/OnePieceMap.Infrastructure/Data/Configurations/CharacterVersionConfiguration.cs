@@ -1,3 +1,4 @@
+using System.Text.Json;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 using OnePieceMap.Domain.Entities;
@@ -10,6 +11,11 @@ public class CharacterVersionConfiguration : IEntityTypeConfiguration<CharacterV
     {
         builder.HasIndex(cv => new { cv.CharacterId, cv.ArcId }).IsUnique();
         builder.Property(cv => cv.Translations).ConfigureTranslations();
+        builder.Property(cv => cv.ImageCredit)
+            .HasColumnType("jsonb")
+            .HasConversion(
+                credit => JsonSerializer.Serialize(credit, (JsonSerializerOptions?)null),
+                json => JsonSerializer.Deserialize<ImageCredit>(json, (JsonSerializerOptions?)null));
 
         builder.HasOne(cv => cv.Character)
             .WithMany(c => c.Versions)

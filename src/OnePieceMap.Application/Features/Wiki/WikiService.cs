@@ -155,7 +155,7 @@ public class WikiService(AppDbContext context, CharacterVersionService character
 
             characters.Add(new CharacterAppearanceDto(
                 characterId, characterInfo.Slug, characterName, effective.Alias, effective.Epithet,
-                effective.Bounty, effective.Status, effective.Faction, effective.ImageUrl));
+                effective.Bounty, effective.Status, effective.Faction, effective.ImageUrl, effective.ImageCredit));
         }
 
         return new IslandDetailsDto(island.Id, islandName, islandDescription, eventSummaries, characters);
@@ -188,7 +188,7 @@ public class WikiService(AppDbContext context, CharacterVersionService character
             LocaleResolver.Resolve(v.Epithet, v.Translations, locale, t => t.Epithet),
             v.Bounty, v.Status.ToString(),
             LocaleResolver.Resolve(v.Faction.Name, v.Faction.Translations, locale, t => t.Name),
-            v.ImageUrl,
+            v.ImageUrl, v.ImageCredit,
             LocaleResolver.Resolve(v.Description, v.Translations, locale, t => t.Description),
             v.Arc.Id, LocaleResolver.Resolve(v.Arc.Name, v.Arc.Translations, locale, t => t.Name), v.Arc.GlobalOrder));
 
@@ -245,7 +245,7 @@ public class WikiService(AppDbContext context, CharacterVersionService character
             LocaleResolver.Resolve(v.Epithet, v.Translations, locale, t => t.Epithet),
             v.Bounty, v.Status.ToString(),
             LocaleResolver.Resolve(v.Faction.Name, v.Faction.Translations, locale, t => t.Name),
-            v.ImageUrl));
+            v.ImageUrl, v.ImageCredit));
 
         return new ArcDetailsDto(arc.Id, arcName, arc.Slug, arc.SagaId, sagaName, islandSummaries, characters);
     }

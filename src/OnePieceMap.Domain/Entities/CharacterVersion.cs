@@ -15,7 +15,8 @@ public class CharacterVersion
     public CharacterStatus Status { get; set; }
     public int FactionId { get; set; }
     public Faction Faction { get; set; } = null!;
-    public string ImageUrl { get; set; } = null!;
+    public string ImageUrl { get; set; } = null!; // "" = sem imagem
+    public ImageCredit? ImageCredit { get; set; }
     public string Description { get; set; } = null!; // en (idioma padrão)
     public Dictionary<string, CharacterVersionTranslation>? Translations { get; set; }
     public ICollection<EventParticipant> Participations { get; set; } = new List<EventParticipant>();
