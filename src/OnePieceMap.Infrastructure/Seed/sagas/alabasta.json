@@ -1,0 +1,267 @@
+{
+  "saga": {"id": 1, "name": "Alabasta", "slug": "alabasta", "order": 2},
+  "arcs": [
+    { "id": 1, "name": "Reverse Mountain", "slug": "reverse-mountain", "order": 1, "globalOrder": 7 }
+  ],
+  "islands": [
+    {
+      "id": 1, "name": "Twin Capes", "slug": "twin-capes",
+      "description": "Two red capes at the foot of Reverse Mountain, one on each side of the current that drops every ship into the Grand Line. Each has a lighthouse, and the old keeper, Crocus, lives here. This is where every voyage in this sea begins, and the first island a crew chooses decides its route. A huge whale named Laboon has been waiting at the capes for fifty years.",
+      "coordinateX": -2752.8, "coordinateY": 0, "coordinateZ": 2143.5,
+      "rotationY": 0, "scale": 5.851,
+      "modelUrl": "/models/twin-capes.glb", "thumbnailUrl": "/thumbs/twin-capes.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Cabos Gêmeos (Twin Capes)",
+          "description": "Dois cabos de rocha vermelha ao pé da Reverse Mountain, um de cada lado da correnteza que despeja todos os navios na Grand Line. Cada um tem o seu farol, e o velho faroleiro, Crocus, mora aqui. É o começo de toda viagem por este mar, e a primeira ilha que uma tripulação escolhe decide a sua rota. Uma baleia enorme, chamada Laboon, espera nos cabos há cinquenta anos."
+        }
+      }
+    }
+  ],
+  "arcIslands": [
+    { "id": 1, "arcId": 1, "islandId": 1, "order": 1 }
+  ],
+  "characterVersions": [
+    {
+      "id": 1, "characterId": 46, "arcId": 1,
+      "alias": "Crocus", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/crocus-1.png",
+      "description": "The lighthouse keeper of the Twin Capes, with petals around his head like a flower. He is a doctor and was once a ship's doctor for a few years. He has a dry sense of humor and takes his time to answer a question. For fifty years he has looked after Laboon, and he even built doors and a small house inside the whale to treat him.",
+      "translations": {
+        "pt": {
+          "alias": "Crocus", "epithet": "",
+          "description": "O faroleiro dos Cabos Gêmeos, com pétalas em volta da cabeça, como uma flor. É médico e, por alguns anos, foi médico de bordo. Tem um humor seco e demora para responder a uma pergunta. Há cinquenta anos cuida de Laboon, e chegou a construir portas e uma casinha dentro da baleia para poder tratá-la."
+        }
+      }
+    },
+    {
+      "id": 2, "characterId": 47, "arcId": 1,
+      "alias": "Laboon", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/laboon-1.png",
+      "description": "An Island Whale from the West Blue, the size of a mountain, with a forehead covered in scars. As a calf he followed a pirate crew to the Grand Line, and he still waits for them to keep their promise and come back. He refuses to believe that they never will. Now he has a second promise to wait for.",
+      "translations": {
+        "pt": {
+          "alias": "Laboon", "epithet": "",
+          "description": "Uma baleia-ilha (Island Whale) do West Blue, do tamanho de uma montanha, com a testa coberta de cicatrizes. Ainda filhote, seguiu uma tripulação de piratas até a Grand Line, e até hoje espera que eles cumpram a promessa de voltar. Não aceita que isso nunca vá acontecer. Agora, tem uma segunda promessa para esperar."
+        }
+      }
+    },
+    {
+      "id": 3, "characterId": 48, "arcId": 1,
+      "alias": "Mr. 9", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/mr-9-1.png",
+      "description": "A man with a crown on his head who hunts whales with a bazooka. He uses a number instead of a name, and he will not say who his boss is. He insists that he only wants to feed his town, Whisky Peak.",
+      "translations": {
+        "pt": {
+          "alias": "Mr. 9", "epithet": "",
+          "description": "Um homem de coroa na cabeça que caça baleias com uma bazuca. Usa um número no lugar do nome e não conta quem é o seu chefe. Insiste que só quer alimentar a sua cidade, Whisky Peak."
+        }
+      }
+    },
+    {
+      "id": 4, "characterId": 49, "arcId": 1,
+      "alias": "Miss Wednesday", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/miss-wednesday-1.png",
+      "description": "Mr. 9's partner, a girl with long blue hair and a haughty laugh. Like him, she hides her real name and the person they work for. When the hunt goes wrong, the two of them have to ask the pirates they fought for a ride home.",
+      "translations": {
+        "pt": {
+          "alias": "Miss Wednesday", "epithet": "",
+          "description": "A parceira de Mr. 9, uma moça de longos cabelos azuis e risada arrogante. Como ele, esconde o nome verdadeiro e para quem os dois trabalham. Quando a caçada dá errado, precisam pedir carona para casa aos piratas que enfrentaram."
+        }
+      }
+    },
+    {
+      "id": 5, "characterId": 1, "arcId": 1,
+      "alias": "Luffy", "epithet": "Straw Hat", "bounty": 30000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/luffy-3.png",
+      "description": "He has reached the sea he dreamed of, and the first thing he does there is punch a whale. When he learns why Laboon keeps hurting himself, he does not try to console him. He picks a fight, calls it a draw and promises to come back. A lonely whale now has someone new to wait for.",
+      "translations": {
+        "pt": {
+          "alias": "Luffy", "epithet": "Chapéu de Palha",
+          "description": "Chegou ao mar com que sonhava, e a primeira coisa que faz ali é dar um soco numa baleia. Quando descobre por que Laboon se machuca, não tenta consolá-lo. Compra uma briga, declara empate e promete voltar. Uma baleia sozinha agora tem alguém novo para esperar."
+        }
+      }
+    },
+    {
+      "id": 6, "characterId": 4, "arcId": 1,
+      "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/zoro-3.png",
+      "description": "He enters the Grand Line with three swords at his side once more. Not even being swallowed by a whale upsets him for long: he looks at the house in its stomach and concludes that someone must live there.",
+      "translations": {
+        "pt": {
+          "alias": "Roronoa Zoro", "epithet": "Caçador de Piratas",
+          "description": "Entra na Grand Line outra vez com três espadas na cintura. Nem ser engolido por uma baleia o abala por muito tempo: olha para a casa no estômago dela e conclui que alguém deve morar ali."
+        }
+      }
+    },
+    {
+      "id": 7, "characterId": 10, "arcId": 1,
+      "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/nami-3.png",
+      "description": "The navigator who works out that the way into the Grand Line runs over a mountain. At the Twin Capes she learns that her compass and much of what she knows about the sea are useless here. From now on the Log Pose on the wrist decides where the ship goes.",
+      "translations": {
+        "pt": {
+          "alias": "Nami", "epithet": "",
+          "description": "A navegadora que descobre que a entrada da Grand Line passa por cima de uma montanha. Nos Cabos Gêmeos, aprende que a sua bússola e boa parte do que sabe sobre o mar não servem aqui. A partir de agora, quem decide o rumo do navio é o Log Pose no pulso."
+        }
+      }
+    },
+    {
+      "id": 8, "characterId": 17, "arcId": 1,
+      "alias": "Usopp", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/usopp-2.png",
+      "description": "He would rather have turned back at the first Sea King. In his first days on the Grand Line he is swallowed by a whale and watches his captain use the ship's mast as a weapon. Someone has to repair the Going Merry, and it is always him.",
+      "translations": {
+        "pt": {
+          "alias": "Usopp", "epithet": "",
+          "description": "Teria preferido voltar já no primeiro Rei do Mar. Logo na chegada à Grand Line, é engolido por uma baleia e vê o capitão usar o mastro do navio como arma. Alguém precisa consertar o Going Merry, e é sempre ele."
+        }
+      }
+    },
+    {
+      "id": 9, "characterId": 22, "arcId": 1,
+      "alias": "Sanji", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/sanji-2.png",
+      "description": "The cook of the Going Merry. When he hears Laboon's story, he says what nobody wants to: after fifty years, the pirates the whale waits for must be dead. He is charming to Miss Wednesday and has no patience for a captain who eats everyone's share.",
+      "translations": {
+        "pt": {
+          "alias": "Sanji", "epithet": "",
+          "description": "O cozinheiro do Going Merry. Ao ouvir a história de Laboon, diz o que ninguém quer dizer: depois de cinquenta anos, os piratas que a baleia espera devem ter morrido. É todo gentil com Miss Wednesday e não tem paciência com um capitão que come a parte de todo mundo."
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 1, "arcIslandId": 1, "order": 1, "type": "Lore",
+      "title": "Up the Mountain",
+      "description": "Nami's chart shows something absurd: the way into the Grand Line runs up a mountain. Four currents, one from each Blue, climb Reverse Mountain, meet at the top and pour down the other side. The storm carries the ship into the Calm Belt, right on top of a group of Sea Kings, and one of them sneezes it back out. At the foot of the mountain the rudder breaks. Luffy inflates his body between the hull and the stone gate, and the current takes them up.",
+      "translations": {
+        "pt": {
+          "title": "Montanha Acima",
+          "description": "O mapa de Nami mostra um absurdo: a entrada da Grand Line passa por cima de uma montanha. Quatro correntezas, uma de cada Blue, sobem a Reverse Mountain, se encontram no topo e descem juntas do outro lado. A tempestade leva o navio até o Calm Belt, bem em cima de um grupo de Reis do Mar, e o espirro de um deles o joga de volta. Ao pé da montanha, o leme quebra. Luffy infla o corpo entre o casco e o portal de pedra, e a correnteza os leva para cima."
+        }
+      }
+    },
+    {
+      "id": 2, "arcIslandId": 1, "order": 2, "type": "Lore",
+      "title": "The Wall at the Bottom",
+      "description": "Something as big as a mountain blocks the end of the descent. It is a whale. With no rudder to turn, Luffy fires the cannon to slow the ship, but it still hits, and the figurehead breaks off. That was his favorite seat. Furious, he punches the whale in the eye. The whale looks down at them and swallows the ship whole. Only Luffy is left outside, on its back, where he finds a metal hatch.",
+      "translations": {
+        "pt": {
+          "title": "A Parede no Fim da Descida",
+          "description": "Algo do tamanho de uma montanha fecha o fim da descida. É uma baleia. Sem leme para desviar, Luffy dispara o canhão para frear o navio, mas ele bate mesmo assim, e a figura de proa se quebra. Era o lugar preferido dele. Furioso, Luffy dá um soco no olho da baleia. Ela olha para eles e engole o navio inteiro. Só Luffy fica do lado de fora, nas costas dela, onde encontra uma escotilha de metal."
+        }
+      }
+    },
+    {
+      "id": 3, "arcIslandId": 1, "order": 3, "type": "Lore",
+      "title": "An Island in the Stomach",
+      "description": "Inside the whale there is a blue sky and a small island with a house. A giant squid attacks the ship and is brought down by harpoons thrown from the house. Out comes Crocus, the keeper of the lighthouse outside. The sky is a painting, and the metal doors are his work as well: he is a doctor, and he treats the whale from within. Then everything starts to shake. Laboon is ramming his head against the Red Line again, and Crocus hurries off to sedate him.",
+      "translations": {
+        "pt": {
+          "title": "Uma Ilha no Estômago",
+          "description": "Dentro da baleia há um céu azul e uma ilhota com uma casa. Uma lula gigante ataca o navio e cai, atingida por arpões que vêm da casa. De lá sai Crocus, o faroleiro do lado de fora. O céu é uma pintura, e as portas de metal também são obra dele: é médico e cuida da baleia por dentro. Então tudo começa a tremer. Laboon está batendo a cabeça na Red Line outra vez, e Crocus corre para sedá-lo."
+        }
+      }
+    },
+    {
+      "id": 4, "arcIslandId": 1, "order": 4, "type": "Combat",
+      "title": "The Whale Hunters",
+      "description": "A man with a crown and a blue-haired girl have come with bazookas to blow a hole in the whale's stomach. To their town, Laboon is meat enough to feed everyone. Crocus throws himself in front of the shots. Luffy, who fell in through the hatch and ran into the pair on the way, does not know what is going on, but he knocks them both out.",
+      "translations": {
+        "pt": {
+          "title": "Os Caçadores de Baleia",
+          "description": "Um homem de coroa e uma moça de cabelo azul vieram com bazucas para abrir um buraco no estômago da baleia. Para a cidade deles, Laboon é carne que dá para alimentar todo mundo. Crocus se joga na frente dos tiros. Luffy, que caiu pela escotilha e trombou com os dois no caminho, não entende o que está acontecendo, mas derruba ambos."
+        }
+      }
+    },
+    {
+      "id": 5, "arcIslandId": 1, "order": 5, "type": "Lore",
+      "title": "Fifty Years of Waiting",
+      "description": "Laboon was a calf when he followed a pirate crew all the way from the West Blue. The Grand Line was too dangerous for him, so they left him at the capes with Crocus and promised to come back. That was fifty years ago. Crocus found out that they had fled this sea, and he told Laboon the truth. The whale refused to listen. Ever since, he has roared at the mountain and thrown himself against it, as if he could break through to the other side.",
+      "translations": {
+        "pt": {
+          "title": "Cinquenta Anos de Espera",
+          "description": "Laboon era um filhote quando seguiu uma tripulação de piratas desde o West Blue. A Grand Line era perigosa demais para ele, então os piratas o deixaram nos cabos, com Crocus, e prometeram voltar. Isso faz cinquenta anos. Crocus descobriu que eles tinham fugido deste mar e contou a verdade a Laboon. A baleia não quis ouvir. Desde então, ruge para a montanha e se atira contra ela, como se pudesse abrir caminho até o outro lado."
+        }
+      }
+    },
+    {
+      "id": 6, "arcIslandId": 1, "order": 6, "type": "Combat",
+      "title": "The Fight Without a Winner",
+      "description": "Luffy tears the mast off his own ship, runs up the whale and drives it into an open wound. Laboon fights back, and the two hit each other until Luffy calls it off. It is a draw, he says, so they have to fight again. He will sail around the Grand Line and come back to settle it. On Laboon's scarred forehead he paints the mark of the Straw Hats, badly, as the sign of their promise. Until he returns, Laboon must not hit his head and rub it off.",
+      "translations": {
+        "pt": {
+          "title": "A Luta Sem Vencedor",
+          "description": "Luffy arranca o mastro do próprio navio, sobe correndo pela baleia e o crava numa ferida aberta. Laboon revida, e os dois trocam golpes até Luffy mandar parar. Foi empate, ele diz, então precisam lutar de novo. Ele vai dar a volta na Grand Line e voltar para decidir. Na testa cheia de cicatrizes de Laboon, pinta, muito mal, a marca do Chapéu de Palha, como sinal da promessa. Até ele voltar, Laboon não pode bater a cabeça e apagar o desenho."
+        }
+      }
+    },
+    {
+      "id": 7, "arcIslandId": 1, "order": 7, "type": "Lore",
+      "title": "The Compass That Spins",
+      "description": "Nami's compass will not stop spinning. Crocus explains that the islands of the Grand Line disturb it, each with its own magnetic field. Here, sailors need a Log Pose: it records the field of one island and points to the next, until all routes meet at the last island, which only Roger's crew ever reached. Luffy has one, dropped on the ship by the two hunters. It breaks when he and Sanji fight over food. Crocus gives the crew his own, in thanks for what they did for Laboon.",
+      "translations": {
+        "pt": {
+          "title": "A Bússola Que Gira",
+          "description": "A bússola de Nami não para de girar. Crocus explica que as ilhas da Grand Line a confundem, cada uma com o próprio campo magnético. Aqui é preciso um Log Pose: ele grava o campo de uma ilha e aponta para a próxima, até que todas as rotas se encontrem na última ilha, aonde só a tripulação de Roger chegou. Luffy tem um, que os dois caçadores deixaram cair no navio. Ele se quebra numa briga com Sanji por comida. Crocus dá o seu à tripulação, em agradecimento pelo que fizeram por Laboon."
+        }
+      }
+    },
+    {
+      "id": 8, "arcIslandId": 1, "order": 8, "type": "Lore",
+      "title": "A Ride to Whisky Peak",
+      "description": "The two hunters come back to beg for a ride home, to a town called Whisky Peak. They will not say who they work for. Crocus warns Luffy that the first route can only be chosen once, but Luffy does not mind: if he dislikes it, he will go around again. Laboon sees them off with a roar. Alone at the lighthouse, Crocus thinks of Roger, and wonders if this is the man they were waiting for.",
+      "translations": {
+        "pt": {
+          "title": "Uma Carona Até Whisky Peak",
+          "description": "Os dois caçadores voltam para implorar uma carona para casa, uma cidade chamada Whisky Peak. Não querem dizer para quem trabalham. Crocus avisa que a primeira rota só se escolhe uma vez, mas Luffy não se importa: se não gostar, dá outra volta. Laboon se despede com um rugido. Sozinho no farol, Crocus pensa em Roger e se pergunta se este é o homem que eles esperavam."
+        }
+      }
+    }
+  ],
+  "eventParticipants": [
+    { "eventId": 1, "characterVersionId": 5 },
+    { "eventId": 1, "characterVersionId": 6 },
+    { "eventId": 1, "characterVersionId": 7 },
+    { "eventId": 1, "characterVersionId": 8 },
+    { "eventId": 1, "characterVersionId": 9 },
+    { "eventId": 2, "characterVersionId": 5 },
+    { "eventId": 2, "characterVersionId": 6 },
+    { "eventId": 2, "characterVersionId": 7 },
+    { "eventId": 2, "characterVersionId": 8 },
+    { "eventId": 2, "characterVersionId": 9 },
+    { "eventId": 2, "characterVersionId": 2 },
+    { "eventId": 3, "characterVersionId": 7 },
+    { "eventId": 3, "characterVersionId": 6 },
+    { "eventId": 3, "characterVersionId": 8 },
+    { "eventId": 3, "characterVersionId": 9 },
+    { "eventId": 3, "characterVersionId": 1 },
+    { "eventId": 3, "characterVersionId": 2 },
+    { "eventId": 4, "characterVersionId": 3 },
+    { "eventId": 4, "characterVersionId": 4 },
+    { "eventId": 4, "characterVersionId": 1 },
+    { "eventId": 4, "characterVersionId": 5 },
+    { "eventId": 5, "characterVersionId": 1 },
+    { "eventId": 5, "characterVersionId": 2 },
+    { "eventId": 6, "characterVersionId": 5 },
+    { "eventId": 6, "characterVersionId": 2 },
+    { "eventId": 6, "characterVersionId": 1 },
+    { "eventId": 7, "characterVersionId": 7 },
+    { "eventId": 7, "characterVersionId": 1 },
+    { "eventId": 7, "characterVersionId": 5 },
+    { "eventId": 7, "characterVersionId": 9 },
+    { "eventId": 7, "characterVersionId": 8 },
+    { "eventId": 8, "characterVersionId": 5 },
+    { "eventId": 8, "characterVersionId": 6 },
+    { "eventId": 8, "characterVersionId": 7 },
+    { "eventId": 8, "characterVersionId": 8 },
+    { "eventId": 8, "characterVersionId": 9 },
+    { "eventId": 8, "characterVersionId": 3 },
+    { "eventId": 8, "characterVersionId": 4 },
+    { "eventId": 8, "characterVersionId": 1 },
+    { "eventId": 8, "characterVersionId": 2 }
+  ]
+}

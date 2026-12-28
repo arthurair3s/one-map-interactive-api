@@ -44,6 +44,10 @@
     { "id": 42, "name": "Smoker", "slug": "smoker" },
     { "id": 43, "name": "Tashigi", "slug": "tashigi" },
     { "id": 44, "name": "Ipponmatsu", "slug": "ipponmatsu" },
-    { "id": 45, "name": "Dragon", "slug": "dragon" }
+    { "id": 45, "name": "Dragon", "slug": "dragon" },
+    { "id": 46, "name": "Crocus", "slug": "crocus" },
+    { "id": 47, "name": "Laboon", "slug": "laboon" },
+    { "id": 48, "name": "Mr. 9", "slug": "mr-9" },
+    { "id": 49, "name": "Miss Wednesday", "slug": "miss-wednesday" }
   ]
 }
