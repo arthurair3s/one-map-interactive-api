@@ -5,7 +5,8 @@ namespace OnePieceMap.Application.Features.Wiki;
 public record IslandDetailsDto(
     int Id, string Name, string Description,
     IEnumerable<EventSummaryDto> Events,
-    IEnumerable<CharacterAppearanceDto> Characters);
+    IEnumerable<CharacterAppearanceDto> Characters,
+    bool OnRoute);
 
 // Events now span every visit up to the active arc (RN09), so each one carries the arc it
 // belongs to — a flat list mixing arcs would read as a single visit. Order is the event's

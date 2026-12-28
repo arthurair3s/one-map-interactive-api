@@ -290,6 +290,9 @@ namespace OnePieceMap.Infrastructure.Migrations
                         .IsRequired()
                         .HasColumnType("text");
 
+                    b.Property<bool>("OnRoute")
+                        .HasColumnType("boolean");
+
                     b.Property<float>("RotationY")
                         .HasColumnType("real");
 

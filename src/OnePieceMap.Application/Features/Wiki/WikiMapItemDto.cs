@@ -5,6 +5,6 @@ namespace OnePieceMap.Application.Features.Wiki;
 public record WikiMapItemDto(
     int Id, string Slug, string Name, string ThumbnailUrl, string ModelUrl,
     CoordinatesDto Coordinates, float RotationY, float Scale,
-    int FirstAppearanceGlobalOrder);
+    int FirstAppearanceGlobalOrder, bool OnRoute);
 
 public record CoordinatesDto(float X, float Y, float Z);

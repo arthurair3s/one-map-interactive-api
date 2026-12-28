@@ -2,13 +2,14 @@ using System.Text.Json;
 using System.Text.Json.Serialization;
 using Microsoft.EntityFrameworkCore;
 using OnePieceMap.Domain.Entities;
+using OnePieceMap.Domain.Enums;
 using OnePieceMap.Infrastructure.Data;
 
 namespace OnePieceMap.Infrastructure.Seed;
 
 // Idempotent by "clear and reinsert": every run wipes the seeded tables and reloads them
 // from Seed/characters.json + Seed/factions.json (global rosters) + Seed/sagas/*.json (one
-// saga's content per file), so re-running never duplicates rows.
+// saga's content per file) + Seed/seas/*.json (places off the route), so re-running never duplicates rows.
 public class SeedRunner(AppDbContext context)
 {
     private static readonly JsonSerializerOptions JsonOptions = new()
@@ -62,6 +63,77 @@ public class SeedRunner(AppDbContext context)
         foreach (var data in sagaFiles)
         {
             await SeedSagaAsync(data, characters, factions);
+        }
+
+        // Last, once every arc and every character version there is has been loaded.
+        var seasDirectory = Path.Combine(seedDirectory, "seas");
+        if (Directory.Exists(seasDirectory))
+        {
+            foreach (var path in Directory.GetFiles(seasDirectory, "*.json").Order())
+            {
+                foreach (var place in (await ReadAsync<SeedSeaFile>(path)).Islands)
+                {
+                    await SeedPlaceAsync(place);
+                }
+            }
+        }
+    }
+
+    // RN14: a mention is an ordinary ArcIsland, so events, spoiler rules and characters work as they do for any
+    // other island. It's numbered after the arc's stops, which keep their own order.
+    private async Task SeedPlaceAsync(SeedSeaPlace place)
+    {
+        var island = new Island
+        {
+            Name = place.Name,
+            Slug = place.Slug,
+            Description = place.Description,
+            CoordinateX = place.CoordinateX,
+            CoordinateY = place.CoordinateY,
+            CoordinateZ = place.CoordinateZ,
+            Scale = place.Scale,
+            ModelUrl = place.ModelUrl,
+            ThumbnailUrl = place.ThumbnailUrl,
+            IsActive = true,
+            OnRoute = false,
+            Translations = place.Translations
+        };
+        context.Islands.Add(island);
+        await context.SaveChangesAsync();
+
+        foreach (var mention in place.Mentions)
+        {
+            var arc = await context.Arcs.FirstOrDefaultAsync(a => a.Slug == mention.Arc);
+            if (arc is null)
+            {
+                continue;
+            }
+
+            var last = await context.ArcIslands.Where(ai => ai.ArcId == arc.Id).MaxAsync(ai => (int?)ai.Order) ?? 0;
+            var link = new ArcIsland { ArcId = arc.Id, IslandId = island.Id, Order = last + 1 };
+            context.ArcIslands.Add(link);
+
+            foreach (var (told, index) in mention.Events.Select((told, index) => (told, index)))
+            {
+                // Whoever has a version by then, in the latest one: the same person the reader knows (RN05).
+                var versions = await context.CharacterVersions
+                    .Where(cv => told.Characters.Contains(cv.Character.Slug) && cv.Arc.GlobalOrder <= arc.GlobalOrder)
+                    .Select(cv => new { cv.Id, cv.CharacterId, cv.Arc.GlobalOrder })
+                    .ToListAsync();
+
+                link.Events.Add(new Event
+                {
+                    Title = told.Title,
+                    Description = told.Description,
+                    Type = EventType.Lore,
+                    Order = index + 1,
+                    Translations = told.Translations,
+                    Participants = [.. versions
+                        .GroupBy(v => v.CharacterId)
+                        .Select(own => new EventParticipant { CharacterVersionId = own.MaxBy(v => v.GlobalOrder)!.Id })]
+                });
+            }
+            await context.SaveChangesAsync();
         }
     }
 

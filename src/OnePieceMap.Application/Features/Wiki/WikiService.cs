@@ -42,20 +42,22 @@ public class WikiService(AppDbContext context, CharacterVersionService character
     public async Task<IEnumerable<WikiMapItemDto>> GetMapAsync(string? locale = null)
     {
         var islands = await context.Islands
-            .Where(i => i.ArcIslands.Any())
+            .Where(i => !i.OnRoute || i.ArcIslands.Any())
             .Select(i => new
             {
                 i.Id, i.Slug, i.Name, i.Translations, i.ThumbnailUrl, i.ModelUrl,
-                i.CoordinateX, i.CoordinateY, i.CoordinateZ, i.RotationY, i.Scale,
-                FirstAppearanceGlobalOrder = i.ArcIslands.Min(ai => ai.Arc.GlobalOrder)
+                i.CoordinateX, i.CoordinateY, i.CoordinateZ, i.RotationY, i.Scale, i.OnRoute,
+                // RN14: a place off the route was never a secret. 0 comes before every arc.
+                FirstAppearanceGlobalOrder = i.OnRoute ? i.ArcIslands.Min(ai => ai.Arc.GlobalOrder) : 0
             })
             .OrderBy(i => i.FirstAppearanceGlobalOrder)
+            .ThenBy(i => i.Id)
             .ToListAsync();
 
         return islands.Select(i => new WikiMapItemDto(
             i.Id, i.Slug, LocaleResolver.Resolve(i.Name, i.Translations, locale, t => t.Name), i.ThumbnailUrl, i.ModelUrl,
             new CoordinatesDto(i.CoordinateX, i.CoordinateY, i.CoordinateZ),
-            i.RotationY, i.Scale, i.FirstAppearanceGlobalOrder));
+            i.RotationY, i.Scale, i.FirstAppearanceGlobalOrder, i.OnRoute));
     }
 
     // RN08 (arcId required — enforced by the controllers via a non-nullable query param).
@@ -98,7 +100,7 @@ public class WikiService(AppDbContext context, CharacterVersionService character
 
         if (visits.Count == 0)
         {
-            return new IslandDetailsDto(island.Id, islandName, islandDescription, [], []);
+            return new IslandDetailsDto(island.Id, islandName, islandDescription, [], [], island.OnRoute);
         }
 
         var visitById = visits.ToDictionary(v => v.Id);
@@ -158,7 +160,7 @@ public class WikiService(AppDbContext context, CharacterVersionService character
                 effective.Bounty, effective.Status, effective.Faction, effective.ImageUrl, effective.ImageCredit));
         }
 
-        return new IslandDetailsDto(island.Id, islandName, islandDescription, eventSummaries, characters);
+        return new IslandDetailsDto(island.Id, islandName, islandDescription, eventSummaries, characters, island.OnRoute);
     }
 
     // Slug variant for GET /wiki/characters/{slug}/details: same public/readable-URL
@@ -221,7 +223,8 @@ public class WikiService(AppDbContext context, CharacterVersionService character
 
         var islands = await context.ArcIslands
             .Include(ai => ai.Island)
-            .Where(ai => ai.ArcId == arc.Id)
+            // RN14: a place that was only talked about in this arc isn't one of its stops.
+            .Where(ai => ai.ArcId == arc.Id && ai.Island.OnRoute)
             .OrderBy(ai => ai.Order)
             .Select(ai => ai.Island)
             .ToListAsync();

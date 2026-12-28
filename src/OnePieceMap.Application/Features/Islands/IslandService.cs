@@ -48,7 +48,8 @@ public class IslandService(AppDbContext context)
             ModelUrl = dto.ModelUrl,
             ThumbnailUrl = dto.ThumbnailUrl,
             IsActive = dto.IsActive,
-            Translations = dto.Translations
+            Translations = dto.Translations,
+            OnRoute = dto.OnRoute
         };
         context.Islands.Add(island);
         await context.SaveChangesAsync();
@@ -75,6 +76,7 @@ public class IslandService(AppDbContext context)
         island.ThumbnailUrl = dto.ThumbnailUrl;
         island.IsActive = dto.IsActive;
         island.Translations = dto.Translations;
+        island.OnRoute = dto.OnRoute;
         await context.SaveChangesAsync();
 
         return ToDto(island);
@@ -118,5 +120,5 @@ public class IslandService(AppDbContext context)
         i.Slug,
         LocaleResolver.Resolve(i.Description, i.Translations, locale, t => t.Description),
         i.CoordinateX, i.CoordinateY, i.CoordinateZ,
-        i.RotationY, i.Scale, i.ModelUrl, i.ThumbnailUrl, i.IsActive);
+        i.RotationY, i.Scale, i.ModelUrl, i.ThumbnailUrl, i.IsActive, i.OnRoute);
 }

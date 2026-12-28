@@ -15,5 +15,10 @@ public class Island
     public string ModelUrl { get; set; } = null!;
     public string ThumbnailUrl { get; set; } = null!;
     public bool IsActive { get; set; }
+    /// <summary>
+    /// False for a place the journey never sails to: it's only talked about. Everyone knows it's there from the
+    /// start, and its ArcIslands say in which arc each thing about it is told, instead of being stops of a route (RN14).
+    /// </summary>
+    public bool OnRoute { get; set; } = true;
     public ICollection<ArcIsland> ArcIslands { get; set; } = new List<ArcIsland>();
 }

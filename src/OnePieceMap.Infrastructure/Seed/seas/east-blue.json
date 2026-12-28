@@ -1,0 +1,533 @@
+{
+  "islands": [
+    {
+      "name": "Shimotsuki Village",
+      "slug": "shimotsuki",
+      "description": "A quiet valley of small fields and wooden roofs, far from the busy routes of the East Blue. Life here turns around the Isshin Dojo, where master Koushirou teaches the village children to use a sword.",
+      "coordinateX": 6237.2,
+      "coordinateY": 0.0,
+      "coordinateZ": -658.9,
+      "scale": 6.253,
+      "modelUrl": "/models/shimotsuki.glb",
+      "thumbnailUrl": "/thumbs/shimotsuki.png",
+      "translations": {
+        "pt": {
+          "name": "Vila Shimotsuki (Shimotsuki Village)",
+          "description": "Um vale tranquilo de roças pequenas e telhados de madeira, longe das rotas movimentadas do East Blue. A vida aqui gira em torno do Dojo Isshin, onde o mestre Koushirou ensina as crianças da vila a usar a espada."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "romance-dawn",
+          "events": [
+            {
+              "title": "Zoro and Kuina's Promise",
+              "description": "Zoro grew up here, losing every single duel to Kuina, the master's daughter. One night the two promised that one of them would become the greatest swordsman in the world. The next day she died in a fall. Zoro asked for her sword and has carried it ever since.",
+              "characters": [
+                "zoro"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "A Promessa de Zoro e Kuina",
+                  "description": "Zoro cresceu aqui, perdendo todos os duelos para Kuina, a filha do mestre. Uma noite, os dois prometeram que um deles seria o maior espadachim do mundo. No dia seguinte, ela morreu numa queda. Zoro pediu a espada dela e a carrega desde então."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arc": "wano",
+          "events": [
+            {
+              "title": "The Founders Came from Afar",
+              "description": "More than fifty years ago, the swordsmith Shimotsuki Kouzaburou slipped out of the closed country of Wano with a group of companions. They landed here, freed the villagers from bandits and stayed. The village took his name, and he forged Wado Ichimonji, Kuina's sword.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "Os Fundadores Vieram de Longe",
+                  "description": "Há mais de cinquenta anos, o ferreiro Shimotsuki Kouzaburou saiu escondido do País de Wano, que vivia fechado, com um grupo de companheiros. Eles pararam aqui, livraram os moradores de bandidos e ficaram. A vila ganhou o nome dele, e foi ele quem forjou a Wado Ichimonji, a espada de Kuina."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Satsuruzo Kingdom",
+      "slug": "satsuruzo",
+      "description": "A small kingdom of the East Blue that rarely makes the news.",
+      "coordinateX": 6230.4,
+      "coordinateY": 0,
+      "coordinateZ": -2474,
+      "scale": 3.935,
+      "modelUrl": "/models/satsuruzo.glb",
+      "thumbnailUrl": "/thumbs/satsuruzo.png",
+      "translations": {
+        "pt": {
+          "name": "Reino de Satsuruzo (Satsuruzo Kingdom)",
+          "description": "Um pequeno reino do East Blue que quase nunca vira notícia."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "romance-dawn",
+          "events": [
+            {
+              "title": "Koby's Homeland",
+              "description": "Koby, the boy Luffy took off Alvida's ship, was born here. He had gone out to fish and boarded the wrong boat: it belonged to pirates.",
+              "characters": [
+                "koby",
+                "luffy",
+                "alvida"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "A Terra de Koby",
+                  "description": "Koby, o garoto que Luffy tirou do navio de Alvida, nasceu aqui. Ele tinha saído para pescar e embarcou no barco errado: era de piratas."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Yotsuba Island",
+      "slug": "yotsuba",
+      "description": "The big green island whose waters hold Shells Town, seat of the Marines' 153rd Branch. Beyond the town, forests and mountains cover almost all of it.",
+      "coordinateX": 5079.4,
+      "coordinateY": 0.0,
+      "coordinateZ": -2889.3,
+      "scale": 17.647,
+      "modelUrl": "/models/yotsuba.glb",
+      "thumbnailUrl": "/thumbs/yotsuba.png",
+      "translations": {
+        "pt": {
+          "name": "Ilha Yotsuba (Yotsuba Island)",
+          "description": "A grande ilha verde em cujas águas fica a Cidade das Conchas (Shells Town), sede da 153ª Filial da Marinha. Fora a cidade, matas e montanhas cobrem quase tudo."
+        }
+      },
+      "mentions": []
+    },
+    {
+      "name": "Kumate Island",
+      "slug": "kumate",
+      "description": "A round jungle island with three rocky peaks along its edge. From above it recalls a bear's paw, the same mark its people wear painted on their skin. The Kumate are poor hosts: they eat their visitors.",
+      "coordinateX": 4891.3,
+      "coordinateY": 0.0,
+      "coordinateZ": -1171.9,
+      "scale": 2.314,
+      "modelUrl": "/models/kumate.glb",
+      "thumbnailUrl": "/thumbs/kumate.png",
+      "translations": {
+        "pt": {
+          "name": "Ilha Kumate (Kumate Island)",
+          "description": "Uma ilha redonda de mata fechada, com três picos de pedra na beira. Vista de cima, lembra a pata de um urso, a mesma marca que o seu povo leva pintada na pele. Os Kumate são péssimos anfitriões: comem as visitas."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "baratie",
+          "events": [
+            {
+              "title": "A Lion for a Captain",
+              "description": "With Buggy missing, his crew fought over who would lead, and Richie the lion won. Under his command they landed here, lost to the Kumate and nearly ended up in the pot.",
+              "characters": [
+                "mohji",
+                "cabaji"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Um Leão no Comando",
+                  "description": "Com Buggy desaparecido, o bando brigou para ver quem mandaria, e quem ganhou foi Richie, o leão. No comando dele, todos desembarcaram aqui, perderam para os Kumate e quase foram parar na panela."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arc": "arlong-park",
+          "events": [
+            {
+              "title": "Buggy Returns",
+              "description": "Buggy arrived with Alvida just in time, beat the tribe and got his crew back.",
+              "characters": [
+                "buggy",
+                "alvida",
+                "mohji",
+                "cabaji"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "A Volta de Buggy",
+                  "description": "Buggy chegou com Alvida bem na hora, venceu a tribo e recuperou o bando."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Oykot Kingdom",
+      "slug": "oykot",
+      "description": "A kingdom that a war left in ruins some twenty years ago. Read backwards, its name spells Tokyo.",
+      "coordinateX": 444,
+      "coordinateY": 0,
+      "coordinateZ": 123.2,
+      "scale": 9.84,
+      "modelUrl": "/models/oykot.glb",
+      "thumbnailUrl": "/thumbs/oykot.png",
+      "translations": {
+        "pt": {
+          "name": "Reino de Oykot (Oykot Kingdom)",
+          "description": "Um reino que uma guerra deixou em ruínas há cerca de vinte anos. Lido de trás para a frente, o nome vira Tokyo."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "arlong-park",
+          "events": [
+            {
+              "title": "Two Girls on the Battlefield",
+              "description": "Wounded and alone after the battle, the Marine Bell-mère had given up on living when a little girl came walking by with a laughing baby in her arms: Nojiko and Nami. Bell-mère crossed a storm to bring them both to Cocoyasi Village.",
+              "characters": [
+                "bell-mere",
+                "nojiko",
+                "nami"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Duas Meninas no Campo de Batalha",
+                  "description": "Ferida e sozinha depois da batalha, a marinheira Bell-mère já tinha desistido de viver quando uma menina passou com um bebê rindo no colo: eram Nojiko e Nami. Bell-mère atravessou uma tempestade para levar as duas até a Vila Cocoyasi."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "16th Branch",
+      "slug": "sixteenth-branch",
+      "description": "Island base of the Marines' 16th Branch, in charge of the waters around the Conomi Islands. Its commander is Captain Nezumi.",
+      "coordinateX": 420.6,
+      "coordinateY": 0,
+      "coordinateZ": -2088.6,
+      "scale": 4.637,
+      "modelUrl": "/models/sixteenth-branch.glb",
+      "thumbnailUrl": "/thumbs/sixteenth-branch.png",
+      "translations": {
+        "pt": {
+          "name": "Filial 16 (16th Branch)",
+          "description": "Ilha-base da 16ª Filial da Marinha, responsável pelas águas das Ilhas Conomi. Quem comanda é o capitão Nezumi."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "arlong-park",
+          "events": [
+            {
+              "title": "A Captain with a Price",
+              "description": "No help ever came to the villages Arlong ruled. Nezumi was on his payroll.",
+              "characters": [
+                "nezumi",
+                "arlong"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Um Capitão com Preço",
+                  "description": "Nenhum socorro chegava às vilas dominadas por Arlong. Nezumi recebia dinheiro dele."
+                }
+              }
+            },
+            {
+              "title": "The First Bounty",
+              "description": "Beaten and humiliated, Nezumi reported Luffy to Headquarters. The result was Luffy's first wanted poster: thirty million berries.",
+              "characters": [
+                "nezumi",
+                "luffy"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "A Primeira Recompensa",
+                  "description": "Surrado e humilhado, Nezumi denunciou Luffy ao Quartel-General. O resultado foi o primeiro cartaz de Luffy: trinta milhões de berries."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zeff's Rock",
+      "slug": "zeffs-rock",
+      "description": "A bare rock in the open sea, with no plants and no animals. Its edges hang over the water: whoever jumps in for a fish cannot climb back up.",
+      "coordinateX": 2863.3,
+      "coordinateY": 0.0,
+      "coordinateZ": -3740.9,
+      "scale": 0.572,
+      "modelUrl": "/models/zeffs-rock.glb",
+      "thumbnailUrl": "/thumbs/zeffs-rock.png",
+      "translations": {
+        "pt": {
+          "name": "Rochedo do Zeff (Zeff's Rock)",
+          "description": "Uma rocha nua em mar aberto, sem plantas nem animais. As beiradas avançam por cima da água: quem pula para pescar não consegue subir de volta."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "baratie",
+          "events": [
+            {
+              "title": "Eighty-Five Days",
+              "description": "A storm sank the cruise ship Orbit and the pirate ship that was raiding it. Only two people were left, on this rock: Red-Leg Zeff and a kitchen boy named Sanji. Zeff handed over all the food, kept quiet about it and lost a leg. A ship found them on the eighty-fifth day. The Baratie was born here.",
+              "characters": [
+                "zeff",
+                "sanji"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Oitenta e Cinco Dias",
+                  "description": "Uma tempestade afundou o navio de cruzeiro Orbit e o navio pirata que o saqueava. Sobraram duas pessoas, nesta rocha: Zeff da Perna Vermelha e um ajudante de cozinha chamado Sanji. Zeff entregou toda a comida ao menino, guardou segredo e perdeu uma perna. Um navio os achou no octogésimo quinto dia. O Baratie nasceu aqui."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mirror Ball Island",
+      "slug": "mirror-ball",
+      "description": "The most popular destination in the East Blue, capital of dance and fashion. Contests are held on a stage under a giant mirror ball, and the Doskoi Panda label has its main store here.",
+      "coordinateX": 1401.7,
+      "coordinateY": 0,
+      "coordinateZ": -2286.3,
+      "scale": 1.859,
+      "modelUrl": "/models/mirror-ball.glb",
+      "thumbnailUrl": "/thumbs/mirror-ball.png",
+      "translations": {
+        "pt": {
+          "name": "Ilha Mirror Ball (Mirror Ball Island)",
+          "description": "O destino mais procurado do East Blue, capital da dança e da moda. Os concursos acontecem num palco debaixo de uma bola de espelhos gigante, e a grife Doskoi Panda tem aqui a sua loja principal."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "drum-island",
+          "events": [
+            {
+              "title": "Jango's Step",
+              "description": "On the run from the Marines, Jango the hypnotist entered the dance contest and won it. He also won a friend: Fullbody, a Marine.",
+              "characters": [
+                "jango",
+                "fullbody"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "O Passo de Jango",
+                  "description": "Fugindo da Marinha, o hipnotizador Jango entrou no concurso de dança e venceu. Ganhou também um amigo: Fullbody, um marinheiro."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sixis",
+      "slug": "sixis",
+      "description": "An uninhabited island ringed by currents that pull boats in and will not let them out.",
+      "coordinateX": 4919.4,
+      "coordinateY": 0.0,
+      "coordinateZ": 86.5,
+      "scale": 1.774,
+      "modelUrl": "/models/sixis.glb",
+      "thumbnailUrl": "/thumbs/sixis.png",
+      "translations": {
+        "pt": {
+          "name": "Sixis",
+          "description": "Uma ilha desabitada, cercada de correntes que puxam os barcos para dentro e não os deixam sair."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "alabasta",
+          "events": [
+            {
+              "title": "Ace's First Shipwreck",
+              "description": "Early in his voyage, Ace was stranded here with another castaway, whom he named Deuce. Here he ate the Flame-Flame Fruit, and its fire drove the boat they built from the island's trees. That was the start of the Spade Pirates.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "O Primeiro Naufrágio de Ace",
+                  "description": "Logo no começo da viagem, Ace ficou preso aqui com outro náufrago, que ele chamou de Deuce. Foi aqui que comeu a Fruta Mera Mera (Flame-Flame Fruit), e foi o fogo dela que moveu o barco que os dois fizeram com as árvores da ilha. Começavam ali os Piratas de Espadas (Spade Pirates)."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cozia",
+      "slug": "cozia",
+      "description": "An island nation of the East Blue. It was once attacked by an army its people thought existed only in stories.",
+      "coordinateX": -1379.3,
+      "coordinateY": 0.0,
+      "coordinateZ": -2409.9,
+      "scale": 3.733,
+      "modelUrl": "/models/cozia.glb",
+      "thumbnailUrl": "/thumbs/cozia.png",
+      "translations": {
+        "pt": {
+          "name": "Cozia",
+          "description": "Uma nação insular do East Blue. Já foi atacada por um exército que o seu povo achava que só existia nas histórias."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "whole-cake-island",
+          "events": [
+            {
+              "title": "The Night Sanji Got Away",
+              "description": "The army was Germa 66. During the attack, Reiju bent open the cell of her little brother, Sanji, and let him run. The boy left the island on the Orbit, as a kitchen helper.",
+              "characters": [
+                "sanji"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "A Fuga de Sanji",
+                  "description": "O exército era a Germa 66. Durante o ataque, Reiju abriu à força a cela do irmão mais novo, Sanji, e o deixou fugir. O menino saiu da ilha no Orbit, como ajudante de cozinha."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Frauce Kingdom",
+      "slug": "frauce",
+      "description": "A kingdom allied with the World Government. Its queen, Ban Dedessinée, is famous all over the world as a painter and writer too.",
+      "coordinateX": 726.0,
+      "coordinateY": 0.0,
+      "coordinateZ": -2875.4,
+      "scale": 23.694,
+      "modelUrl": "/models/frauce.glb",
+      "thumbnailUrl": "/thumbs/frauce.png",
+      "translations": {
+        "pt": {
+          "name": "Reino de Frauce (Frauce Kingdom)",
+          "description": "Um reino aliado do Governo Mundial. A rainha, Ban Dedessinée, também é famosa no mundo inteiro como pintora e escritora."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "reverie",
+          "events": [
+            {
+              "title": "A Seat among Fifty",
+              "description": "Ban Dedessinée is one of the fifty rulers with a seat at the Reverie, the council of kings. Her name is a play on bande dessinée, French for comics.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "Um Lugar entre Cinquenta",
+                  "description": "Ban Dedessinée é uma dos cinquenta governantes com lugar na Reverie, o conselho dos reis. O nome dela é uma brincadeira com bande dessinée, história em quadrinhos em francês."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nagagutsu Kingdom",
+      "slug": "nagagutsu",
+      "description": "A kingdom allied with the World Government and known for its tailoring: the Nyornyo Nyarmani label was born here. In Japanese, its name means boots.",
+      "coordinateX": 4016.8,
+      "coordinateY": 0,
+      "coordinateZ": -2665.5,
+      "scale": 6.383,
+      "modelUrl": "/models/nagagutsu.glb",
+      "thumbnailUrl": "/thumbs/nagagutsu.png",
+      "translations": {
+        "pt": {
+          "name": "Reino de Nagagutsu (Nagagutsu Kingdom)",
+          "description": "Um reino aliado do Governo Mundial, conhecido pela alfaiataria: a grife Nyornyo Nyarmani nasceu aqui. Em japonês, o nome quer dizer botas."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "reverie",
+          "events": [
+            {
+              "title": "The King and the Mermaid",
+              "description": "At the Reverie, King Furrari tried to arrange a marriage between his son, Prince Tritobu, and the mermaid princess Shirahoshi. She turned it down.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "O Rei e a Sereia",
+                  "description": "Na Reverie, o rei Furrari tentou arranjar o casamento do filho, o príncipe Tritobu, com a princesa sereia Shirahoshi. Ela recusou."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tequila Wolf",
+      "slug": "tequila-wolf",
+      "description": "A colossal bridge with a country on top of it. The World Government has been building it for seven hundred years to connect the islands, with criminals and people from nations that refused its rule. It is cold here, and it almost always snows.",
+      "coordinateX": 6632.6,
+      "coordinateY": 0.0,
+      "coordinateZ": 78.4,
+      "scale": 34.884,
+      "modelUrl": "/models/tequila-wolf.glb",
+      "thumbnailUrl": "/thumbs/tequila-wolf.png",
+      "translations": {
+        "pt": {
+          "name": "Tequila Wolf",
+          "description": "Uma ponte colossal, com um país em cima. O Governo Mundial a constrói há setecentos anos para ligar as ilhas, com criminosos e gente de países que recusaram o seu domínio. Faz frio, e neva quase sempre."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "sabaody",
+          "events": [
+            {
+              "title": "Robin in the Snow",
+              "description": "Sent flying by Bartholomew Kuma, Robin fell here and was put to work on the bridge. The Revolutionary Army, which had been looking for her, set the workers free.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "Robin na Neve",
+                  "description": "Lançada pelo ar por Bartholomew Kuma, Robin caiu aqui e foi obrigada a trabalhar na ponte. O Exército Revolucionário, que procurava por ela, libertou os trabalhadores."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arc": "egghead",
+          "events": [
+            {
+              "title": "For When the Sea Rises",
+              "description": "There are three more: Vodka, Rum and Bourbon Wolf. Ivankov believes they are meant for crossing the world once the sea has risen.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "Para Quando o Mar Subir",
+                  "description": "Existem outras três: Vodka, Rum e Bourbon Wolf. Ivankov acredita que elas são para atravessar o mundo quando o mar subir."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

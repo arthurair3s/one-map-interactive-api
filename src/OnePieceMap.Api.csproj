@@ -26,6 +26,7 @@
     <None Include="OnePieceMap.Infrastructure\Seed\characters.json" CopyToOutputDirectory="PreserveNewest" />
     <None Include="OnePieceMap.Infrastructure\Seed\factions.json" CopyToOutputDirectory="PreserveNewest" />
     <None Include="OnePieceMap.Infrastructure\Seed\sagas\**\*.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="OnePieceMap.Infrastructure\Seed\seas\**\*.json" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
 </Project>

@@ -103,6 +103,75 @@ public class WikiServiceTests
         Assert.Equal("Loguetown", result.Name);
     }
 
+    // RN14: a place the journey never sails to. Known from the start, but what's told about it waits for its arc.
+    private static async Task<(WikiService Service, int[] ArcIds)> SeedOffRouteAsync()
+    {
+        var context = TestDbContextFactory.Create();
+
+        var saga = new Saga { Name = "East Blue", Slug = "east-blue", Order = 1 };
+        context.Sagas.Add(saga);
+        await context.SaveChangesAsync();
+
+        var arcs = new[]
+        {
+            new Arc { SagaId = saga.Id, Name = "Baratie", Slug = "baratie", Order = 1, GlobalOrder = 4 },
+            new Arc { SagaId = saga.Id, Name = "Arlong Park", Slug = "arlong-park", Order = 2, GlobalOrder = 5 },
+        };
+        context.Arcs.AddRange(arcs);
+
+        var stop = new Island { Name = "Cocoyasi Village", Slug = "cocoyasi-village", Description = "...", ModelUrl = "", ThumbnailUrl = "", IsActive = true };
+        var talkedAbout = new Island { Name = "Oykot Kingdom", Slug = "oykot", Description = "...", ModelUrl = "", ThumbnailUrl = "", IsActive = true, OnRoute = false };
+        var neverMentioned = new Island { Name = "Yotsuba Island", Slug = "yotsuba", Description = "...", ModelUrl = "", ThumbnailUrl = "", IsActive = true, OnRoute = false };
+        var forgotten = new Island { Name = "Draft", Slug = "draft", Description = "...", ModelUrl = "", ThumbnailUrl = "", IsActive = true };
+        context.Islands.AddRange(stop, talkedAbout, neverMentioned, forgotten);
+        await context.SaveChangesAsync();
+
+        var mention = new ArcIsland { ArcId = arcs[1].Id, IslandId = talkedAbout.Id, Order = 2 };
+        context.ArcIslands.AddRange(new ArcIsland { ArcId = arcs[1].Id, IslandId = stop.Id, Order = 1 }, mention);
+        await context.SaveChangesAsync();
+
+        context.Events.Add(new Event { ArcIslandId = mention.Id, Title = "Two Girls on the Battlefield", Description = "...", Type = EventType.Lore, Order = 1 });
+        await context.SaveChangesAsync();
+
+        return (new WikiService(context, new CharacterVersionService(context)), arcs.Select(a => a.Id).ToArray());
+    }
+
+    [Fact]
+    public async Task GetMap_KnowsPlacesOffTheRouteFromTheStart()
+    {
+        var (service, _) = await SeedOffRouteAsync();
+
+        var map = (await service.GetMapAsync()).ToDictionary(i => i.Slug);
+
+        Assert.Equal((0, false), (map["oykot"].FirstAppearanceGlobalOrder, map["oykot"].OnRoute));
+        Assert.Equal((0, false), (map["yotsuba"].FirstAppearanceGlobalOrder, map["yotsuba"].OnRoute));
+        Assert.Equal((5, true), (map["cocoyasi-village"].FirstAppearanceGlobalOrder, map["cocoyasi-village"].OnRoute));
+        // On the route but in no arc: still being written, and it stays out.
+        Assert.False(map.ContainsKey("draft"));
+    }
+
+    [Fact]
+    public async Task GetIslandDetailsBySlug_OffTheRoute_TellsEachThingOnlyInItsArc()
+    {
+        var (service, arcIds) = await SeedOffRouteAsync();
+
+        Assert.Empty((await service.GetIslandDetailsBySlugAsync("oykot", arcIds[0])).Events);
+
+        var told = await service.GetIslandDetailsBySlugAsync("oykot", arcIds[1]);
+        Assert.Equal(["Two Girls on the Battlefield"], told.Events.Select(e => e.Title));
+        Assert.False(told.OnRoute);
+    }
+
+    [Fact]
+    public async Task GetArcDetailsBySlug_LeavesOutPlacesOnlyTalkedAbout()
+    {
+        var (service, arcIds) = await SeedOffRouteAsync();
+
+        var arc = await service.GetArcDetailsBySlugAsync("arlong-park", arcIds[1]);
+
+        Assert.Equal(["cocoyasi-village"], arc.Islands.Select(i => i.Slug));
+    }
+
     // Character details apply the same RN09-style "<=" accumulation as island events, but to
     // CharacterVersion — the carousel shows every version reached so far, not just the one
     // currently effective (that's RN05, exercised elsewhere for CharacterVersionService).

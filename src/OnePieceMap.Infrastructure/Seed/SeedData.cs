@@ -56,3 +56,20 @@ internal record SeedEvent(
     Dictionary<string, EventTranslation>? Translations = null);
 
 internal record SeedEventParticipant(int EventId, int CharacterVersionId);
+
+// Shape of each Seed/seas/<name>.json file: the places of a sea the journey never sails to (RN14). They belong
+// to no saga, and no local ids are needed: everything about a place is inside it.
+internal record SeedSeaFile(List<SeedSeaPlace> Islands);
+
+internal record SeedSeaPlace(
+    string Name, string Slug, string Description,
+    float CoordinateX, float CoordinateY, float CoordinateZ,
+    float Scale, string ModelUrl, string ThumbnailUrl,
+    Dictionary<string, IslandTranslation> Translations, List<SeedMention> Mentions);
+
+// What's told about the place in one arc. The arc goes by slug because it may belong to any saga, or not be on
+// the site yet: then it's skipped, and shows up by itself once somebody adds the arc. Characters go by slug too.
+internal record SeedMention(string Arc, List<SeedMentionEvent> Events);
+
+internal record SeedMentionEvent(
+    string Title, string Description, List<string> Characters, Dictionary<string, EventTranslation> Translations);
