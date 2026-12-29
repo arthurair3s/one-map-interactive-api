@@ -27,7 +27,7 @@
     {
       "id": 1, "characterId": 114, "arcId": 1,
       "alias": "Brook", "epithet": "Humming Swordsman", "bounty": 33000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/brook-1.png",
+      "factionId": 1, "imageUrl": "",
       "description": "A gentleman, a musician, a swordsman and a skeleton. He spent fifty years alone on a drifting ship, telling jokes to nobody. His hair stayed, and he thanks heaven for that, because it's how Laboon will recognize him.",
       "translations": {
         "pt": {
@@ -39,7 +39,7 @@
     {
       "id": 2, "characterId": 115, "arcId": 1,
       "alias": "Gecko Moria", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 28, "imageUrl": "/portraits/moria-1.png",
+      "factionId": 28, "imageUrl": "",
       "description": "One of the Seven Warlords. He once had a crew that he loved and lost it all in the New World. Since then he only trusts the dead: they can't die again. He wants to be King of the Pirates without getting up from his chair.",
       "translations": {
         "pt": {
@@ -51,7 +51,7 @@
     {
       "id": 3, "characterId": 116, "arcId": 1,
       "alias": "Dr. Hogback", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 28, "imageUrl": "/portraits/hogback-1.png",
+      "factionId": 28, "imageUrl": "",
       "description": "The most famous surgeon in the world, who one day disappeared. He sews together the corpses that Moria brings to life. He says that he does it to put an end to grief. What he really wanted was one woman back, and obedient.",
       "translations": {
         "pt": {
@@ -63,7 +63,7 @@
     {
       "id": 4, "characterId": 117, "arcId": 1,
       "alias": "Absalom", "epithet": "Graveyard Absalom", "bounty": null, "status": "Alive",
-      "factionId": 28, "imageUrl": "/portraits/absalom-1.png",
+      "factionId": 28, "imageUrl": "",
       "description": "He can make himself and whatever he touches invisible. His body was put together by Hogback with pieces of lion, elephant and bear. He commands the zombie soldiers and is looking for a wife, without asking the bride.",
       "translations": {
         "pt": {
@@ -75,7 +75,7 @@
     {
       "id": 5, "characterId": 118, "arcId": 1,
       "alias": "Perona", "epithet": "Ghost Princess", "bounty": null, "status": "Alive",
-      "factionId": 28, "imageUrl": "/portraits/perona-1.png",
+      "factionId": 28, "imageUrl": "",
       "description": "She makes ghosts that take away anyone's courage. She likes cute things, especially if they're dead and sewn up. She lives surrounded by servants, and being alone is what scares her most.",
       "translations": {
         "pt": {
@@ -87,7 +87,7 @@
     {
       "id": 6, "characterId": 119, "arcId": 1,
       "alias": "Oars", "epithet": "Continent Puller", "bounty": null, "status": "Deceased",
-      "factionId": 28, "imageUrl": "/portraits/oars-1.png",
+      "factionId": 28, "imageUrl": "",
       "description": "A giant who dragged whole countries behind him and froze to death because he went out without a coat. Five hundred years later, he wakes up with Luffy's shadow and wants, before anything else, meat.",
       "translations": {
         "pt": {
@@ -99,7 +99,7 @@
     {
       "id": 7, "characterId": 120, "arcId": 1,
       "alias": "Ryuma", "epithet": "", "bounty": null, "status": "Deceased",
-      "factionId": 28, "imageUrl": "/portraits/ryuma-1.png",
+      "factionId": 28, "imageUrl": "",
       "description": "A swordsman from Wano who died centuries ago without ever losing. They stole his body from the grave and put someone else's shadow in it. The honor stayed: he is ashamed of the body's defeat, and thanks the one who beat him.",
       "translations": {
         "pt": {
@@ -111,7 +111,7 @@
     {
       "id": 8, "characterId": 121, "arcId": 1,
       "alias": "Victoria Cindry", "epithet": "", "bounty": null, "status": "Deceased",
-      "factionId": 28, "imageUrl": "/portraits/cindry-1.png",
+      "factionId": 28, "imageUrl": "",
       "description": "She was an actress whom everyone loved, on the stage and at home. Now she serves Hogback's table and throws the plates against the wall. She hates plates and doesn't know why.",
       "translations": {
         "pt": {
@@ -123,7 +123,7 @@
     {
       "id": 9, "characterId": 122, "arcId": 1,
       "alias": "Lola", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 29, "imageUrl": "/portraits/lola-1.png",
+      "factionId": 29, "imageUrl": "",
       "description": "Captain of the Rolling Pirates. She lives in the forest because she lost her shadow, which walks around in the body of a warthog and asks everyone to marry it. So does she: she has already been turned down more than four thousand times.",
       "translations": {
         "pt": {
@@ -135,7 +135,7 @@
     {
       "id": 10, "characterId": 123, "arcId": 1,
       "alias": "Bartholomew Kuma", "epithet": "Tyrant", "bounty": null, "status": "Alive",
-      "factionId": 5, "imageUrl": "/portraits/kuma-1.png",
+      "factionId": 5, "imageUrl": "",
       "description": "A Warlord who obeys the World Government without arguing. He carries a Bible, speaks little, and whatever his palm touches flies away: a person, a blow, even pain. Nobody understands why he let the crew live.",
       "translations": {
         "pt": {
@@ -147,7 +147,7 @@
     {
       "id": 11, "characterId": 1, "arcId": 1,
       "alias": "Luffy", "epithet": "Straw Hat", "bounty": 300000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/luffy-13.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He came here because the island looked fun, and he brought a net to catch zombies. Without his shadow, he has until morning to win. He doesn't know what Zoro did for him, and nobody is going to tell him.",
       "translations": {
         "pt": {
@@ -159,7 +159,7 @@
     {
       "id": 12, "characterId": 4, "arcId": 1,
       "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": 120000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/zoro-12.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He won a black sword from a dead legend and buried his broken one. Then he put his life on the table for his captain's, without raising his voice. A man who wants to be the best in the world gave up being it so that Luffy could go on.",
       "translations": {
         "pt": {
@@ -171,7 +171,7 @@
     {
       "id": 13, "characterId": 10, "arcId": 1,
       "alias": "Nami", "epithet": "Cat Burglar", "bounty": 16000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/nami-14.png",
+      "factionId": 1, "imageUrl": "",
       "description": "She would have stayed on the ship, if it had been up to her. She came for the treasure and left with it, plus a friend, a piece of paper that points to a stranger and a wedding that never counted.",
       "translations": {
         "pt": {
@@ -183,7 +183,7 @@
     {
       "id": 14, "characterId": 17, "arcId": 1,
       "alias": "Usopp", "epithet": "Sogeking", "bounty": 30000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/usopp-11.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He was afraid of the fog, of the ghosts and of the graves. Of everyone on the island, he was the only one whom the ghosts couldn't bring down. This time he won without a mask.",
       "translations": {
         "pt": {
@@ -195,7 +195,7 @@
     {
       "id": 15, "characterId": 22, "arcId": 1,
       "alias": "Sanji", "epithet": "Black Leg", "bounty": 77000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/sanji-11.png",
+      "factionId": 1, "imageUrl": "",
       "description": "The fruit that he wanted most in life is in the stomach of an idiot, and he'll never forgive that. He offered to die in Zoro's place. He discovered what Zoro had done, understood, and kept the secret.",
       "translations": {
         "pt": {
@@ -207,7 +207,7 @@
     {
       "id": 16, "characterId": 60, "arcId": 1,
       "alias": "Tony Tony Chopper", "epithet": "Cotton Candy Lover", "bounty": 50, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/chopper-9.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He met his idol and was left without one. He learned medicine from a man who thought that people die when they are forgotten, and here he defended that idea against the best surgeon in the world.",
       "translations": {
         "pt": {
@@ -219,7 +219,7 @@
     {
       "id": 17, "characterId": 55, "arcId": 1,
       "alias": "Nico Robin", "epithet": "Devil Child", "bounty": 80000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/miss-all-sunday-9.png",
+      "factionId": 1, "imageUrl": "",
       "description": "She finds the graveyard charming and the spiders, polite. She fights beside Chopper without wasting a gesture. When Kuma asks for Luffy, she answers with everyone else. She doesn't hesitate anymore.",
       "translations": {
         "pt": {
@@ -231,7 +231,7 @@
     {
       "id": 18, "characterId": 99, "arcId": 1,
       "alias": "Franky", "epithet": "Cyborg", "bounty": 44000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/franky-4.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He heard Brook's story and was the one who cried loudest. He fixes a staircase in the middle of the battle because it offended him. On the way out, he repairs a stranger's ship and doesn't charge.",
       "translations": {
         "pt": {

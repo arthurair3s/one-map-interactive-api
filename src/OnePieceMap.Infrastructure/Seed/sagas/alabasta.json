@@ -137,7 +137,7 @@
     {
       "id": 1, "characterId": 46, "arcId": 1,
       "alias": "Crocus", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 5, "imageUrl": "/portraits/crocus-1.png",
+      "factionId": 5, "imageUrl": "",
       "description": "The lighthouse keeper of the Twin Capes, with petals around his head like a flower. He is a doctor and was once a ship's doctor for a few years. He has a dry sense of humor and takes his time to answer a question. For fifty years he has looked after Laboon, and he even built doors and a small house inside the whale to treat him.",
       "translations": {
         "pt": {
@@ -149,7 +149,7 @@
     {
       "id": 2, "characterId": 47, "arcId": 1,
       "alias": "Laboon", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 5, "imageUrl": "/portraits/laboon-1.png",
+      "factionId": 5, "imageUrl": "",
       "description": "An Island Whale from the West Blue, the size of a mountain, with a forehead covered in scars. As a calf he followed a pirate crew to the Grand Line, and he still waits for them to keep their promise and come back. He refuses to believe that they never will. Now he has a second promise to wait for.",
       "translations": {
         "pt": {
@@ -161,7 +161,7 @@
     {
       "id": 3, "characterId": 48, "arcId": 1,
       "alias": "Mr. 9", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 5, "imageUrl": "/portraits/mr-9-1.png",
+      "factionId": 5, "imageUrl": "",
       "description": "A man with a crown on his head who hunts whales with a bazooka. He uses a number instead of a name, and he will not say who his boss is. He insists that he only wants to feed his town, Whisky Peak.",
       "translations": {
         "pt": {
@@ -173,7 +173,7 @@
     {
       "id": 4, "characterId": 49, "arcId": 1,
       "alias": "Miss Wednesday", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 5, "imageUrl": "/portraits/miss-wednesday-1.png",
+      "factionId": 5, "imageUrl": "",
       "description": "Mr. 9's partner, a girl with long blue hair and a haughty laugh. Like him, she hides her real name and the person they work for. When the hunt goes wrong, the two of them have to ask the pirates they fought for a ride home.",
       "translations": {
         "pt": {
@@ -185,7 +185,7 @@
     {
       "id": 5, "characterId": 1, "arcId": 1,
       "alias": "Luffy", "epithet": "Straw Hat", "bounty": 30000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/luffy-3.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He has reached the sea he dreamed of, and the first thing he does there is punch a whale. When he learns why Laboon keeps hurting himself, he does not try to console him. He picks a fight, calls it a draw and promises to come back. A lonely whale now has someone new to wait for.",
       "translations": {
         "pt": {
@@ -197,7 +197,7 @@
     {
       "id": 6, "characterId": 4, "arcId": 1,
       "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/zoro-3.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He enters the Grand Line with three swords at his side once more. Not even being swallowed by a whale upsets him for long: he looks at the house in its stomach and concludes that someone must live there.",
       "translations": {
         "pt": {
@@ -209,7 +209,7 @@
     {
       "id": 7, "characterId": 10, "arcId": 1,
       "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/nami-3.png",
+      "factionId": 1, "imageUrl": "",
       "description": "The navigator who works out that the way into the Grand Line runs over a mountain. At the Twin Capes she learns that her compass and much of what she knows about the sea are useless here. From now on the Log Pose on the wrist decides where the ship goes.",
       "translations": {
         "pt": {
@@ -221,7 +221,7 @@
     {
       "id": 8, "characterId": 17, "arcId": 1,
       "alias": "Usopp", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/usopp-2.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He would rather have turned back at the first Sea King. In his first days on the Grand Line he is swallowed by a whale and watches his captain use the ship's mast as a weapon. Someone has to repair the Going Merry, and it is always him.",
       "translations": {
         "pt": {
@@ -233,7 +233,7 @@
     {
       "id": 9, "characterId": 22, "arcId": 1,
       "alias": "Sanji", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/sanji-2.png",
+      "factionId": 1, "imageUrl": "",
       "description": "The cook of the Going Merry. When he hears Laboon's story, he says what nobody wants to: after fifty years, the pirates the whale waits for must be dead. He is charming to Miss Wednesday and has no patience for a captain who eats everyone's share.",
       "translations": {
         "pt": {
@@ -245,7 +245,7 @@
     {
       "id": 10, "characterId": 50, "arcId": 2,
       "alias": "Igaram", "epithet": "Mr. 8", "bounty": null, "status": "Unknown",
-      "factionId": 13, "imageUrl": "/portraits/igaram-1.png",
+      "factionId": 13, "imageUrl": "",
       "description": "Mayor of Whisky Peak by day and agent Mr. 8 by night. In truth he is the captain of Alabasta's royal guard. He has enormous curls, clears his throat to tune his voice and hides a shotgun in his saxophone. He would do anything for Vivi, even put on her clothes and sail off as bait.",
       "translations": {
         "pt": {
@@ -257,7 +257,7 @@
     {
       "id": 11, "characterId": 51, "arcId": 2,
       "alias": "Miss Monday", "epithet": "", "bounty": null, "status": "Unknown",
-      "factionId": 12, "imageUrl": "/portraits/miss-monday-1.png",
+      "factionId": 12, "imageUrl": "",
       "description": "Mr. 8's partner, a woman of enormous strength who goes to the party dressed as a nun. Zoro beats her at her own game, a contest of raw strength. When she learns who Miss Wednesday really is, she stays behind to hold off the killers.",
       "translations": {
         "pt": {
@@ -269,7 +269,7 @@
     {
       "id": 12, "characterId": 48, "arcId": 2,
       "alias": "Mr. 9", "epithet": "", "bounty": null, "status": "Unknown",
-      "factionId": 12, "imageUrl": "/portraits/mr-9-2.png",
+      "factionId": 12, "imageUrl": "",
       "description": "The man with the crown turns out to be a low-ranked agent of Baroque Works, who fights with metal bats and more acrobatics than sense. He had no idea that his partner was a princess. He still throws himself in front of an explosion for her.",
       "translations": {
         "pt": {
@@ -281,7 +281,7 @@
     {
       "id": 13, "characterId": 49, "arcId": 2,
       "alias": "Nefertari Vivi", "epithet": "Princess of Alabasta", "bounty": null, "status": "Alive",
-      "factionId": 13, "imageUrl": "/portraits/miss-wednesday-2.png",
+      "factionId": 13, "imageUrl": "",
       "description": "The haughty laugh was part of the costume. Vivi is the princess of Alabasta, and she joined Baroque Works under a false name to discover who was turning her people against her father. Now she knows, and she has to reach home before the war starts. The ones taking her there are pirates.",
       "translations": {
         "pt": {
@@ -293,7 +293,7 @@
     {
       "id": 14, "characterId": 52, "arcId": 2,
       "alias": "Karoo", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 13, "imageUrl": "/portraits/karoo-1.png",
+      "factionId": 13, "imageUrl": "",
       "description": "A riding duck as big as a pony, and Vivi's oldest companion on this mission. He is fast when he understands the order, which is not always. When the crew goes looking for him, he is already on the ship.",
       "translations": {
         "pt": {
@@ -305,7 +305,7 @@
     {
       "id": 15, "characterId": 53, "arcId": 2,
       "alias": "Mr. 5", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 12, "imageUrl": "/portraits/mr-5-1.png",
+      "factionId": 12, "imageUrl": "",
       "description": "An agent in a long coat and dark glasses, sent to silence the traitors. He ate the Bomb-Bomb Fruit, and any part of his body can explode, including what he picks out of his nose.",
       "translations": {
         "pt": {
@@ -317,7 +317,7 @@
     {
       "id": 16, "characterId": 54, "arcId": 2,
       "alias": "Miss Valentine", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 12, "imageUrl": "/portraits/miss-valentine-1.png",
+      "factionId": 12, "imageUrl": "",
       "description": "Mr. 5's partner, who laughs at everything and never lets go of her parasol. With the Kilo-Kilo Fruit she can weigh as little as one kilo or as much as ten thousand. She floats up on the wind of an explosion and comes down like a boulder.",
       "translations": {
         "pt": {
@@ -329,7 +329,7 @@
     {
       "id": 17, "characterId": 55, "arcId": 2,
       "alias": "Miss All Sunday", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 12, "imageUrl": "/portraits/miss-all-sunday-1.png",
+      "factionId": 12, "imageUrl": "",
       "description": "The vice president of Baroque Works and the only one who works beside Mr. 0. She let Vivi follow her and find out the truth, and nobody knows why. She is calm and always smiling, and she disarms the whole crew without leaving her seat.",
       "translations": {
         "pt": {
@@ -341,7 +341,7 @@
     {
       "id": 18, "characterId": 1, "arcId": 2,
       "alias": "Luffy", "epithet": "Straw Hat", "bounty": 30000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/luffy-4.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He sleeps through a battle, wakes up and picks a fight with the wrong person. When he learns that one of the Seven Warlords is after them, he can hardly wait to meet him. He agrees to take Vivi home and refuses to let an enemy choose his route.",
       "translations": {
         "pt": {
@@ -353,7 +353,7 @@
     {
       "id": 19, "characterId": 4, "arcId": 2,
       "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/zoro-4.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He never trusted the party. While his friends sleep, he tests his two new swords, Yubashiri and Sandai Kitetsu, on a town full of bounty hunters. They take him for the captain. His real problem that night is Luffy.",
       "translations": {
         "pt": {
@@ -365,7 +365,7 @@
     {
       "id": 20, "characterId": 10, "arcId": 2,
       "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/nami-4.png",
+      "factionId": 1, "imageUrl": "",
       "description": "She drinks a nun under the table, pretends to pass out and goes looking for the town's treasure. She takes on the job of escorting a princess for a billion berries, finds out that the princess has no money and that the enemy is a Warlord, and is the only one who understands how bad the news is.",
       "translations": {
         "pt": {
@@ -377,7 +377,7 @@
     {
       "id": 21, "characterId": 56, "arcId": 3,
       "alias": "Dorry", "epithet": "Blue Ogre", "bounty": 100000000, "status": "Alive",
-      "factionId": 14, "imageUrl": "/portraits/dorry-1.png",
+      "factionId": 14, "imageUrl": "",
       "description": "A giant from Elbaph with a sword and a laugh that shakes the trees. A century ago he led a pirate crew together with Brogy, the friend he has been fighting ever since. He offers his guests dinosaur meat and does not complain about an unfair fight, because his god does not make mistakes.",
       "translations": {
         "pt": {
@@ -389,7 +389,7 @@
     {
       "id": 22, "characterId": 57, "arcId": 3,
       "alias": "Brogy", "epithet": "Red Ogre", "bounty": 100000000, "status": "Alive",
-      "factionId": 14, "imageUrl": "/portraits/brogy-1.png",
+      "factionId": 14, "imageUrl": "",
       "description": "Dorry's rival and best friend, with an axe the size of a house. He could have gone home a hundred years ago, but no warrior of Elbaph walks away from a duel. When he believes that he has won at last, he cries so hard that it sounds like a storm.",
       "translations": {
         "pt": {
@@ -401,7 +401,7 @@
     {
       "id": 23, "characterId": 58, "arcId": 3,
       "alias": "Mr. 3", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 12, "imageUrl": "/portraits/mr-3-1.png",
+      "factionId": 12, "imageUrl": "",
       "description": "An agent who calls his crimes art. His hair is tied in the shape of a 3, and with the Wax-Wax Fruit he makes walls, swords and copies of himself. He never fights if he can set a trap. He wants to turn Vivi and the pirates into statues, with fear still on their faces.",
       "translations": {
         "pt": {
@@ -413,7 +413,7 @@
     {
       "id": 24, "characterId": 59, "arcId": 3,
       "alias": "Miss Goldenweek", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 12, "imageUrl": "/portraits/miss-goldenweek-1.png",
+      "factionId": 12, "imageUrl": "",
       "description": "Mr. 3's partner, a girl in a big hat who would rather have a picnic than work. She has no Devil Fruit. Her paints are enough: with the right color she makes anyone laugh, cry or stop caring.",
       "translations": {
         "pt": {
@@ -425,7 +425,7 @@
     {
       "id": 25, "characterId": 17, "arcId": 3,
       "alias": "Usopp", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/usopp-3.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He came ashore trembling and found out what he wants to be. In the giants he sees the brave warriors of the sea he has always made up stories about. He promises himself that one day he will visit Elbaph, and that same day he saves his friends with an idea and a bottle of oil.",
       "translations": {
         "pt": {
@@ -437,7 +437,7 @@
     {
       "id": 26, "characterId": 10, "arcId": 3,
       "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/nami-5.png",
+      "factionId": 1, "imageUrl": "",
       "description": "She knew from a book that this island was trouble. She ends up on top of a giant candle, turning into wax from the feet up. She gets out of it, but not unharmed: something bit her in the jungle, and she hides it until she can no longer stand.",
       "translations": {
         "pt": {
@@ -449,7 +449,7 @@
     {
       "id": 27, "characterId": 22, "arcId": 3,
       "alias": "Sanji", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/sanji-3.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He misses the whole battle and still decides how it ends. While the others fight, he sits down in the enemy's house, answers the phone and convinces the most dangerous man in the company that everyone is dead. He comes back with the way to Alabasta in his pocket.",
       "translations": {
         "pt": {
@@ -461,7 +461,7 @@
     {
       "id": 28, "characterId": 60, "arcId": 4,
       "alias": "Tony Tony Chopper", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/chopper-1.png",
+      "factionId": 1, "imageUrl": "",
       "description": "A reindeer with a blue nose who ate the Human-Human Fruit. He can talk, stand on two legs and change shape, and for six years he studied medicine with Kureha. He hides backwards, with his whole body showing, and turns every compliment into an insult and a dance. He wants to become a doctor who can cure anything.",
       "translations": {
         "pt": {
@@ -473,7 +473,7 @@
     {
       "id": 29, "characterId": 61, "arcId": 4,
       "alias": "Dr. Kureha", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 5, "imageUrl": "/portraits/dr-kureha-1.png",
+      "factionId": 5, "imageUrl": "",
       "description": "The last doctor in Drum, 139 years old and proud of her figure. She charges whatever she likes, usually half of everything the patient owns, and anyone who tries to leave before being cured gets a knife instead of a discharge. She told Hiriluk that she would not take care of his reindeer. She did.",
       "translations": {
         "pt": {
@@ -485,7 +485,7 @@
     {
       "id": 30, "characterId": 62, "arcId": 4,
       "alias": "Dr. Hiriluk", "epithet": "", "bounty": null, "status": "Deceased",
-      "factionId": 5, "imageUrl": "/portraits/dr-hiriluk-1.png",
+      "factionId": 5, "imageUrl": "",
       "description": "Once a thief with a heart that no doctor could cure, until the sight of cherry trees in bloom healed him. He spent the next thirty years trying to make them blossom in a land of snow, to heal its people the same way. He was a bad doctor and an unwelcome one. He was the first person to call Chopper his son.",
       "translations": {
         "pt": {
@@ -497,7 +497,7 @@
     {
       "id": 31, "characterId": 63, "arcId": 4,
       "alias": "Dalton", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 15, "imageUrl": "/portraits/dalton-1.png",
+      "factionId": 15, "imageUrl": "",
       "description": "The former captain of the king's guard. With the Ox-Ox Fruit he can turn into a bison. For years he obeyed orders he was ashamed of, until he saw how a quack doctor died for people who laughed at him. He believes that a country is its people, and they would like him to lead them. He thinks he does not deserve it.",
       "translations": {
         "pt": {
@@ -509,7 +509,7 @@
     {
       "id": 32, "characterId": 64, "arcId": 4,
       "alias": "Wapol", "epithet": "Tin Plate", "bounty": null, "status": "Alive",
-      "factionId": 15, "imageUrl": "/portraits/wapol-1.png",
+      "factionId": 15, "imageUrl": "",
       "description": "King of Drum by inheritance and by nothing else. With the Munch-Munch Fruit he can eat houses, cannons and even his own officers, and turn what he eats into weapons. He once slapped a small princess at a meeting of kings, just because he could. He was the first to flee when his country needed him.",
       "translations": {
         "pt": {
@@ -521,7 +521,7 @@
     {
       "id": 33, "characterId": 1, "arcId": 4,
       "alias": "Luffy", "epithet": "Straw Hat", "bounty": 30000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/luffy-5.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He has never been sick a day in his life and cannot see why snow should stop him. In Drum he learns that a captain sometimes has to bow his head. He climbs a mountain with a friend on his back, and he defends a stranger's flag as if it were his own.",
       "translations": {
         "pt": {
@@ -533,7 +533,7 @@
     {
       "id": 34, "characterId": 10, "arcId": 4,
       "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/nami-6.png",
+      "factionId": 1, "imageUrl": "",
       "description": "The bite she hid turns out to be from a tick that had been extinct for a hundred years. Even with a fever of forty degrees, she would rather reach Alabasta than look for a doctor, because Vivi's country cannot wait. She pays Kureha with a key stolen from the king himself.",
       "translations": {
         "pt": {
@@ -545,7 +545,7 @@
     {
       "id": 35, "characterId": 49, "arcId": 4,
       "alias": "Nefertari Vivi", "epithet": "Princess of Alabasta", "bounty": null, "status": "Alive",
-      "factionId": 13, "imageUrl": "/portraits/miss-wednesday-3.png",
+      "factionId": 13, "imageUrl": "",
       "description": "Every hour counts for her country, and she is the one who decides to stop. A crew that lets a friend die, she says, will never reach Alabasta anyway. In front of the rifles she shows Luffy what a princess knows about strength: sometimes it means kneeling.",
       "translations": {
         "pt": {
@@ -557,7 +557,7 @@
     {
       "id": 36, "characterId": 65, "arcId": 5,
       "alias": "Crocodile", "epithet": "Desert King", "bounty": null, "status": "Alive",
-      "factionId": 12, "imageUrl": "/portraits/crocodile-1.png",
+      "factionId": 12, "imageUrl": "",
       "description": "To the people of Alabasta he is a hero, one of the seven pirates who work with the government, and he drives off any raider who comes near. He is also Mr. 0, the head of Baroque Works and the man who stole the rain. The Sand-Sand Fruit turns his body into sand and lets him dry up anything he touches. He laughs at anyone who still dreams big.",
       "translations": {
         "pt": {
@@ -569,7 +569,7 @@
     {
       "id": 37, "characterId": 55, "arcId": 5,
       "alias": "Nico Robin", "epithet": "Miss All Sunday", "bounty": 79000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/miss-all-sunday-2.png",
+      "factionId": 1, "imageUrl": "",
       "description": "For four years she stood at Crocodile's side as Miss All Sunday, and she betrayed him with a lie. She is an archaeologist who can read the ancient stones, and there has been a price on her head since she was eight. The Flower-Flower Fruit makes her arms bloom anywhere she likes. She wanted to be left behind under the palace, and Luffy carried her out. Now she says that it is his fault that she is alive.",
       "translations": {
         "pt": {
@@ -581,7 +581,7 @@
     {
       "id": 38, "characterId": 66, "arcId": 5,
       "alias": "Portgas D. Ace", "epithet": "Fire Fist", "bounty": null, "status": "Alive",
-      "factionId": 16, "imageUrl": "/portraits/ace-1.png",
+      "factionId": 16, "imageUrl": "",
       "description": "Luffy's older brother, and the commander of Whitebeard's second division. He has the manners that Luffy lacks, though he falls asleep in the middle of lunch. The Flame-Flame Fruit makes him fire itself. He left his crew to settle a debt: the man he is hunting was under his command.",
       "translations": {
         "pt": {
@@ -593,7 +593,7 @@
     {
       "id": 39, "characterId": 49, "arcId": 5,
       "alias": "Nefertari Vivi", "epithet": "Princess of Alabasta", "bounty": null, "status": "Alive",
-      "factionId": 13, "imageUrl": "/portraits/miss-wednesday-4.png",
+      "factionId": 13, "imageUrl": "",
       "description": "She crossed half the sea to come home and found a war. She stands in front of two armies with her arms open, and she shouts until she has no voice, even when no one listens. When it is over, she could leave with her friends. She stays, and keeps the mark on her arm.",
       "translations": {
         "pt": {
@@ -605,7 +605,7 @@
     {
       "id": 40, "characterId": 67, "arcId": 5,
       "alias": "Koza", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 13, "imageUrl": "/portraits/koza-1.png",
+      "factionId": 13, "imageUrl": "",
       "description": "Leader of the rebels, and Vivi's friend since they were children. Back then he led a gang of kids who swore to protect the country, with the princess as his deputy. He fights the king because he believes the king betrayed that same country. When he sees the truth, he raises a white flag and is shot in the back.",
       "translations": {
         "pt": {
@@ -617,7 +617,7 @@
     {
       "id": 41, "characterId": 68, "arcId": 5,
       "alias": "Nefertari Cobra", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 13, "imageUrl": "/portraits/nefertari-cobra-1.png",
+      "factionId": 13, "imageUrl": "",
       "description": "King of Alabasta and Vivi's father. When the people accuse him of stealing the rain, he refuses to attack them. A country is its people, he says. He would rather risk the tomb of his ancestors, and his own life, than give Crocodile what he is looking for.",
       "translations": {
         "pt": {
@@ -629,7 +629,7 @@
     {
       "id": 42, "characterId": 69, "arcId": 5,
       "alias": "Toto", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 13, "imageUrl": "/portraits/toto-1.png",
+      "factionId": 13, "imageUrl": "",
       "description": "He founded Yuba with a group of settlers, at the king's request. The storms bury the town and he digs it out again, night after night. He was once a big man, and thirst has left him very thin. His son leads the rebellion, and he has never stopped believing in the king.",
       "translations": {
         "pt": {
@@ -641,7 +641,7 @@
     {
       "id": 43, "characterId": 70, "arcId": 5,
       "alias": "Pell", "epithet": "The Falcon", "bounty": null, "status": "Unknown",
-      "factionId": 13, "imageUrl": "/portraits/pell-1.png",
+      "factionId": 13, "imageUrl": "",
       "description": "One of the two guardians of the kingdom. With the Bird-Bird Fruit he becomes a falcon, and when Vivi was small he used to take her flying. He carried the bomb away from the city and did not come back. Everyone believes he is dead.",
       "translations": {
         "pt": {
@@ -653,7 +653,7 @@
     {
       "id": 44, "characterId": 50, "arcId": 5,
       "alias": "Igaram", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 13, "imageUrl": "/portraits/igaram-2.png",
+      "factionId": 13, "imageUrl": "",
       "description": "The ship that carried him blew up, and Vivi mourned him the whole way home. He walks back into Alabasta when the war is over, with his curls intact. On the day of the speech he puts on her dress again, so that she can be somewhere else.",
       "translations": {
         "pt": {
@@ -665,7 +665,7 @@
     {
       "id": 45, "characterId": 52, "arcId": 5,
       "alias": "Karoo", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 13, "imageUrl": "/portraits/karoo-2.png",
+      "factionId": 13, "imageUrl": "",
       "description": "He runs across the desert alone, without a drop of water, to put Vivi's letter in the king's hands, and comes back leading the fastest ducks in the kingdom. In Alubarna he does not leave her side, not even wounded.",
       "translations": {
         "pt": {
@@ -677,7 +677,7 @@
     {
       "id": 46, "characterId": 71, "arcId": 5,
       "alias": "Bon Clay", "epithet": "Mr. 2", "bounty": null, "status": "Alive",
-      "factionId": 12, "imageUrl": "/portraits/mr-2-1.png",
+      "factionId": 12, "imageUrl": "",
       "description": "A dancer, an assassin and a very good friend, all at the same time. With the Clone-Clone Fruit he copies any face he has touched, even a king's. He helped start the war without asking why. When the crew is trapped, he remembers that they pulled him out of the sea, and he turns his own ship into bait.",
       "translations": {
         "pt": {
@@ -689,7 +689,7 @@
     {
       "id": 47, "characterId": 72, "arcId": 5,
       "alias": "Daz Bonez", "epithet": "Mr. 1", "bounty": null, "status": "Alive",
-      "factionId": 12, "imageUrl": "/portraits/mr-1-1.png",
+      "factionId": 12, "imageUrl": "",
       "description": "The best killer in Baroque Works. The Dice-Dice Fruit turns any part of his body into a blade, and no sword had ever scratched him. He talks little and never jokes. He is the first man of steel that Zoro cuts.",
       "translations": {
         "pt": {
@@ -701,7 +701,7 @@
     {
       "id": 48, "characterId": 73, "arcId": 5,
       "alias": "Miss Doublefinger", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 12, "imageUrl": "/portraits/miss-doublefinger-1.png",
+      "factionId": 12, "imageUrl": "",
       "description": "She runs the Spiders Cafe, a quiet place in the desert where the agents of Baroque Works meet. With the Spike-Spike Fruit she grows thorns from any part of her body, even the soles of her feet. She underestimates a thief with a strange staff.",
       "translations": {
         "pt": {
@@ -713,7 +713,7 @@
     {
       "id": 49, "characterId": 42, "arcId": 5,
       "alias": "Smoker", "epithet": "White Hunter", "bounty": null, "status": "Alive",
-      "factionId": 3, "imageUrl": "/portraits/smoker-2.png",
+      "factionId": 3, "imageUrl": "",
       "description": "He left Loguetown without permission to chase one pirate. In Rainbase that pirate saves his life, and it bothers him more than losing. He understands before anyone who the real enemy is, and he refuses the honor they want to give him for something he did not do.",
       "translations": {
         "pt": {
@@ -725,7 +725,7 @@
     {
       "id": 50, "characterId": 43, "arcId": 5,
       "alias": "Tashigi", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 3, "imageUrl": "/portraits/tashigi-2.png",
+      "factionId": 3, "imageUrl": "",
       "description": "Smoker sends her to Alubarna alone and tells her to follow her own justice. She arrives too weak to stop anyone, and she ends up helping pirates to save a city. She arrests Crocodile and cries with anger when she is praised for it.",
       "translations": {
         "pt": {
@@ -737,7 +737,7 @@
     {
       "id": 51, "characterId": 1, "arcId": 5,
       "alias": "Luffy", "epithet": "Straw Hat", "bounty": 100000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/luffy-6.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He loses to Crocodile twice, and both times he gets up again. In the desert he guards Toto's water like a treasure. He did not come to save a kingdom. A friend was crying, and that was enough.",
       "translations": {
         "pt": {
@@ -749,7 +749,7 @@
     {
       "id": 52, "characterId": 4, "arcId": 5,
       "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": 60000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/zoro-5.png",
+      "factionId": 1, "imageUrl": "",
       "description": "His old master once told him about swordsmen who can cut nothing at all, or cut steel. He remembers it with no blood left to lose, in front of a man made of blades. He leaves Alabasta with the first bounty of his life, and he is the last to trust the new passenger.",
       "translations": {
         "pt": {
@@ -761,7 +761,7 @@
     {
       "id": 53, "characterId": 10, "arcId": 5,
       "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/nami-7.png",
+      "factionId": 1, "imageUrl": "",
       "description": "She has always read the weather. Now, with the staff that Usopp made for her, she learns to make it: hot air, cold air, a cloud, a lightning bolt. It is her first real fight, and she wins it with a wounded foot, thinking that it hurts less than what Vivi is going through.",
       "translations": {
         "pt": {
@@ -773,7 +773,7 @@
     {
       "id": 54, "characterId": 17, "arcId": 5,
       "alias": "Usopp", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/usopp-4.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He builds Nami a weapon full of party tricks that turns out to work. In Alubarna he runs, falls and is beaten flat, until his enemy laughs at Luffy's dream. There are moments, he says, when a man cannot run away.",
       "translations": {
         "pt": {
@@ -785,7 +785,7 @@
     {
       "id": 55, "characterId": 22, "arcId": 5,
       "alias": "Sanji", "epithet": "Mr. Prince", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/sanji-4.png",
+      "factionId": 1, "imageUrl": "",
       "description": "While everyone else is in the cage, he is outside, and he uses it well. As Mr. Prince, he makes the most dangerous man in the country leave his own house. He wins his duel with kicks, against a ballet dancer.",
       "translations": {
         "pt": {
@@ -797,7 +797,7 @@
     {
       "id": 56, "characterId": 60, "arcId": 5,
       "alias": "Tony Tony Chopper", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/chopper-2.png",
+      "factionId": 1, "imageUrl": "",
       "description": "A reindeer from a land of snow in the middle of the desert. He spends the crossing melting in the heat. In Alubarna he fights and, as soon as the fight is over, he goes back to being a doctor and takes care of whoever needs it.",
       "translations": {
         "pt": {

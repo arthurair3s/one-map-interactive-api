@@ -101,7 +101,7 @@
     {
       "id": 1, "characterId": 124, "arcId": 2,
       "alias": "Camie", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 5, "imageUrl": "/portraits/camie-1.png",
+      "factionId": 5, "imageUrl": "",
       "description": "A mermaid who trusts everyone, and that's why she gets eaten, robbed and kidnapped with some frequency. She works at Hatchan's stand and studies to be a designer. She had only one wish on land: to ride the Ferris wheel.",
       "translations": {
         "pt": {
@@ -113,7 +113,7 @@
     {
       "id": 2, "characterId": 125, "arcId": 2,
       "alias": "Pappag", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 5, "imageUrl": "/portraits/pappag-1.png",
+      "factionId": 5, "imageUrl": "",
       "description": "A starfish who sings, plays guitar and draws clothes. He learned to talk before he found out that he was a starfish, and then it was too late to stop. Camie is his student, and he'd give everything he owns for her.",
       "translations": {
         "pt": {
@@ -125,7 +125,7 @@
     {
       "id": 3, "characterId": 34, "arcId": 2,
       "alias": "Hatchan", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 5, "imageUrl": "/portraits/hatchan-2.png",
+      "factionId": 5, "imageUrl": "",
       "description": "He left Arlong's crew behind and now makes octopus dumplings, his childhood dream. He hides his six arms so as not to scare people. He doesn't ask Nami to forgive him. He only wants to be useful to her once.",
       "translations": {
         "pt": {
@@ -137,7 +137,7 @@
     {
       "id": 4, "characterId": 126, "arcId": 2,
       "alias": "Duval", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 30, "imageUrl": "/portraits/duval-1.png",
+      "factionId": 30, "imageUrl": "",
       "description": "He lived quietly until the day when a poster with his face came out and another man's name on it. He came for revenge and got a new face. He winks badly, with both eyes, and calls Sanji Young Master.",
       "translations": {
         "pt": {
@@ -149,7 +149,7 @@
     {
       "id": 5, "characterId": 127, "arcId": 2,
       "alias": "Shakky", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 5, "imageUrl": "/portraits/shakky-1.png",
+      "factionId": 5, "imageUrl": "",
       "description": "Owner of a bar where there is almost never a customer. She was a pirate forty years ago, until she retired. She smokes, listens, knows the price of everyone's head, and likes those who punch above their weight.",
       "translations": {
         "pt": {
@@ -161,7 +161,7 @@
     {
       "id": 6, "characterId": 128, "arcId": 2,
       "alias": "Silvers Rayleigh", "epithet": "Dark King", "bounty": null, "status": "Alive",
-      "factionId": 5, "imageUrl": "/portraits/rayleigh-1.png",
+      "factionId": 5, "imageUrl": "",
       "description": "He was the first man to follow Roger and stayed until the end. Today he coats ships, gambles away what he earns and disappears for months. The Marines know where he lives and prefer not to bother him.",
       "translations": {
         "pt": {
@@ -173,7 +173,7 @@
     {
       "id": 7, "characterId": 129, "arcId": 2,
       "alias": "Saint Charlos", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 31, "imageUrl": "/portraits/charlos-1.png",
+      "factionId": 31, "imageUrl": "",
       "description": "A World Noble. He rides on people's backs, buys wives and shoots whoever is in front. It never crossed his mind that anyone could hit him back.",
       "translations": {
         "pt": {
@@ -185,7 +185,7 @@
     {
       "id": 8, "characterId": 130, "arcId": 2,
       "alias": "Eustass Kid", "epithet": "Captain", "bounty": 315000000, "status": "Alive",
-      "factionId": 32, "imageUrl": "/portraits/kid-1.png",
+      "factionId": 32, "imageUrl": "",
       "description": "The highest bounty of the eleven, because of what he did to ordinary people along the way. He attracts metal and makes giant arms with it. Whoever laughs at his dream of being king doesn't laugh a second time.",
       "translations": {
         "pt": {
@@ -197,7 +197,7 @@
     {
       "id": 9, "characterId": 131, "arcId": 2,
       "alias": "Trafalgar Law", "epithet": "Surgeon of Death", "bounty": 200000000, "status": "Alive",
-      "factionId": 33, "imageUrl": "/portraits/law-1.png",
+      "factionId": 33, "imageUrl": "",
       "description": "A doctor and a captain. Inside the sphere that he opens, he cuts and puts everything back as he pleases, and nobody dies until he wants. He came to the auction to watch and ended up liking the show.",
       "translations": {
         "pt": {
@@ -209,7 +209,7 @@
     {
       "id": 10, "characterId": 132, "arcId": 2,
       "alias": "Basil Hawkins", "epithet": "Magician", "bounty": 249000000, "status": "Alive",
-      "factionId": 34, "imageUrl": "/portraits/hawkins-1.png",
+      "factionId": 34, "imageUrl": "",
       "description": "He consults the cards before getting up from the table. If they say that today isn't the day to die, he faces even an admiral without blinking. He's never in a hurry, not even when he should be.",
       "translations": {
         "pt": {
@@ -221,7 +221,7 @@
     {
       "id": 11, "characterId": 133, "arcId": 2,
       "alias": "X Drake", "epithet": "Red Flag", "bounty": 222000000, "status": "Alive",
-      "factionId": 35, "imageUrl": "/portraits/drake-1.png",
+      "factionId": 35, "imageUrl": "",
       "description": "He was a rear admiral of the Marines before he raised a black flag, and he doesn't explain why. He speaks little, breaks up other people's fights and turns into a dinosaur when talking doesn't help.",
       "translations": {
         "pt": {
@@ -233,7 +233,7 @@
     {
       "id": 12, "characterId": 134, "arcId": 2,
       "alias": "Scratchmen Apoo", "epithet": "Roar of the Sea", "bounty": 198000000, "status": "Alive",
-      "factionId": 36, "imageUrl": "/portraits/apoo-1.png",
+      "factionId": 36, "imageUrl": "",
       "description": "He plays his own teeth like a piano and his chest like a drum. Whoever listens gets cut or blows up. He starts fights, dances in the middle of them and leaves before the bill arrives.",
       "translations": {
         "pt": {
@@ -245,7 +245,7 @@
     {
       "id": 13, "characterId": 135, "arcId": 2,
       "alias": "Capone Bege", "epithet": "Gang", "bounty": 138000000, "status": "Alive",
-      "factionId": 37, "imageUrl": "/portraits/bege-1.png",
+      "factionId": 37, "imageUrl": "",
       "description": "A gangster from the West Blue who discovered that at sea there is more to steal. His body is a fortress: inside it he carries soldiers, horses and cannons, all in miniature.",
       "translations": {
         "pt": {
@@ -257,7 +257,7 @@
     {
       "id": 14, "characterId": 136, "arcId": 2,
       "alias": "Jewelry Bonney", "epithet": "Big Eater", "bounty": 140000000, "status": "Alive",
-      "factionId": 38, "imageUrl": "/portraits/bonney-1.png",
+      "factionId": 38, "imageUrl": "",
       "description": "She eats enough for ten and puts her feet on the table. She changes anyone's age, starting with her own. She saved Zoro with a tomato, not out of kindness: an admiral here would ruin her plans.",
       "translations": {
         "pt": {
@@ -269,7 +269,7 @@
     {
       "id": 15, "characterId": 137, "arcId": 2,
       "alias": "Killer", "epithet": "Massacre Soldier", "bounty": 162000000, "status": "Alive",
-      "factionId": 32, "imageUrl": "/portraits/killer-1.png",
+      "factionId": 32, "imageUrl": "",
       "description": "Kid's right hand, and the only one who can tell him to calm down. He never takes off his mask. The blades on his arms spin so fast that you hear them before you see them.",
       "translations": {
         "pt": {
@@ -281,7 +281,7 @@
     {
       "id": 16, "characterId": 138, "arcId": 2,
       "alias": "Urouge", "epithet": "Mad Monk", "bounty": 108000000, "status": "Alive",
-      "factionId": 39, "imageUrl": "/portraits/urouge-1.png",
+      "factionId": 39, "imageUrl": "",
       "description": "A monk from the sky who prays, smiles and hits. The more he's beaten, the bigger he gets. On his way through the island he lost a fight and didn't lose the smile.",
       "translations": {
         "pt": {
@@ -293,7 +293,7 @@
     {
       "id": 17, "characterId": 139, "arcId": 2,
       "alias": "Kizaru", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 3, "imageUrl": "/portraits/borsalino-1.png",
+      "factionId": 3, "imageUrl": "",
       "description": "One of the three admirals. He is light, and he moves and kicks at its speed. He speaks slowly, looks distracted and asks people whether they've ever been kicked at the speed of light.",
       "translations": {
         "pt": {
@@ -305,7 +305,7 @@
     {
       "id": 18, "characterId": 140, "arcId": 2,
       "alias": "Sentomaru", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 3, "imageUrl": "/portraits/sentomaru-1.png",
+      "factionId": 3, "imageUrl": "",
       "description": "Bodyguard of the scientist Vegapunk and the one in charge of the Pacifistas. He says that nobody makes him talk, and then he tells everything. He throws Luffy far away with an open hand, without any fruit.",
       "translations": {
         "pt": {
@@ -317,7 +317,7 @@
     {
       "id": 19, "characterId": 123, "arcId": 2,
       "alias": "Bartholomew Kuma", "epithet": "Tyrant", "bounty": null, "status": "Alive",
-      "factionId": 5, "imageUrl": "/portraits/kuma-2.png",
+      "factionId": 5, "imageUrl": "",
       "description": "The original of the machines that carry his face. In a few minutes he undoes what Luffy took a whole sea to put together. He does it one by one, without anger, and nobody knows where he sent them.",
       "translations": {
         "pt": {
@@ -329,7 +329,7 @@
     {
       "id": 20, "characterId": 1, "arcId": 2,
       "alias": "Luffy", "epithet": "Straw Hat", "bounty": 300000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/luffy-14.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He was told not to touch the World Nobles, no matter what. He saw a friend on the floor and didn't have to think. He won all the battles up to here. Today he learns what it is not to be able to do anything.",
       "translations": {
         "pt": {
@@ -341,7 +341,7 @@
     {
       "id": 21, "characterId": 4, "arcId": 2,
       "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": 120000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/zoro-13.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He carries Luffy's pain in his body and tells everyone that he's fine. He is one of the eleven rookies, but he can barely hold his swords. He is the first to vanish.",
       "translations": {
         "pt": {
@@ -353,7 +353,7 @@
     {
       "id": 22, "characterId": 10, "arcId": 2,
       "alias": "Nami", "epithet": "Cat Burglar", "bounty": 16000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/nami-15.png",
+      "factionId": 1, "imageUrl": "",
       "description": "She had good reason to hate Hatchan. She lets him carry her shopping, tells him that she hasn't forgiven him and, right after, that the dumplings are good. It's her way of giving him a chance.",
       "translations": {
         "pt": {
@@ -365,7 +365,7 @@
     {
       "id": 23, "characterId": 17, "arcId": 2,
       "alias": "Usopp", "epithet": "Sogeking", "bounty": 30000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/usopp-12.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He fell on top of a World Noble without meaning to. He almost asked Rayleigh the one question that couldn't be asked. When Zoro can't walk, he's the one who carries him and doesn't let go.",
       "translations": {
         "pt": {
@@ -377,7 +377,7 @@
     {
       "id": 24, "characterId": 22, "arcId": 2,
       "alias": "Sanji", "epithet": "Black Leg", "bounty": 77000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/sanji-12.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He finally met the man from his poster. He tries to buy Camie, then to save her, then to give the others time to run. He kicks a machine until his own leg gives out.",
       "translations": {
         "pt": {
@@ -389,7 +389,7 @@
     {
       "id": 25, "characterId": 60, "arcId": 2,
       "alias": "Tony Tony Chopper", "epithet": "Cotton Candy Lover", "bounty": 50, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/chopper-10.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He stopped Hatchan's bleeding in the middle of a war. In despair, he took too many of his own pills and became a monster that doesn't recognize friends. That was how Kuma found him.",
       "translations": {
         "pt": {
@@ -401,7 +401,7 @@
     {
       "id": 26, "characterId": 55, "arcId": 2,
       "alias": "Nico Robin", "epithet": "Devil Child", "bounty": 80000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/miss-all-sunday-10.png",
+      "factionId": 1, "imageUrl": "",
       "description": "Someone offered her the answer that she has been looking for since she was eight. She said no: she wants to read it with her own eyes, traveling with them. She was the last one to vanish before Luffy.",
       "translations": {
         "pt": {
@@ -413,7 +413,7 @@
     {
       "id": 27, "characterId": 99, "arcId": 2,
       "alias": "Franky", "epithet": "Cyborg", "bounty": 44000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/franky-5.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He understands more about machines than anyone here, and he's the one who notices that the Pacifista is made like him. He spends his cola to the last drop. It isn't enough.",
       "translations": {
         "pt": {
@@ -425,7 +425,7 @@
     {
       "id": 28, "characterId": 114, "arcId": 2,
       "alias": "Brook", "epithet": "Humming Swordsman", "bounty": 33000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/brook-2.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He learns from Rayleigh that Crocus once went to sea to look for him and his friends. He stands in front of the light to protect Zoro: he's already dead, he says, so he can do it. He is the second to vanish.",
       "translations": {
         "pt": {

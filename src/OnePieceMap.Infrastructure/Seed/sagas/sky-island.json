@@ -74,7 +74,7 @@
     {
       "id": 1, "characterId": 74, "arcId": 1,
       "alias": "Mont Blanc Cricket", "epithet": "", "bounty": 25000000, "status": "Alive",
-      "factionId": 18, "imageUrl": "/portraits/cricket-1.png",
+      "factionId": 18, "imageUrl": "",
       "description": "He hated his ancestor for making the whole family a joke. By chance, his own ship brought him to the place where Noland said the city was, and he stayed. Every dive hurts him more, and he goes down again. The painted castle in front of his house is all show. He is not.",
       "translations": {
         "pt": {
@@ -86,7 +86,7 @@
     {
       "id": 2, "characterId": 75, "arcId": 1,
       "alias": "Bellamy", "epithet": "The Hyena", "bounty": 55000000, "status": "Alive",
-      "factionId": 17, "imageUrl": "/portraits/bellamy-1.png",
+      "factionId": 17, "imageUrl": "",
       "description": "A young captain with a price on his head and a crew that laughs when he laughs. The Spring-Spring Fruit turns his legs into springs. He thinks sky islands and cities of gold are stories for fools, and that a pirate should want only what he can take today.",
       "translations": {
         "pt": {
@@ -98,7 +98,7 @@
     {
       "id": 3, "characterId": 76, "arcId": 1,
       "alias": "Sarquiss", "epithet": "Big Knife", "bounty": 38000000, "status": "Alive",
-      "factionId": 17, "imageUrl": "/portraits/sarquiss-1.png",
+      "factionId": 17, "imageUrl": "",
       "description": "Bellamy's right hand, always in a fur coat and dark glasses, always the first to join in the joke. After the punch, he asks his captain to stop playing around and get up. The captain doesn't move.",
       "translations": {
         "pt": {
@@ -110,7 +110,7 @@
     {
       "id": 4, "characterId": 77, "arcId": 1,
       "alias": "Marshall D. Teach", "epithet": "Blackbeard", "bounty": null, "status": "Alive",
-      "factionId": 19, "imageUrl": "/portraits/teach-1.png",
+      "factionId": 19, "imageUrl": "",
       "description": "A loud man with missing teeth, who finds the pie delicious in the same bar where Luffy finds it awful. He believes in dreams and in luck, and he says so in the middle of the street. He is also Blackbeard, the man Ace is hunting. Luffy only finds that out when he has come to take him.",
       "translations": {
         "pt": {
@@ -122,7 +122,7 @@
     {
       "id": 5, "characterId": 78, "arcId": 1,
       "alias": "Masira", "epithet": "Salvage King", "bounty": 23000000, "status": "Alive",
-      "factionId": 18, "imageUrl": "/portraits/masira-1.png",
+      "factionId": 18, "imageUrl": "",
       "description": "He pulls sunken ships out of the sea with his bare hands and a very big crane. If you say he looks like a monkey, he thanks you. He grew up on the tales of Noland, and he works for Cricket without asking for a share.",
       "translations": {
         "pt": {
@@ -134,7 +134,7 @@
     {
       "id": 6, "characterId": 79, "arcId": 1,
       "alias": "Shoujou", "epithet": "Sonar King", "bounty": 36000000, "status": "Alive",
-      "factionId": 18, "imageUrl": "/portraits/shoujou-1.png",
+      "factionId": 18, "imageUrl": "",
       "description": "He explores the bottom of the sea with his voice: he shouts, and the echo tells him what is down there. The same shout can shake a ship to pieces, as the Going Merry finds out. He and Masira spend a whole night rebuilding what he broke.",
       "translations": {
         "pt": {
@@ -146,7 +146,7 @@
     {
       "id": 7, "characterId": 1, "arcId": 1,
       "alias": "Luffy", "epithet": "Straw Hat", "bounty": 100000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/luffy-7.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He lets a whole bar laugh at him and doesn't lift a finger. Hours later he crosses the island at night to get back a friend's gold. He never explains the difference. For him it is obvious.",
       "translations": {
         "pt": {
@@ -158,7 +158,7 @@
     {
       "id": 8, "characterId": 4, "arcId": 1,
       "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": 60000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/zoro-6.png",
+      "factionId": 1, "imageUrl": "",
       "description": "Luffy says not to fight, and he takes the beating without asking why. When Luffy goes back to settle things, Zoro stays behind, because he knows that it won't take long.",
       "translations": {
         "pt": {
@@ -170,7 +170,7 @@
     {
       "id": 9, "characterId": 10, "arcId": 1,
       "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/nami-8.png",
+      "factionId": 1, "imageUrl": "",
       "description": "Her compass points at the sky, and she trusts it more than the people who laugh. In the bar she is the one who wants them to fight. In the whirlpool she reads the wind that comes with the column of water, and that is how the ship learns to fly.",
       "translations": {
         "pt": {
@@ -182,7 +182,7 @@
     {
       "id": 10, "characterId": 17, "arcId": 1,
       "alias": "Usopp", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/usopp-5.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He knows the story of the Liar Noland, and it hits close to home. He would rather not go up to the sky at all. When Cricket spends the night working on their ship, he is ashamed of having been afraid.",
       "translations": {
         "pt": {
@@ -194,7 +194,7 @@
     {
       "id": 11, "characterId": 22, "arcId": 1,
       "alias": "Sanji", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/sanji-5.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He is from the North Blue, where every child hears about the Liar Noland, and he is the one who tells the others the tale. That night he cooks saury for the whole table, and enemies of that same afternoon end up singing together.",
       "translations": {
         "pt": {
@@ -206,7 +206,7 @@
     {
       "id": 12, "characterId": 60, "arcId": 1,
       "alias": "Tony Tony Chopper", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/chopper-3.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He sees at once what is wrong with Cricket: a body that has come up from the deep too fast, too many times. He can also talk to the South Bird, and he wishes he couldn't, because of what it says.",
       "translations": {
         "pt": {
@@ -218,7 +218,7 @@
     {
       "id": 13, "characterId": 55, "arcId": 1,
       "alias": "Nico Robin", "epithet": "", "bounty": 79000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/miss-all-sunday-3.png",
+      "factionId": 1, "imageUrl": "",
       "description": "The newest on board, and still a mystery to the others. While they argue, she steals a compass, buys information and comes back with a map. She remembers the name Noland from books that few people have read.",
       "translations": {
         "pt": {
@@ -230,7 +230,7 @@
     {
       "id": 14, "characterId": 80, "arcId": 2,
       "alias": "Enel", "epithet": "God", "bounty": null, "status": "Alive",
-      "factionId": 22, "imageUrl": "/portraits/enel-1.png",
+      "factionId": 22, "imageUrl": "",
       "description": "He came from another island in the sky, which he destroyed before leaving, and took the title of God by force. The Rumble-Rumble Fruit makes him lightning, and with it he can hear every conversation in the country. He eats an apple while he decides who dies. He believes that people have no place in the sky, and that he belongs on the Moon.",
       "translations": {
         "pt": {
@@ -242,7 +242,7 @@
     {
       "id": 15, "characterId": 81, "arcId": 2,
       "alias": "Wyper", "epithet": "The Berserker", "bounty": null, "status": "Alive",
-      "factionId": 21, "imageUrl": "/portraits/wyper-1.png",
+      "factionId": 21, "imageUrl": "",
       "description": "The leader of the Shandia warriors, and a descendant of Kalgara. As a boy, he was told that his ancestor died trying to ring a bell for a friend, and he has lived for that ever since. He pushes away anyone who tries to help him. In the end, he lets a stranger ring it.",
       "translations": {
         "pt": {
@@ -254,7 +254,7 @@
     {
       "id": 16, "characterId": 82, "arcId": 2,
       "alias": "Gan Fall", "epithet": "Knight of the Sky", "bounty": null, "status": "Alive",
-      "factionId": 20, "imageUrl": "/portraits/gan-fall-1.png",
+      "factionId": 20, "imageUrl": "",
       "description": "He was God before Enel, when the word only meant the one who governs. He tried to make peace with the Shandia and lost everything. Now he grows pumpkins and rents out his lance to travelers, with his horse Pierre, who is really a bird. When it is all over, the people ask him to come back.",
       "translations": {
         "pt": {
@@ -266,7 +266,7 @@
     {
       "id": 17, "characterId": 83, "arcId": 2,
       "alias": "Conis", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 20, "imageUrl": "/portraits/conis-1.png",
+      "factionId": 20, "imageUrl": "",
       "description": "She plays the harp on the beach and greets visitors with a smile, and she has been taught to report them. She obeys once. She can't live with it, and she becomes the first person in Skypiea to say out loud what everyone is thinking.",
       "translations": {
         "pt": {
@@ -278,7 +278,7 @@
     {
       "id": 18, "characterId": 84, "arcId": 2,
       "alias": "Pagaya", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 20, "imageUrl": "/portraits/pagaya-1.png",
+      "factionId": 20, "imageUrl": "",
       "description": "Conis's father, an engineer who repairs boats that run on wind. He apologizes for everything, even for being thanked. He steps in front of a bolt of lightning for his daughter and lives to apologize for that too.",
       "translations": {
         "pt": {
@@ -290,7 +290,7 @@
     {
       "id": 19, "characterId": 85, "arcId": 2,
       "alias": "Aisa", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 21, "imageUrl": "/portraits/aisa-1.png",
+      "factionId": 21, "imageUrl": "",
       "description": "A little girl who was born hearing the voices of others, and who can tell when one of them goes out. On the day of the battle, she hears them go out one after another. She has always wanted a handful of real earth, and she goes to get it alone.",
       "translations": {
         "pt": {
@@ -302,7 +302,7 @@
     {
       "id": 20, "characterId": 86, "arcId": 2,
       "alias": "Kalgara", "epithet": "Great Warrior of Shandora", "bounty": null, "status": "Deceased",
-      "factionId": 21, "imageUrl": "/portraits/kalgara-1.png",
+      "factionId": 21, "imageUrl": "",
       "description": "The great warrior of Shandora, four hundred years ago. He trusted no one who came from the sea, and the one man he did trust, he sent away in anger. He spent the rest of his life trying to make up for it with the sound of a bell.",
       "translations": {
         "pt": {
@@ -314,7 +314,7 @@
     {
       "id": 21, "characterId": 87, "arcId": 2,
       "alias": "Mont Blanc Noland", "epithet": "The Liar", "bounty": null, "status": "Deceased",
-      "factionId": 23, "imageUrl": "/portraits/noland-1.png",
+      "factionId": 23, "imageUrl": "",
       "description": "An explorer and botanist who wrote down everything he saw, exactly as it was. He would rather be hated than let a village die, and he didn't explain the trees because he didn't want to hurt anyone. His country remembers him as the greatest liar of all time. His logbook told the truth on every page.",
       "translations": {
         "pt": {
@@ -326,7 +326,7 @@
     {
       "id": 22, "characterId": 88, "arcId": 2,
       "alias": "Satori", "epithet": "Satori of the Forest", "bounty": null, "status": "Alive",
-      "factionId": 22, "imageUrl": "/portraits/satori-1.png",
+      "factionId": 22, "imageUrl": "",
       "description": "The priest of the forest of balls, round like them, who laughs while he fights. He reads what others are about to do and treats the whole thing as a party game. Only one visitor in ten gets out of his wood.",
       "translations": {
         "pt": {
@@ -338,7 +338,7 @@
     {
       "id": 23, "characterId": 89, "arcId": 2,
       "alias": "Shura", "epithet": "Sky Rider", "bounty": null, "status": "Alive",
-      "factionId": 22, "imageUrl": "/portraits/shura-1.png",
+      "factionId": 22, "imageUrl": "",
       "description": "The priest of the ordeal of string. He fights from the back of a giant bird, with a lance that burns, and he fills the air with threads that no one notices until it is too late. He is the first to fall when the game begins.",
       "translations": {
         "pt": {
@@ -350,7 +350,7 @@
     {
       "id": 24, "characterId": 90, "arcId": 2,
       "alias": "Ohm", "epithet": "Sky Breeder", "bounty": null, "status": "Alive",
-      "factionId": 22, "imageUrl": "/portraits/ohm-1.png",
+      "factionId": 22, "imageUrl": "",
       "description": "The priest of the ordeal of iron, from which no one has ever come back. He says that he kills out of pity, because as long as people live they fight over land. He has a giant dog that obeys anyone, and that is how he loses it.",
       "translations": {
         "pt": {
@@ -362,7 +362,7 @@
     {
       "id": 25, "characterId": 91, "arcId": 2,
       "alias": "Gedatsu", "epithet": "Sky Boss", "bounty": null, "status": "Alive",
-      "factionId": 22, "imageUrl": "/portraits/gedatsu-1.png",
+      "factionId": 22, "imageUrl": "",
       "description": "The most dangerous priest, on the days when he remembers what he is doing. He forgets to open his eyes, to speak out loud and to breathe. He loses his fight by falling into his own swamp, and he goes right through the clouds, headfirst, toward the blue sea.",
       "translations": {
         "pt": {
@@ -374,7 +374,7 @@
     {
       "id": 26, "characterId": 1, "arcId": 2,
       "alias": "Luffy", "epithet": "Straw Hat", "bounty": 100000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/luffy-8.png",
+      "factionId": 1, "imageUrl": "",
       "description": "There is no rubber in the sky, so no one there can explain him. He could leave with his friends and the gold. He stays because he promised himself that an old man would hear a bell.",
       "translations": {
         "pt": {
@@ -386,7 +386,7 @@
     {
       "id": 27, "characterId": 4, "arcId": 2,
       "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": 60000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/zoro-7.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He doesn't believe in God, and he says so to God's face. He gets lost, is carried off by a bird, and still arrives where the strongest are. Here he learns to send his cut farther than his swords can reach.",
       "translations": {
         "pt": {
@@ -398,7 +398,7 @@
     {
       "id": 28, "characterId": 10, "arcId": 2,
       "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/nami-9.png",
+      "factionId": 1, "imageUrl": "",
       "description": "She comes up for the gold, and she is the only one who can ride the little boats of the sky. To stay alive, she tells Enel that she will go with him. When she has to choose, she jumps: a world with no friends in it is worth nothing, not even full of treasure.",
       "translations": {
         "pt": {
@@ -410,7 +410,7 @@
     {
       "id": 29, "characterId": 17, "arcId": 2,
       "alias": "Usopp", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/usopp-6.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He is convinced that he will die up here, and he keeps a list of reasons. He gets on Enel's ship anyway. Before leaving, he trades rubber bands for shells that will be worth more than any gun.",
       "translations": {
         "pt": {
@@ -422,7 +422,7 @@
     {
       "id": 30, "characterId": 22, "arcId": 2,
       "alias": "Sanji", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/sanji-6.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He is struck by lightning twice on the same day, both times for standing in front of someone. The second time, he had already done what he went there to do. He lights a cigarette before he falls.",
       "translations": {
         "pt": {
@@ -434,7 +434,7 @@
     {
       "id": 31, "characterId": 60, "arcId": 2,
       "alias": "Tony Tony Chopper", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/chopper-4.png",
+      "factionId": 1, "imageUrl": "",
       "description": "They leave him to guard the ship because it seems the safest job, and it isn't. He is afraid the whole time and goes in all the same. He beats a priest on his own, and then heals the people of both sides.",
       "translations": {
         "pt": {
@@ -446,7 +446,7 @@
     {
       "id": 32, "characterId": 55, "arcId": 2,
       "alias": "Nico Robin", "epithet": "", "bounty": 79000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/miss-all-sunday-4.png",
+      "factionId": 1, "imageUrl": "",
       "description": "She walks alone among the ruins as if she were in a library, and she loses her temper only when someone breaks a wall. In Alabasta she had given up on her search. Beside a bell in the sky, she finds a reason to go on with it.",
       "translations": {
         "pt": {

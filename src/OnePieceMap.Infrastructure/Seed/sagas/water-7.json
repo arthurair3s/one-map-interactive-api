@@ -64,7 +64,7 @@
     {
       "id": 1, "characterId": 92, "arcId": 1,
       "alias": "Foxy", "epithet": "Silver Fox", "bounty": 24000000, "status": "Alive",
-      "factionId": 24, "imageUrl": "/portraits/foxy-1.png",
+      "factionId": 24, "imageUrl": "",
       "description": "A swindler with hundreds of sailors, almost all of them won in his games. The Slow-Slow Fruit lets him slow anything down for thirty seconds. He cheats without shame and has never lost. But if someone says that his hair looks split in two, he falls to his knees and can't go on.",
       "translations": {
         "pt": {
@@ -76,7 +76,7 @@
     {
       "id": 2, "characterId": 93, "arcId": 1,
       "alias": "Porche", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 24, "imageUrl": "/portraits/porche-1.png",
+      "factionId": 24, "imageUrl": "",
       "description": "The star of Foxy's crew. She drives the fastest boat, spins a baton that isn't a toy, and the whole crew cheers when she smiles. When Chopper is taken away from her, she suffers as if she had raised him.",
       "translations": {
         "pt": {
@@ -88,7 +88,7 @@
     {
       "id": 3, "characterId": 94, "arcId": 1,
       "alias": "Hamburg", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 24, "imageUrl": "/portraits/hamburg-1.png",
+      "factionId": 24, "imageUrl": "",
       "description": "He is huge, runs on all fours and laughs at everything, even his own captain. He carries Foxy on his back everywhere and hides iron in his gloves when he plays ball.",
       "translations": {
         "pt": {
@@ -100,7 +100,7 @@
     {
       "id": 4, "characterId": 95, "arcId": 1,
       "alias": "Tonjit", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 5, "imageUrl": "/portraits/tonjit-1.png",
+      "factionId": 5, "imageUrl": "",
       "description": "A nomad from Long Ring Long Land, small and in no hurry. Ten years alone in the air didn't make him bitter. The first thing he does back on the ground is offer milk to his guests, without noticing that it has been turning into cheese for ten years.",
       "translations": {
         "pt": {
@@ -112,7 +112,7 @@
     {
       "id": 5, "characterId": 96, "arcId": 1,
       "alias": "Aokiji", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 3, "imageUrl": "/portraits/kuzan-1.png",
+      "factionId": 3, "imageUrl": "",
       "description": "One of the three admirals of the Marines, and the one least interested in working. He crosses the ocean by bicycle, freezing the water under the wheels. He is ice, and he has known Robin since she was a child. He came to see what kind of people she is traveling with.",
       "translations": {
         "pt": {
@@ -124,7 +124,7 @@
     {
       "id": 6, "characterId": 1, "arcId": 1,
       "alias": "Luffy", "epithet": "Straw Hat", "bounty": 100000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/luffy-9.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He bets his friends without thinking twice, and he fights for each of them as if he had thought of nothing else. Against the admiral, for the first time, being stubborn is no use. He asks the others not to step in, even if he loses.",
       "translations": {
         "pt": {
@@ -136,7 +136,7 @@
     {
       "id": 7, "characterId": 4, "arcId": 1,
       "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": 60000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/zoro-8.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He plays without his swords, because those are the rules, and wins anyway. When Chopper cries, he is hard on him, and that is exactly what Chopper needed to hear.",
       "translations": {
         "pt": {
@@ -148,7 +148,7 @@
     {
       "id": 8, "characterId": 10, "arcId": 1,
       "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/nami-10.png",
+      "factionId": 1, "imageUrl": "",
       "description": "She knows the sea well enough to win a race in a barrel. She is also the only one who asks what happens if they lose, and no one wants to answer her.",
       "translations": {
         "pt": {
@@ -160,7 +160,7 @@
     {
       "id": 9, "characterId": 17, "arcId": 1,
       "alias": "Usopp", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/usopp-7.png",
+      "factionId": 1, "imageUrl": "",
       "description": "In the race he uses a shell from the sky to make the boat leap. In the duel he is Luffy's coach, throws the wig that changes everything and shouts until he has no voice.",
       "translations": {
         "pt": {
@@ -172,7 +172,7 @@
     {
       "id": 10, "characterId": 22, "arcId": 1,
       "alias": "Sanji", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/sanji-7.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He agrees to be the ball and regrets it at once. He and Zoro insult each other during the whole match. Neither of them will ever admit how well that last play went.",
       "translations": {
         "pt": {
@@ -184,7 +184,7 @@
     {
       "id": 11, "characterId": 60, "arcId": 1,
       "alias": "Tony Tony Chopper", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/chopper-5.png",
+      "factionId": 1, "imageUrl": "",
       "description": "For a few hours he belongs to another crew, sitting on a throne with a mask over his nose. He holds back his tears because Zoro asked him to. When it's over, he is the one who treats Shelly's leg.",
       "translations": {
         "pt": {
@@ -196,7 +196,7 @@
     {
       "id": 12, "characterId": 55, "arcId": 1,
       "alias": "Nico Robin", "epithet": "", "bounty": 79000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/miss-all-sunday-5.png",
+      "factionId": 1, "imageUrl": "",
       "description": "She had almost started to laugh with them. Then she sees the admiral, and she is eight years old again. He says in front of everyone what she has never dared to tell them.",
       "translations": {
         "pt": {
@@ -208,7 +208,7 @@
     {
       "id": 13, "characterId": 97, "arcId": 2,
       "alias": "Iceburg", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 25, "imageUrl": "/portraits/iceburg-1.png",
+      "factionId": 25, "imageUrl": "",
       "description": "The mayor of Water 7 and the owner of its seven docks, which he brought together under a single company. He goes around with a mouse in his pocket and cancels appointments when he doesn't feel like going. Behind that ease there is a secret that he promised to keep until he dies.",
       "translations": {
         "pt": {
@@ -220,7 +220,7 @@
     {
       "id": 14, "characterId": 98, "arcId": 2,
       "alias": "Paulie", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 25, "imageUrl": "/portraits/paulie-1.png",
+      "factionId": 25, "imageUrl": "",
       "description": "A foreman at Dock 1, who fights with ropes, loses everything on bets and covers his eyes when he sees a short skirt. He would give his life for Iceburg. What he finds out that night hurts more than the wounds.",
       "translations": {
         "pt": {
@@ -232,7 +232,7 @@
     {
       "id": 15, "characterId": 99, "arcId": 2,
       "alias": "Franky", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 26, "imageUrl": "/portraits/franky-1.png",
+      "factionId": 26, "imageUrl": "",
       "description": "The boss of a gang that breaks up ships and hunts pirates. He wears swimming trunks in any weather, runs on cola and cries at any sad song. Half of his body is iron, and he put it together himself. He hates the train that the whole city loves.",
       "translations": {
         "pt": {
@@ -244,7 +244,7 @@
     {
       "id": 16, "characterId": 100, "arcId": 2,
       "alias": "Kokoro", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 5, "imageUrl": "/portraits/kokoro-1.png",
+      "factionId": 5, "imageUrl": "",
       "description": "The keeper of the little station in the middle of the sea, almost always with a bottle in her hand and a loud laugh. She worked with Tom and drove the first train. She knows everyone's story and tells it only when it's needed.",
       "translations": {
         "pt": {
@@ -256,7 +256,7 @@
     {
       "id": 17, "characterId": 101, "arcId": 2,
       "alias": "Tom", "epithet": "", "bounty": null, "status": "Deceased",
-      "factionId": 5, "imageUrl": "/portraits/tom-1.png",
+      "factionId": 5, "imageUrl": "",
       "description": "A big fish-man who solved everything with a laugh and lots of effort. He built the pirate king's ship and the train that saved the city. He taught two boys that whoever makes a ship has to be proud of it, good or bad. They took him away for that pride.",
       "translations": {
         "pt": {
@@ -268,7 +268,7 @@
     {
       "id": 18, "characterId": 102, "arcId": 2,
       "alias": "Rob Lucci", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 27, "imageUrl": "/portraits/lucci-1.png",
+      "factionId": 27, "imageUrl": "",
       "description": "The best shipwright at Dock 1, who never speaks: the pigeon on his shoulder talks for him. In truth he has a voice, a mission and no regrets at all. He is the strongest agent CP9 has ever had, and with his Devil Fruit he becomes a leopard.",
       "translations": {
         "pt": {
@@ -280,7 +280,7 @@
     {
       "id": 19, "characterId": 103, "arcId": 2,
       "alias": "Kaku", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 27, "imageUrl": "/portraits/kaku-1.png",
+      "factionId": 27, "imageUrl": "",
       "description": "A young shipwright who talks like an old man and jumps from roof to roof above the whole city. He was the one who examined the Merry, and on that he didn't lie. On everything else, he had been lying for five years.",
       "translations": {
         "pt": {
@@ -292,7 +292,7 @@
     {
       "id": 20, "characterId": 104, "arcId": 2,
       "alias": "Kalifa", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 27, "imageUrl": "/portraits/kalifa-1.png",
+      "factionId": 27, "imageUrl": "",
       "description": "Iceburg's secretary, efficient to the point of being frightening. She knows his schedule, his habits and, after five years, almost everything about him. The mission needed someone very close to the mayor, and it was her.",
       "translations": {
         "pt": {
@@ -304,7 +304,7 @@
     {
       "id": 21, "characterId": 105, "arcId": 2,
       "alias": "Blueno", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 27, "imageUrl": "/portraits/blueno-1.png",
+      "factionId": 27, "imageUrl": "",
       "description": "He runs a quiet bar in the back streets and listens to what the customers say. His Devil Fruit opens doors in anything: a wall, a person, the air itself. No lock in the city was ever a problem for him.",
       "translations": {
         "pt": {
@@ -316,7 +316,7 @@
     {
       "id": 22, "characterId": 106, "arcId": 2,
       "alias": "Spandam", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 27, "imageUrl": "/portraits/spandam-1.png",
+      "factionId": 27, "imageUrl": "",
       "description": "The man in charge of CP9, who got there through his father and through lies. He is weak, clumsy and cruel, and he wants the plans of Pluton to feel important. The leather mask holds together a face that Franky broke.",
       "translations": {
         "pt": {
@@ -328,7 +328,7 @@
     {
       "id": 23, "characterId": 1, "arcId": 2,
       "alias": "Luffy", "epithet": "Straw Hat", "bounty": 100000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/luffy-10.png",
+      "factionId": 1, "imageUrl": "",
       "description": "In a single day he loses his ship, a friend and Robin. He cries only once, where nobody can see him. He doesn't understand politics or ancient weapons. He understands that Robin left without saying why, and that this isn't enough.",
       "translations": {
         "pt": {
@@ -340,7 +340,7 @@
     {
       "id": 24, "characterId": 4, "arcId": 2,
       "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": 60000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/zoro-9.png",
+      "factionId": 1, "imageUrl": "",
       "description": "When everyone wants to run after Usopp, he is the one who stops them. A crew can't go on if its captain can't be trusted, he thinks, and someone has to say it out loud. Afterwards he gets stuck upside down in a chimney.",
       "translations": {
         "pt": {
@@ -352,7 +352,7 @@
     {
       "id": 25, "characterId": 10, "arcId": 2,
       "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/nami-11.png",
+      "factionId": 1, "imageUrl": "",
       "description": "She begs Luffy and Usopp to stop, and neither of them listens. She is the first to know what Robin really did, and she runs through the storm to tell the others. The bad news made her cry. This one makes her want to fight.",
       "translations": {
         "pt": {
@@ -364,7 +364,7 @@
     {
       "id": 26, "characterId": 17, "arcId": 2,
       "alias": "Usopp", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/usopp-8.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He has always been afraid of being the weak one, the one that is left behind. When the ship is condemned, he sees himself in it. He fights his best friend knowing that he will lose. And when Robin needs him, he comes back with a mask, because without it he doesn't have the courage.",
       "translations": {
         "pt": {
@@ -376,7 +376,7 @@
     {
       "id": 27, "characterId": 22, "arcId": 2,
       "alias": "Sanji", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/sanji-8.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He sees through Robin's lie and jumps into the canal after her. While the others are still looking for each other, he gets on the train alone, with a cigarette and no plan. He only leaves a letter saying which way he went.",
       "translations": {
         "pt": {
@@ -388,7 +388,7 @@
     {
       "id": 28, "characterId": 60, "arcId": 2,
       "alias": "Tony Tony Chopper", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/chopper-6.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He goes to treat Usopp in secret, and Usopp throws him out. It's one of the hardest days of his life: he can heal wounds, but not a friendship. When it's time to go and get Robin, he doesn't ask if it's dangerous.",
       "translations": {
         "pt": {
@@ -400,7 +400,7 @@
     {
       "id": 29, "characterId": 55, "arcId": 2,
       "alias": "Nico Robin", "epithet": "", "bounty": 79000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/miss-all-sunday-6.png",
+      "factionId": 1, "imageUrl": "",
       "description": "She has spent twenty years betraying people before they could betray her. Now, for the first time, she does the opposite: she lets six people hate her so that they can live. She thinks that they won't come after her.",
       "translations": {
         "pt": {
@@ -412,7 +412,7 @@
     {
       "id": 30, "characterId": 107, "arcId": 3,
       "alias": "Jabra", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 27, "imageUrl": "/portraits/jabra-1.png",
+      "factionId": 27, "imageUrl": "",
       "description": "The wolf of CP9: long hair, bad temper and lies on top of lies. In a fight he will invent a sister, a sickness or a change of heart. He and Lucci have never got along. He tells everyone that he is the stronger of the two.",
       "translations": {
         "pt": {
@@ -424,7 +424,7 @@
     {
       "id": 31, "characterId": 108, "arcId": 3,
       "alias": "Kumadori", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 27, "imageUrl": "/portraits/kumadori-1.png",
+      "factionId": 27, "imageUrl": "",
       "description": "He talks as if he were on a stage, calls on his dead mother and offers to die for any small mistake. Nobody lets him. He controls every hair on his body, and his pink mane can hold a person like a hand.",
       "translations": {
         "pt": {
@@ -436,7 +436,7 @@
     {
       "id": 32, "characterId": 109, "arcId": 3,
       "alias": "Fukurou", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 27, "imageUrl": "/portraits/fukurou-1.png",
+      "factionId": 27, "imageUrl": "",
       "description": "Round, silent when he walks and incapable of keeping a secret. He has a zipper on his mouth, and it doesn't help. It's from him that the Straw Hats find out about the keys.",
       "translations": {
         "pt": {
@@ -448,7 +448,7 @@
     {
       "id": 33, "characterId": 110, "arcId": 3,
       "alias": "Nico Olvia", "epithet": "", "bounty": null, "status": "Deceased",
-      "factionId": 5, "imageUrl": "/portraits/olvia-1.png",
+      "factionId": 5, "imageUrl": "",
       "description": "Robin's mother. She left to look for forbidden history when her daughter was two, and she came back only to warn the island. She pretended not to know the girl, to protect her. She stayed in the library until the end, saving books for someone to read one day.",
       "translations": {
         "pt": {
@@ -460,7 +460,7 @@
     {
       "id": 34, "characterId": 111, "arcId": 3,
       "alias": "Professor Clover", "epithet": "", "bounty": null, "status": "Deceased",
-      "factionId": 5, "imageUrl": "/portraits/clover-1.png",
+      "factionId": 5, "imageUrl": "",
       "description": "The head of the scholars of Ohara and the closest thing to a grandfather that Robin had. Before he died, he told the most powerful men in the world what he had discovered about them. He was one word away from the most important part.",
       "translations": {
         "pt": {
@@ -472,7 +472,7 @@
     {
       "id": 35, "characterId": 112, "arcId": 3,
       "alias": "Jaguar D. Saul", "epithet": "", "bounty": null, "status": "Unknown",
-      "factionId": 5, "imageUrl": "/portraits/saul-1.png",
+      "factionId": 5, "imageUrl": "",
       "description": "A giant and a vice admiral, who left the Marines because he refused to kill innocent people. He washed up on Robin's beach and taught her to laugh, even when it hurts. He was still laughing when the ice covered him.",
       "translations": {
         "pt": {
@@ -484,7 +484,7 @@
     {
       "id": 36, "characterId": 96, "arcId": 3,
       "alias": "Aokiji", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 3, "imageUrl": "/portraits/kuzan-2.png",
+      "factionId": 3, "imageUrl": "",
       "description": "Twenty years ago he took part in the attack on Ohara, and he stopped his own friend, Saul. Then he let a little girl escape, without knowing if he was right. He was the one who gave permission for the ten ships. He wanted to see what she would become.",
       "translations": {
         "pt": {
@@ -496,7 +496,7 @@
     {
       "id": 37, "characterId": 106, "arcId": 3,
       "alias": "Spandam", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 27, "imageUrl": "/portraits/spandam-2.png",
+      "factionId": 27, "imageUrl": "",
       "description": "On his own island, surrounded by the strongest killers in the world, he is still afraid. He hits only those who are tied up. He dreams of being a hero and, with a single finger, he becomes the man who destroyed Enies Lobby.",
       "translations": {
         "pt": {
@@ -508,7 +508,7 @@
     {
       "id": 38, "characterId": 102, "arcId": 3,
       "alias": "Rob Lucci", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 27, "imageUrl": "/portraits/lucci-2.png",
+      "factionId": 27, "imageUrl": "",
       "description": "For him, justice is an excuse: what he likes is blood, and the government lets him have it. No one had ever made him go down. He fights Luffy with something close to joy.",
       "translations": {
         "pt": {
@@ -520,7 +520,7 @@
     {
       "id": 39, "characterId": 103, "arcId": 3,
       "alias": "Kaku", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 27, "imageUrl": "/portraits/kaku-2.png",
+      "factionId": 27, "imageUrl": "",
       "description": "He eats a Devil Fruit hours before the fight and becomes a giraffe. The others laugh, and he defends giraffes with all his heart. He cuts the top off the tower with one kick. When he loses, he does it with a smile.",
       "translations": {
         "pt": {
@@ -532,7 +532,7 @@
     {
       "id": 40, "characterId": 104, "arcId": 3,
       "alias": "Kalifa", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 27, "imageUrl": "/portraits/kalifa-2.png",
+      "factionId": 27, "imageUrl": "",
       "description": "The new Devil Fruit gives her soap that takes the strength out of whoever it touches. She turns Sanji into a smooth doll without a hair out of place. She only forgot that Nami studies the weather, and that water washes soap away.",
       "translations": {
         "pt": {
@@ -544,7 +544,7 @@
     {
       "id": 41, "characterId": 105, "arcId": 3,
       "alias": "Blueno", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 27, "imageUrl": "/portraits/blueno-2.png",
+      "factionId": 27, "imageUrl": "",
       "description": "The calmest of the agents. He goes to meet Luffy because he thinks that it's enough. He is the first to see the new speed, and the first to understand that Lucci will need to be careful.",
       "translations": {
         "pt": {
@@ -556,7 +556,7 @@
     {
       "id": 42, "characterId": 99, "arcId": 3,
       "alias": "Franky", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 26, "imageUrl": "/portraits/franky-2.png",
+      "factionId": 26, "imageUrl": "",
       "description": "For years he kept the plans that killed Tom. When he sees what the Straw Hats do for Robin, he decides that the world doesn't need that weapon, and that he doesn't need to go on running. From then on, he fights beside them as if he had always been there.",
       "translations": {
         "pt": {
@@ -568,7 +568,7 @@
     {
       "id": 43, "characterId": 97, "arcId": 3,
       "alias": "Iceburg", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 25, "imageUrl": "/portraits/iceburg-2.png",
+      "factionId": 25, "imageUrl": "",
       "description": "He couldn't go to the island, wounded as he was. But in the middle of the night he found a little ship among the wrecks and heard it ask for one more chance to sail. He repaired what could be repaired. Then he followed it.",
       "translations": {
         "pt": {
@@ -580,7 +580,7 @@
     {
       "id": 44, "characterId": 98, "arcId": 3,
       "alias": "Paulie", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 25, "imageUrl": "/portraits/paulie-2.png",
+      "factionId": 25, "imageUrl": "",
       "description": "He goes to Enies Lobby with one question for his old friends and gets the answer on the end of a fist. So he holds the gate, frees whoever he can with his ropes and sends them a message: they're fired.",
       "translations": {
         "pt": {
@@ -592,7 +592,7 @@
     {
       "id": 45, "characterId": 100, "arcId": 3,
       "alias": "Kokoro", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 5, "imageUrl": "/portraits/kokoro-2.png",
+      "factionId": 5, "imageUrl": "",
       "description": "She drives a train with no brakes, laughing, with her granddaughter on board. When the tunnel under the sea floods and everyone is about to drown, she reveals a fish tail. Sanji never quite gets over finding out that she is a mermaid.",
       "translations": {
         "pt": {
@@ -604,7 +604,7 @@
     {
       "id": 46, "characterId": 1, "arcId": 3,
       "alias": "Luffy", "epithet": "Straw Hat", "bounty": 100000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/luffy-11.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He doesn't want to destroy the government or change the world. He wants his friend back. If the whole world is in the way, he will go through it. When everything ends he can't move a finger, and he is smiling.",
       "translations": {
         "pt": {
@@ -616,7 +616,7 @@
     {
       "id": 47, "characterId": 4, "arcId": 3,
       "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": 60000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/zoro-10.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He spends part of the battle handcuffed to Usopp, and he uses him as a sword. Then he finds an opponent worthy of him and shows something that he can't explain himself: a demon with nine blades.",
       "translations": {
         "pt": {
@@ -628,7 +628,7 @@
     {
       "id": 48, "characterId": 10, "arcId": 3,
       "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/nami-12.png",
+      "factionId": 1, "imageUrl": "",
       "description": "She steals a key from Kumadori without him noticing and beats Kalifa with the weapon that Usopp improved. She is the one who finds the way out: a storm, a current, a gap of a few meters between two warships.",
       "translations": {
         "pt": {
@@ -640,7 +640,7 @@
     {
       "id": 49, "characterId": 17, "arcId": 3,
       "alias": "Sogeking", "epithet": "King of Snipers", "bounty": null, "status": "Alive",
-      "factionId": 5, "imageUrl": "/portraits/usopp-9.png",
+      "factionId": 5, "imageUrl": "",
       "description": "He says that he comes from Sniper Island, that he is the king of the snipers and that he is a friend of Usopp's. Only Luffy and Chopper believe it. With the mask on, he burns a flag that no one in the world would dare to touch. Without it, he does something even harder.",
       "translations": {
         "pt": {
@@ -652,7 +652,7 @@
     {
       "id": 50, "characterId": 22, "arcId": 3,
       "alias": "Sanji", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/sanji-9.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He would rather lose than kick a woman, and he does lose. Then he saves Usopp, beats Jabra with his leg on fire and disappears. No one knows where he is until the giant gates close by themselves, and the sea throws the warships into confusion. It was him.",
       "translations": {
         "pt": {
@@ -664,7 +664,7 @@
     {
       "id": 51, "characterId": 60, "arcId": 3,
       "alias": "Tony Tony Chopper", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/chopper-7.png",
+      "factionId": 1, "imageUrl": "",
       "description": "The third pill is forbidden, because it turns him into something that doesn't know friend from enemy. He takes it anyway. When he wakes up, he can't move, and he doesn't remember having won.",
       "translations": {
         "pt": {
@@ -676,7 +676,7 @@
     {
       "id": 52, "characterId": 55, "arcId": 3,
       "alias": "Nico Robin", "epithet": "", "bounty": 79000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/miss-all-sunday-7.png",
+      "factionId": 1, "imageUrl": "",
       "description": "Since she was eight, the world has told her that the simple fact of being alive is a crime. She came to this island to die. She leaves it with people who burned a flag for her, and with a debt that nobody is going to collect.",
       "translations": {
         "pt": {
@@ -688,7 +688,7 @@
     {
       "id": 53, "characterId": 113, "arcId": 4,
       "alias": "Garp", "epithet": "The Fist", "bounty": null, "status": "Alive",
-      "factionId": 3, "imageUrl": "/portraits/garp-1.png",
+      "factionId": 3, "imageUrl": "",
       "description": "A legend of the Marines, who chased Roger for years. He is also Luffy's grandfather, he falls asleep in the middle of a conversation and he believes that love is shown with the fist. He raised the boy to be a Marine. It didn't work.",
       "translations": {
         "pt": {
@@ -700,7 +700,7 @@
     {
       "id": 54, "characterId": 2, "arcId": 4,
       "alias": "Koby", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 3, "imageUrl": "/portraits/koby-2.png",
+      "factionId": 3, "imageUrl": "",
       "description": "The boy who was afraid of everything trained with Garp and now moves so fast that it's hard to see him. He still loses to Luffy. He is embarrassed by his own dream, but he says it out loud: he is going to be an admiral.",
       "translations": {
         "pt": {
@@ -712,7 +712,7 @@
     {
       "id": 55, "characterId": 5, "arcId": 4,
       "alias": "Helmeppo", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 3, "imageUrl": "/portraits/helmeppo-2.png",
+      "factionId": 3, "imageUrl": "",
       "description": "His father's spoiled son now has calluses on his hands, two curved blades and a friend. He trains beside Koby every day. He complains a lot, but he hasn't given up.",
       "translations": {
         "pt": {
@@ -724,7 +724,7 @@
     {
       "id": 56, "characterId": 96, "arcId": 4,
       "alias": "Aokiji", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 3, "imageUrl": "/portraits/kuzan-3.png",
+      "factionId": 3, "imageUrl": "",
       "description": "He came with Garp because he didn't want to pedal. He should have arrested everyone, and he sits down to talk with Robin instead. Saul was his friend. He wanted to know if letting that girl live had been a mistake.",
       "translations": {
         "pt": {
@@ -736,7 +736,7 @@
     {
       "id": 57, "characterId": 99, "arcId": 4,
       "alias": "Franky", "epithet": "Cyborg", "bounty": 44000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/franky-3.png",
+      "factionId": 1, "imageUrl": "",
       "description": "The shipwright of the Straw Hats. He put into the new ship everything that he had learned from Tom, plus a few cannons and a refrigerator with a lock. He promised to go with it to the end of the sea, to see with his own eyes if it holds.",
       "translations": {
         "pt": {
@@ -748,7 +748,7 @@
     {
       "id": 58, "characterId": 97, "arcId": 4,
       "alias": "Iceburg", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 25, "imageUrl": "/portraits/iceburg-3.png",
+      "factionId": 25, "imageUrl": "",
       "description": "He helps to build the ship and gives it its name. He says goodbye to Franky as brothers do, without saying much. Now he has a new plan: if the city is sinking, he'll turn the whole of Water 7 into a ship.",
       "translations": {
         "pt": {
@@ -760,7 +760,7 @@
     {
       "id": 59, "characterId": 98, "arcId": 4,
       "alias": "Paulie", "epithet": "", "bounty": null, "status": "Alive",
-      "factionId": 25, "imageUrl": "/portraits/paulie-3.png",
+      "factionId": 25, "imageUrl": "",
       "description": "He lost three friends who were never his friends, and there's a city to rebuild. He works from morning to night. When Franky needs hands for the ship, he puts down everything and goes.",
       "translations": {
         "pt": {
@@ -772,7 +772,7 @@
     {
       "id": 60, "characterId": 1, "arcId": 4,
       "alias": "Luffy", "epithet": "Straw Hat", "bounty": 300000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/luffy-12.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He sleeps and eats at the same time for two days. He has a new price, a new ship and a grandfather who throws cannonballs by hand. He knows exactly what he is missing: he won't leave until Usopp says it.",
       "translations": {
         "pt": {
@@ -784,7 +784,7 @@
     {
       "id": 61, "characterId": 4, "arcId": 4,
       "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": 120000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/zoro-11.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He lost a sword on the bridge and doesn't talk about it. He threatens to leave the crew if Usopp comes back without apologizing. It isn't anger. He knows how much a captain's word weighs.",
       "translations": {
         "pt": {
@@ -796,7 +796,7 @@
     {
       "id": 62, "characterId": 10, "arcId": 4,
       "alias": "Nami", "epithet": "Cat Burglar", "bounty": 16000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/nami-13.png",
+      "factionId": 1, "imageUrl": "",
       "description": "She lets a photographer take her picture, sure that it's for a magazine. It's for the poster. She cries over the money that turned into a ship, and then she sees the ship.",
       "translations": {
         "pt": {
@@ -808,7 +808,7 @@
     {
       "id": 63, "characterId": 17, "arcId": 4,
       "alias": "Usopp", "epithet": "Sogeking", "bounty": 30000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/usopp-10.png",
+      "factionId": 1, "imageUrl": "",
       "description": "It was easier to face the World Government than to say that he was wrong. When he finally says it, he discovers that they had been waiting for him the whole time. The reward is for the man in the mask, and he goes on swearing that it's someone else.",
       "translations": {
         "pt": {
@@ -820,7 +820,7 @@
     {
       "id": 64, "characterId": 22, "arcId": 4,
       "alias": "Sanji", "epithet": "Black Leg", "bounty": 77000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/sanji-10.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He waited years for his first poster. When it arrives, there is a horrible drawing in place of his face. He is worth seventy-seven million, and nobody will ever recognize him. He doesn't know whether that's luck.",
       "translations": {
         "pt": {
@@ -832,7 +832,7 @@
     {
       "id": 65, "characterId": 60, "arcId": 4,
       "alias": "Tony Tony Chopper", "epithet": "Cotton Candy Lover", "bounty": 50, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/chopper-8.png",
+      "factionId": 1, "imageUrl": "",
       "description": "He turned into a monster and knocked down half a tower. The government put him down as the crew's pet and offers fifty berries for him. He is the only one who gets angry because it's too little.",
       "translations": {
         "pt": {
@@ -844,7 +844,7 @@
     {
       "id": 66, "characterId": 55, "arcId": 4,
       "alias": "Nico Robin", "epithet": "Devil Child", "bounty": 80000000, "status": "Alive",
-      "factionId": 1, "imageUrl": "/portraits/miss-all-sunday-8.png",
+      "factionId": 1, "imageUrl": "",
       "description": "She laughs out loud, and the others pretend not to notice how new that is. The government still calls her a demon. For the first time in twenty years, she sleeps without checking where the door is.",
       "translations": {
         "pt": {
