@@ -26,6 +26,36 @@ public class CriticalEndpointsTests(ApiFactoryFixture fixture)
         Assert.Equal(islands.OrderBy(i => i.FirstAppearanceGlobalOrder).Select(i => i.Id), islands.Select(i => i.Id));
     }
 
+    // Below the first page, or past what a number can hold, used to reach the database and come back as a 500.
+    [Theory]
+    [InlineData("page=0")]
+    [InlineData("page=-3")]
+    [InlineData("page=2147483647&pageSize=100")]
+    [InlineData("pageSize=0")]
+    [InlineData("pageSize=-1")]
+    [InlineData("pageSize=101")]
+    public async Task Lists_WithAPageThatCannotExist_ReturnBadRequest(string query)
+    {
+        var client = fixture.CreateClient();
+
+        foreach (var list in new[] { "sagas", "islands", "characters", "factions" })
+        {
+            var response = await client.GetAsync($"/api/v1/{list}?{query}");
+            Assert.True(response.StatusCode == HttpStatusCode.BadRequest, $"{list}: {(int)response.StatusCode}");
+        }
+    }
+
+    [Theory]
+    [InlineData("")]
+    [InlineData("?page=1&pageSize=100")]
+    [InlineData("?page=1000")]
+    public async Task Lists_WithAPageThatCanExist_ReturnIt(string query)
+    {
+        var response = await fixture.CreateClient().GetAsync($"/api/v1/islands{query}");
+
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+    }
+
     // RN08: GET /islands/{id}/details without ?arcId= must fail with 400, not fall through
     // to the service layer.
     [Fact]

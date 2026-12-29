@@ -1,5 +1,7 @@
 using FluentValidation;
+using System.ComponentModel.DataAnnotations;
 using Microsoft.AspNetCore.Mvc;
+using OnePieceMap.Api.Conventions;
 using OnePieceMap.Api.Extensions;
 using OnePieceMap.Application.Common;
 using OnePieceMap.Application.Features.Characters;
@@ -16,7 +18,10 @@ public class CharactersController(
     /// <summary>Lists characters, paginated. Accepts <c>?locale=</c> (default <c>en</c>) — RN12.</summary>
     [HttpGet]
     [ProducesResponseType(typeof(PagedResult<CharacterDto>), StatusCodes.Status200OK)]
-    public async Task<ActionResult> GetAll([FromQuery] int page = 1, [FromQuery] int pageSize = 20, [FromQuery] string? locale = null)
+    public async Task<ActionResult> GetAll(
+        [FromQuery, Range(1, Paging.LastPage)] int page = 1,
+        [FromQuery, Range(1, Paging.LargestSize)] int pageSize = 20,
+        [FromQuery] string? locale = null)
         => Ok(await service.GetAllAsync(page, pageSize, locale));
 
     /// <summary>Gets a single character's base data (name, slug) — not version-specific. Accepts <c>?locale=</c> (default <c>en</c>) — RN12.</summary>
