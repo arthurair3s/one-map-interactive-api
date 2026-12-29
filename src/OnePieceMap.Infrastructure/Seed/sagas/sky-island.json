@@ -10,7 +10,7 @@
     {
       "id": 1, "name": "Jaya", "slug": "jaya",
       "description": "A spring island covered in forest, with a straight cliff to the north, as if something had been cut off. In the western bay lies Mock Town, where pirates spend their loot and nobody calls the Marines. On the cliff, far from everyone, stands a castle that is only a painted board.",
-      "coordinateX": 1899.7, "coordinateY": 0, "coordinateZ": 2395,
+      "coordinateX": 2099.7, "coordinateY": 0, "coordinateZ": 2475,
       "rotationY": 0, "scale": 4.596,
       "modelUrl": "/models/jaya.glb", "thumbnailUrl": "/thumbs/jaya.png",
       "isActive": true,
@@ -24,7 +24,7 @@
     {
       "id": 2, "name": "Angel Island", "slug": "angel-island",
       "description": "A town built on clouds, ten thousand meters above the sea. The ground gives way under your feet like a mattress, the houses are round and pale, and everyone has a small pair of wings on their back. Across the white water stands a dark forest. The people here look at it and lower their voices.",
-      "coordinateX": 2748.8, "coordinateY": 220, "coordinateZ": 2198.7,
+      "coordinateX": 2338.8, "coordinateY": 220, "coordinateZ": 2193.7,
       "rotationY": 0, "scale": 2.023,
       "modelUrl": "/models/angel-island.glb", "thumbnailUrl": "/thumbs/angel-island.png",
       "isActive": true,
@@ -38,7 +38,7 @@
     {
       "id": 3, "name": "Upper Yard", "slug": "upper-yard",
       "description": "The only real land in the sky, and forbidden to everyone. The trees have swallowed whole ruins, rivers of cloud run between the roots, and something very large slides around among the trunks. Two peoples have been killing each other over this soil for four hundred years. Now it has only one owner, who calls himself God.",
-      "coordinateX": 2557, "coordinateY": 220, "coordinateZ": 2067.1,
+      "coordinateX": 2147, "coordinateY": 220, "coordinateZ": 2062.1,
       "rotationY": 0, "scale": 5.056,
       "modelUrl": "/models/upper-yard.glb", "thumbnailUrl": "/thumbs/upper-yard.png",
       "isActive": true,
@@ -52,7 +52,7 @@
     {
       "id": 4, "name": "Shandora", "slug": "shandora",
       "description": "The city of gold that Noland described and no one ever found. It lies under the clouds of Upper Yard, with its stepped pyramid still standing and its streets covered in vines. Beside it, a beanstalk climbs so high that you can't see the end. The gold is gone. What the Shandia are looking for is the sound of a bell.",
-      "coordinateX": 2595.6, "coordinateY": 220, "coordinateZ": 2019.4,
+      "coordinateX": 2185.6, "coordinateY": 220, "coordinateZ": 2014.4,
       "rotationY": 0, "scale": 2.365,
       "modelUrl": "/models/shandora.glb", "thumbnailUrl": "/thumbs/shandora.png",
       "isActive": true,

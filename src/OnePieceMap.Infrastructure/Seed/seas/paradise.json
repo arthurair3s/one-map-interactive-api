@@ -4,9 +4,9 @@
       "name": "Kyuka Island",
       "slug": "kyuka-island",
       "description": "An island made for vacations. A tree shaped like a giant beach umbrella grows on the hill and shades almost all of it, with a hotel on top and more hotels piled up below. In Japanese, its name sounds like the word for a day off.",
-      "coordinateX": -806.8,
-      "coordinateY": 0.0,
-      "coordinateZ": 2062.9,
+      "coordinateX": -786.8,
+      "coordinateY": 0,
+      "coordinateZ": 2562.9,
       "scale": 3.039,
       "modelUrl": "/models/kyuka-island.glb",
       "thumbnailUrl": "/thumbs/kyuka-island.png",
@@ -64,9 +64,9 @@
       "name": "Renaisse",
       "slug": "renaisse",
       "description": "A small rocky island near the start of the Grand Line. Almost nothing is known about it.",
-      "coordinateX": -1058.3,
-      "coordinateY": 0.0,
-      "coordinateZ": 2436.0,
+      "coordinateX": -1288.3,
+      "coordinateY": 0,
+      "coordinateZ": 2786,
       "scale": 1.874,
       "modelUrl": "/models/renaisse.glb",
       "thumbnailUrl": "/thumbs/renaisse.png",
@@ -102,9 +102,9 @@
       "name": "Boin Archipelago",
       "slug": "boin-archipelago",
       "description": "A group of islands shaped like flowers, with six petals covered in jungle. Food grows everywhere here, and so do giant insects. Getting in is easy. The closer you get to the edge, the fiercer the animals, and people say that nobody has ever left alive.",
-      "coordinateX": -1611.8,
-      "coordinateY": 0.0,
-      "coordinateZ": 2524.5,
+      "coordinateX": -2071.8,
+      "coordinateY": 0,
+      "coordinateZ": 2734.5,
       "scale": 6.239,
       "modelUrl": "/models/boin-archipelago.glb",
       "thumbnailUrl": "/thumbs/boin-archipelago.png",
@@ -157,9 +157,9 @@
       "name": "Nanimonai Island",
       "slug": "nanimonai-island",
       "description": "A vast, bare plain in the middle of the sea. There are no trees, no animals and no springs. Compasses point to it like any other island, and sailors who land here do not stay long. In Japanese, its name simply means that there is nothing.",
-      "coordinateX": -61.1,
-      "coordinateY": 0.0,
-      "coordinateZ": 2330.2,
+      "coordinateX": 28.9,
+      "coordinateY": 0,
+      "coordinateZ": 2440.2,
       "scale": 5.007,
       "modelUrl": "/models/nanimonai-island.glb",
       "thumbnailUrl": "/thumbs/nanimonai-island.png",
@@ -192,189 +192,12 @@
       ]
     },
     {
-      "name": "Porco Kingdom",
-      "slug": "porco-kingdom",
-      "description": "A small kingdom on the Grand Line. Little is known about it beyond its name.",
-      "coordinateX": 188.2,
-      "coordinateY": 0.0,
-      "coordinateZ": 1502.8,
-      "scale": 2.357,
-      "modelUrl": "/models/porco-kingdom.glb",
-      "thumbnailUrl": "/thumbs/porco-kingdom.png",
-      "translations": {
-        "pt": {
-          "name": "Reino de Porco (Porco Kingdom)",
-          "description": "Um pequeno reino da Grand Line. Pouco se sabe dele além do nome."
-        }
-      },
-      "mentions": [
-        {
-          "arc": "egghead",
-          "events": [
-            {
-              "title": "Ginny's First Home",
-              "description": "Ginny was born here, and at the age of four she was taken by the World Nobles as a slave. She escaped at thirteen, in the chaos of God Valley, together with Kuma and Ivankov, and grew up to command an army of revolutionaries.",
-              "characters": [],
-              "translations": {
-                "pt": {
-                  "title": "A Primeira Casa de Ginny",
-                  "description": "Ginny nasceu aqui e, aos quatro anos, foi levada como escrava pelos Nobres Mundiais. Fugiu aos treze, no caos de God Valley, junto com Kuma e Ivankov, e cresceu para comandar um exército de revolucionários."
-                }
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Bourgeois Kingdom",
-      "slug": "bourgeois-kingdom",
-      "description": "A wealthy kingdom that is very fond of its royal family. At one point, a little too fond.",
-      "coordinateX": -501.3,
-      "coordinateY": 0.0,
-      "coordinateZ": 2682.5,
-      "scale": 2.751,
-      "modelUrl": "/models/bourgeois-kingdom.glb",
-      "thumbnailUrl": "/thumbs/bourgeois-kingdom.png",
-      "translations": {
-        "pt": {
-          "name": "Reino Bourgeois (Bourgeois Kingdom)",
-          "description": "Um reino rico, que gosta muito da sua família real. Houve um tempo em que gostou até demais."
-        }
-      },
-      "mentions": [
-        {
-          "arc": "whole-cake-island",
-          "events": [
-            {
-              "title": "Too Handsome to Stay",
-              "description": "Prince Cavendish was so handsome that no woman in the kingdom wanted to marry anyone else. The solution was to send him away. He left with seventy-four followers and five hundred million berries.",
-              "characters": [],
-              "translations": {
-                "pt": {
-                  "title": "Bonito Demais para Ficar",
-                  "description": "O príncipe Cavendish era tão bonito que nenhuma mulher do reino queria se casar com mais ninguém. A solução foi mandá-lo embora. Ele partiu com setenta e quatro seguidores e quinhentos milhões de berries."
-                }
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Rommel Kingdom",
-      "slug": "rommel-kingdom",
-      "description": "A windy kingdom with a story that people still tell in a low voice: the Kamaitachi, a wind that cut like a blade and left no trace of whoever was behind it.",
-      "coordinateX": -90.3,
-      "coordinateY": 0.0,
-      "coordinateZ": 2802.9,
-      "scale": 2.386,
-      "modelUrl": "/models/rommel-kingdom.glb",
-      "thumbnailUrl": "/thumbs/rommel-kingdom.png",
-      "translations": {
-        "pt": {
-          "name": "Reino de Rommel (Rommel Kingdom)",
-          "description": "Um reino de muito vento, com uma história que ainda se conta em voz baixa: o Kamaitachi, um vento que cortava como lâmina e não deixava rastro de quem estava por trás dele."
-        }
-      },
-      "mentions": [
-        {
-          "arc": "dressrosa",
-          "events": [
-            {
-              "title": "The Man behind the Wind",
-              "description": "The wind killed Marines, and they followed the trail to a man they called Hakuba. He appeared wherever a certain pirate had stopped. Hakuba was the other side of Cavendish, the prince: a killer who only woke up when he fell asleep.",
-              "characters": [],
-              "translations": {
-                "pt": {
-                  "title": "O Homem por Trás do Vento",
-                  "description": "O vento matou marinheiros, e a Marinha seguiu a pista até um homem que chamou de Hakuba. Ele aparecia onde certo pirata tivesse parado. Hakuba era o outro lado de Cavendish, o príncipe: um assassino que só acordava quando ele dormia."
-                }
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Mt. Kintoki",
-      "slug": "mt-kintoki",
-      "description": "A single mountain covered in forest, where the bears are in charge. The people of the nearest village avoid climbing it.",
-      "coordinateX": 309.3,
-      "coordinateY": 0.0,
-      "coordinateZ": 2619.5,
-      "scale": 2.62,
-      "modelUrl": "/models/mt-kintoki.glb",
-      "thumbnailUrl": "/thumbs/mt-kintoki.png",
-      "translations": {
-        "pt": {
-          "name": "Monte Kintoki (Mt. Kintoki)",
-          "description": "Uma montanha só, coberta de mata, em que quem manda são os ursos. O povo da vila mais próxima evita subir."
-        }
-      },
-      "mentions": [
-        {
-          "arc": "egghead",
-          "events": [
-            {
-              "title": "The Boy Who Beat the Bears",
-              "description": "Sentomaru was so strong and so much trouble that his village sent him to live up here, still a child. He fought the bears with sumo until they left the village alone. Doctor Vegapunk found him starving, gave him food and hired him as a bodyguard.",
-              "characters": [],
-              "translations": {
-                "pt": {
-                  "title": "O Menino que Vencia os Ursos",
-                  "description": "Sentomaru era tão forte e dava tanto trabalho que a vila o mandou viver aqui em cima, ainda criança. Ele lutou sumô com os ursos até que deixassem a vila em paz. O doutor Vegapunk o encontrou faminto, deu comida a ele e o contratou como guarda-costas."
-                }
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Shade Port",
-      "slug": "shade-port",
-      "description": "A port wedged between dark cliffs, where the sun barely comes in. Nobody knows for certain which country it belongs to.",
-      "coordinateX": -560.2,
-      "coordinateY": 0.0,
-      "coordinateZ": 1429.9,
-      "scale": 1.698,
-      "modelUrl": "/models/shade-port.glb",
-      "thumbnailUrl": "/thumbs/shade-port.png",
-      "translations": {
-        "pt": {
-          "name": "Porto Shade (Shade Port)",
-          "description": "Um porto apertado entre paredões escuros, em que o sol quase não entra. Ninguém sabe ao certo a que país pertence."
-        }
-      },
-      "mentions": [
-        {
-          "arc": "jaya",
-          "events": [
-            {
-              "title": "Where Blackbeard Was Born",
-              "description": "Marshall D. Teach, the pirate known as Blackbeard, was born here some forty years ago. No scene has ever shown the place.",
-              "characters": [
-                "teach"
-              ],
-              "translations": {
-                "pt": {
-                  "title": "Onde Barba Negra Nasceu",
-                  "description": "Marshall D. Teach, o pirata conhecido como Barba Negra, nasceu aqui, há uns quarenta anos. Nenhuma cena mostrou o lugar até hoje."
-                }
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "Ukkari Hot-Spring Island",
       "slug": "ukkari-hot-spring-island",
       "description": "An island of hot springs. The baths climb the hillside in three levels, under curved black roofs, and the steam never stops.",
-      "coordinateX": 1309.0,
-      "coordinateY": 0.0,
-      "coordinateZ": 2243.7,
+      "coordinateX": 1429,
+      "coordinateY": 0,
+      "coordinateZ": 1413.7,
       "scale": 1.866,
       "modelUrl": "/models/ukkari-hot-spring-island.glb",
       "thumbnailUrl": "/thumbs/ukkari-hot-spring-island.png",
@@ -414,9 +237,9 @@
       "name": "Foolshout Island",
       "slug": "foolshout-island",
       "description": "A dry island where the cacti grow as tall as ships. There is one small village in a clearing, and strangers are watched from the windows.",
-      "coordinateX": 1188.3,
-      "coordinateY": 0.0,
-      "coordinateZ": 2680.7,
+      "coordinateX": 1318.3,
+      "coordinateY": 0,
+      "coordinateZ": 2720.7,
       "scale": 2.778,
       "modelUrl": "/models/foolshout-island.glb",
       "thumbnailUrl": "/thumbs/foolshout-island.png",
@@ -460,9 +283,9 @@
       "name": "Vira",
       "slug": "vira",
       "description": "A town of colorful houses around a square by the water. There are barricades at the corners and torn flags on the poles. Nobody is sure who is in charge this week.",
-      "coordinateX": 729.3,
-      "coordinateY": 0.0,
-      "coordinateZ": 2530.4,
+      "coordinateX": 559.3,
+      "coordinateY": 0,
+      "coordinateZ": 2870.4,
       "scale": 2.299,
       "modelUrl": "/models/vira.glb",
       "thumbnailUrl": "/thumbs/vira.png",
@@ -513,9 +336,9 @@
       "name": "Kenzan Island",
       "slug": "kenzan-island",
       "description": "Towers of golden rock rise out of a hillside packed with houses. It is the home of the Longarm Tribe, people with two elbows on each arm. In the middle of the town there is a cage with a red roof, and tickets are sold at the door.",
-      "coordinateX": 2327.7,
-      "coordinateY": 0.0,
-      "coordinateZ": 2753.1,
+      "coordinateX": 2647.7,
+      "coordinateY": 0,
+      "coordinateZ": 2853.1,
       "scale": 2.665,
       "modelUrl": "/models/kenzan-island.glb",
       "thumbnailUrl": "/thumbs/kenzan-island.png",
@@ -545,82 +368,12 @@
       ]
     },
     {
-      "name": "Aegis Kingdom",
-      "slug": "aegis-kingdom",
-      "description": "Green hills covered in rows of tea, and a walled town in the shape of a shield. Here everything happens on time. The king makes sure of it.",
-      "coordinateX": 1718.5,
-      "coordinateY": 0.0,
-      "coordinateZ": 1504.5,
-      "scale": 2.511,
-      "modelUrl": "/models/aegis-kingdom.glb",
-      "thumbnailUrl": "/thumbs/aegis-kingdom.png",
-      "translations": {
-        "pt": {
-          "name": "Reino de Aegis (Aegis Kingdom)",
-          "description": "Colinas verdes cobertas de fileiras de chá e uma cidade murada em forma de escudo. Aqui tudo acontece na hora certa. O rei faz questão."
-        }
-      },
-      "mentions": [
-        {
-          "arc": "reverie",
-          "events": [
-            {
-              "title": "The King Who Is Never Late",
-              "description": "King Tea IV wears a beard in the shape of clock hands, and he can't stand delays. He went to the Levely, the great meeting of kings, to discuss the state of the world. After the meeting was over, his own people rose up against the crown.",
-              "characters": [],
-              "translations": {
-                "pt": {
-                  "title": "O Rei que Nunca se Atrasa",
-                  "description": "O rei Tea IV usa a barba em forma de ponteiros de relógio e não suporta atrasos. Foi ao Levely, a grande reunião dos reis, para discutir a situação do mundo. Depois que a reunião acabou, o próprio povo se levantou contra a coroa."
-                }
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Aoi Kingdom",
-      "slug": "aoi-kingdom",
-      "description": "Broken walls, craters and blue flowers growing over everything. There was a kingdom here, with its own army and its own captain of the guard. The war took it off the maps.",
-      "coordinateX": 2327.9,
-      "coordinateY": 0.0,
-      "coordinateZ": 1500.0,
-      "scale": 2.375,
-      "modelUrl": "/models/aoi-kingdom.glb",
-      "thumbnailUrl": "/thumbs/aoi-kingdom.png",
-      "translations": {
-        "pt": {
-          "name": "Reino de Aoi (Aoi Kingdom)",
-          "description": "Muros quebrados, crateras e flores azuis crescendo por cima de tudo. Aqui houve um reino, com exército e capitão da guarda. A guerra o tirou dos mapas."
-        }
-      },
-      "mentions": [
-        {
-          "arc": "dressrosa",
-          "events": [
-            {
-              "title": "The Captain of a Lost Country",
-              "description": "Issho, the blind admiral known as Fujitora, commanded the guard of this kingdom before he joined the Marines. The country lost the war and disappeared, and the World Government put his name on the list of those to blame. He was working as a bouncer in a gambling house when they came to recruit him.",
-              "characters": [],
-              "translations": {
-                "pt": {
-                  "title": "O Capitão de um País Perdido",
-                  "description": "Issho, o almirante cego conhecido como Fujitora, comandava a guarda deste reino antes de entrar para a Marinha. O país perdeu a guerra e desapareceu, e o Governo Mundial pôs o nome dele na lista dos culpados. Trabalhava de segurança numa casa de jogo quando foram recrutá-lo."
-                }
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "Birka",
       "slug": "birka",
       "description": "A torn ring of cloud, burned on the inside, with a few white columns still standing. Below them there is nothing, only the sea, a long way down. This was an island in the sky, with a town and people in it.",
-      "coordinateX": 3009.0,
-      "coordinateY": 130.0,
-      "coordinateZ": 2470.2,
+      "coordinateX": 2649,
+      "coordinateY": 130,
+      "coordinateZ": 2460.2,
       "scale": 2.262,
       "modelUrl": "/models/birka.glb",
       "thumbnailUrl": "/thumbs/birka.png",
@@ -673,9 +426,9 @@
       "name": "Banaro Island",
       "slug": "banaro-island",
       "description": "Gray rocks as big as hills, all leaning the same way, and a town of settlers with a single street at their feet. The biggest one is called Banana Rock.",
-      "coordinateX": 3869.5,
-      "coordinateY": 0.0,
-      "coordinateZ": 1542.7,
+      "coordinateX": 2489.5,
+      "coordinateY": 0,
+      "coordinateZ": 1482.7,
       "scale": 2.866,
       "modelUrl": "/models/banaro-island.glb",
       "thumbnailUrl": "/thumbs/banaro-island.png",
@@ -711,9 +464,9 @@
       "name": "Kuraigana Island",
       "slug": "kuraigana-island",
       "description": "The clouds never leave this place. There was a kingdom here, Shikkearu, until a war left it empty. Now there are ruins, wet ground, hills that curl like waves and a castle with a single light on.",
-      "coordinateX": 3828.8,
-      "coordinateY": 0.0,
-      "coordinateZ": 2694.8,
+      "coordinateX": 7208.8,
+      "coordinateY": 0,
+      "coordinateZ": 1404.8,
       "scale": 3.197,
       "modelUrl": "/models/kuraigana-island.glb",
       "thumbnailUrl": "/thumbs/kuraigana-island.png",
@@ -768,9 +521,9 @@
       "name": "Baltigo",
       "slug": "baltigo",
       "description": "An island of white earth. The wind raises so much dust that ships pass by without seeing it. In the middle of the desert, against a pile of rocks, stands a fortress that is on no map.",
-      "coordinateX": 4479.4,
-      "coordinateY": 0.0,
-      "coordinateZ": 1532.2,
+      "coordinateX": 3359.4,
+      "coordinateY": 0,
+      "coordinateZ": 1692.2,
       "scale": 3.234,
       "modelUrl": "/models/baltigo.glb",
       "thumbnailUrl": "/thumbs/baltigo.png",
@@ -825,9 +578,9 @@
       "name": "Namakura Island",
       "slug": "namakura-island",
       "description": "Harahettania is a country that hardly ever eats. The houses are patched with whatever is at hand, and all hope has gone into the temple and the red circle drawn in front of it.",
-      "coordinateX": 3398.4,
-      "coordinateY": 0.0,
-      "coordinateZ": 2122.6,
+      "coordinateX": 3098.4,
+      "coordinateY": 0,
+      "coordinateZ": 2412.6,
       "scale": 2.224,
       "modelUrl": "/models/namakura-island.glb",
       "thumbnailUrl": "/thumbs/namakura-island.png",
@@ -876,9 +629,9 @@
       "name": "Guanhao",
       "slug": "guanhao",
       "description": "An old tower without a roof, with a tree growing on top. Below it there is a yard full of wooden posts, worn down by the blows of very small hands.",
-      "coordinateX": 3360.2,
-      "coordinateY": 0.0,
-      "coordinateZ": 1502.7,
+      "coordinateX": 4360.2,
+      "coordinateY": 0,
+      "coordinateZ": 2802.7,
       "scale": 2.111,
       "modelUrl": "/models/guanhao.glb",
       "thumbnailUrl": "/thumbs/guanhao.png",
@@ -908,86 +661,12 @@
       ]
     },
     {
-      "name": "Pepe Kingdom",
-      "slug": "pepe-kingdom",
-      "description": "Plowed fields where nothing grows, round granaries with nothing inside and a river of dry mud. Every year more than a thousand people die of hunger here.",
-      "coordinateX": 3368.8,
-      "coordinateY": 0.0,
-      "coordinateZ": 2739.3,
-      "scale": 2.654,
-      "modelUrl": "/models/pepe-kingdom.glb",
-      "thumbnailUrl": "/thumbs/pepe-kingdom.png",
-      "translations": {
-        "pt": {
-          "name": "Reino de Pepe (Pepe Kingdom)",
-          "description": "Campos arados em que nada cresce, celeiros redondos sem nada dentro e um rio de barro seco. Todo ano, mais de mil pessoas morrem de fome aqui."
-        }
-      },
-      "mentions": [
-        {
-          "arc": "egghead",
-          "events": [
-            {
-              "title": "The Price of a Good Man",
-              "description": "The Cross Guild, Buggy's organization, pays rewards for Marines, the way the government does for pirates. In this kingdom, a man with a starving family killed T-Bone, an officer known for his kindness, and collected the money. The Guild gave him shelter. In the Marines, everyone understood that from now on any hungry person could be an enemy.",
-              "characters": [
-                "buggy"
-              ],
-              "translations": {
-                "pt": {
-                  "title": "O Preço de um Homem Bom",
-                  "description": "A Cross Guild, a organização de Buggy, paga recompensas por homens da Marinha, como o governo faz com piratas. Neste reino, um homem com a família faminta matou T-Bone, um oficial conhecido pela bondade, e recebeu o dinheiro. A Guild lhe deu abrigo. Na Marinha, todos entenderam que, dali em diante, qualquer pessoa com fome podia ser um inimigo."
-                }
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Standing Kingdom",
-      "slug": "standing-kingdom",
-      "description": "Seven long docks and hardly a ship in sight. Above the orange roofs stands the palace, in the shape of an egg balanced on its end.",
-      "coordinateX": 4429.7,
-      "coordinateY": 0.0,
-      "coordinateZ": 2791.6,
-      "scale": 2.319,
-      "modelUrl": "/models/standing-kingdom.glb",
-      "thumbnailUrl": "/thumbs/standing-kingdom.png",
-      "translations": {
-        "pt": {
-          "name": "Reino de Standing (Standing Kingdom)",
-          "description": "Sete docas compridas e quase nenhum navio à vista. Acima dos telhados cor de laranja fica o palácio, em forma de um ovo equilibrado em pé."
-        }
-      },
-      "mentions": [
-        {
-          "arc": "dressrosa",
-          "events": [
-            {
-              "title": "The Fleet That Didn't Come Back",
-              "description": "Orlumbus was an explorer, and the king of this land made him admiral of fifty-six ships. In Dressrosa he fought beside Luffy, and he liked it so much that he took the whole fleet with him to be pirates. His flag is a skull inside a broken egg.",
-              "characters": [
-                "luffy"
-              ],
-              "translations": {
-                "pt": {
-                  "title": "A Frota que Não Voltou",
-                  "description": "Orlumbus era um explorador, e o rei desta terra fez dele almirante de cinquenta e seis navios. Em Dressrosa, lutou ao lado de Luffy e gostou tanto que levou a frota inteira para a pirataria. A bandeira dele é uma caveira dentro de um ovo quebrado."
-                }
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "Momoiro Island",
       "slug": "momoiro-island",
       "description": "An island in the shape of a heart, where everything is pink: the sand, the woods and even the animals. In the middle rises a castle with hearts on top of the towers, in a kingdom where everyone lives as they please.",
-      "coordinateX": 4875.6,
-      "coordinateY": 0.0,
-      "coordinateZ": 1701.7,
+      "coordinateX": 5150.6,
+      "coordinateY": 0,
+      "coordinateZ": 1541.7,
       "scale": 2.48,
       "modelUrl": "/models/momoiro-island.glb",
       "thumbnailUrl": "/thumbs/momoiro-island.png",
@@ -1058,9 +737,9 @@
       "name": "Karakuri Island",
       "slug": "karakuri-island",
       "description": "Snow all year round, pine trees, and a small wooden town that a genius left behind. At the foot of the mountains, a laboratory made of tanks and pipes has its door nailed shut, with his name painted on top.",
-      "coordinateX": 5399.1,
-      "coordinateY": 0.0,
-      "coordinateZ": 1458.9,
+      "coordinateX": 3939.1,
+      "coordinateY": 0,
+      "coordinateZ": 1433.9,
       "scale": 2.883,
       "modelUrl": "/models/karakuri-island.glb",
       "thumbnailUrl": "/thumbs/karakuri-island.png",
@@ -1113,9 +792,9 @@
       "name": "Pants Hazard",
       "slug": "pants-hazard",
       "description": "A stone tower with a mushroom cap covered in hearts, and a village of pointed houses around it, decorated with little flags. The people are kind. Only their taste in hats keeps visitors away.",
-      "coordinateX": 5329.5,
-      "coordinateY": 0.0,
-      "coordinateZ": 1794.1,
+      "coordinateX": 4469.5,
+      "coordinateY": 0,
+      "coordinateZ": 1654.1,
       "scale": 2.231,
       "modelUrl": "/models/pants-hazard.glb",
       "thumbnailUrl": "/thumbs/pants-hazard.png",
@@ -1148,9 +827,9 @@
       "name": "Pucci",
       "slug": "pucci",
       "description": "The city of good food. The bay is lined with restaurants, every house has a chimney going and the market never closes. The sea train arrives full of hungry people.",
-      "coordinateX": 5001.9,
-      "coordinateY": 0.0,
-      "coordinateZ": 2148.0,
+      "coordinateX": 4601.9,
+      "coordinateY": 0,
+      "coordinateZ": 2428,
       "scale": 2.783,
       "modelUrl": "/models/pucci.glb",
       "thumbnailUrl": "/thumbs/pucci.png",
@@ -1185,9 +864,9 @@
       "name": "San Faldo",
       "slug": "san-faldo",
       "description": "The city of carnival. There is a striped tent, an avenue for the parade and little flags from one roof to the next. The houses are of every color, so that no day looks gray.",
-      "coordinateX": 4986.3,
-      "coordinateY": 0.0,
-      "coordinateZ": 2560.3,
+      "coordinateX": 5016.3,
+      "coordinateY": 0,
+      "coordinateZ": 2770.3,
       "scale": 2.637,
       "modelUrl": "/models/san-faldo.glb",
       "thumbnailUrl": "/thumbs/san-faldo.png",
@@ -1220,9 +899,9 @@
       "name": "St. Poplar",
       "slug": "st-poplar",
       "description": "The town of the spring queen, warm all year round. In the square, a tall fountain ends in a stone flower, and the trees are always in bloom. In the harbor is the biggest timber market in the region, and pirates know it.",
-      "coordinateX": 5448.4,
-      "coordinateY": 0.0,
-      "coordinateZ": 2746.8,
+      "coordinateX": 5538.4,
+      "coordinateY": 0,
+      "coordinateZ": 2816.8,
       "scale": 2.563,
       "modelUrl": "/models/st-poplar.glb",
       "thumbnailUrl": "/thumbs/st-poplar.png",
@@ -1263,9 +942,9 @@
       "name": "Weatheria",
       "slug": "weatheria",
       "description": "An island of cloud that people built, in steps, like a cake with grass on top. Scientists who study the weather live here, among pinwheels, balloons and a rainbow that never goes out. It has no fixed address: it drifts around the world with the wind, and it may be anywhere when you look for it.",
-      "coordinateX": -1560.0,
-      "coordinateY": 130.0,
-      "coordinateZ": 1470.9,
+      "coordinateX": -1570,
+      "coordinateY": 130,
+      "coordinateZ": 1570.9,
       "scale": 2.375,
       "modelUrl": "/models/weatheria.glb",
       "thumbnailUrl": "/thumbs/weatheria.png",
@@ -1337,9 +1016,9 @@
       "name": "Lulusia Kingdom",
       "slug": "lulusia-kingdom",
       "description": "A small kingdom squeezed between the mountains and the sea. The castle, with its red towers, looks down from the hill, and the town lives around a long wooden pier. There are cows on the slopes and fresh milk every morning. Its people are used to paying dearly for the peace that they have.",
-      "coordinateX": 6189.9,
-      "coordinateY": 0.0,
-      "coordinateZ": 1886.0,
+      "coordinateX": 5679.9,
+      "coordinateY": 0,
+      "coordinateZ": 1526,
       "scale": 2.855,
       "modelUrl": "/models/lulusia-kingdom.glb",
       "thumbnailUrl": "/thumbs/lulusia-kingdom.png",
@@ -1406,9 +1085,9 @@
       "name": "G-2",
       "slug": "g-2",
       "description": "A Marine base in the shape of a tower, with five floors that get narrower as they go up and the name in big letters at the entrance. Around it, trees and four lookout towers. The vice admiral in charge prefers to bend the rules a little than to break people. The only complaint is about the coffee.",
-      "coordinateX": 7009.5,
-      "coordinateY": 0.0,
-      "coordinateZ": 1422.1,
+      "coordinateX": 6179.5,
+      "coordinateY": 0,
+      "coordinateZ": 1392.1,
       "scale": 2.056,
       "modelUrl": "/models/g-2.glb",
       "thumbnailUrl": "/thumbs/g-2.png",
@@ -1432,41 +1111,6 @@
                 "pt": {
                   "title": "Um Carteiro de Farda",
                   "description": "Ace derrubou um marinheiro, vestiu a farda dele e entrou para entregar a carta de Moda. Enquanto procurava a pessoa certa, piratas puseram fogo num navio com documentos secretos, e ele pulou a bordo para tirar um homem de lá. Levou também os papéis e neles achou o que procurava: notícia de Barba Negra. A carta chegou. Desde então, o café do vice-almirante Comil vem com leite fresco de Lulusia."
-                }
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Asshina Gainone Kingdom",
-      "slug": "asshina-gainone-kingdom",
-      "description": "The land of the people with long legs. Everything here is stretched upward: the houses, the doors, the tables, even the trees. A visitor of ordinary size needs a ladder to sit down to dinner. From outside, the kingdom looks like a bundle of narrow towers with straw roofs.",
-      "coordinateX": 6719.1,
-      "coordinateY": 0.0,
-      "coordinateZ": 2855.1,
-      "scale": 2.55,
-      "modelUrl": "/models/asshina-gainone-kingdom.glb",
-      "thumbnailUrl": "/thumbs/asshina-gainone-kingdom.png",
-      "translations": {
-        "pt": {
-          "name": "Reino Asshina Gainone",
-          "description": "A terra do povo de pernas compridas. Tudo aqui é esticado para cima: as casas, as portas, as mesas, até as árvores. Uma visita de tamanho comum precisa de escada para se sentar e jantar. De fora, o reino parece um feixe de torres estreitas com telhado de palha."
-        }
-      },
-      "mentions": [
-        {
-          "arc": "dressrosa",
-          "events": [
-            {
-              "title": "Legs Like Whips",
-              "description": "The Longleg Tribe comes from here. One of them, Blue Gilly, went to fight in the Dressrosa Colosseum with a martial art that is all kicks: his legs snap like whips and reach where nobody expects. He was knocking down one opponent after another in Block B until an old king threw a single punch, and almost the whole ring went down with him.",
-              "characters": [],
-              "translations": {
-                "pt": {
-                  "title": "Pernas como Chicotes",
-                  "description": "É daqui que vem a Tribo das Pernas Longas (Longleg Tribe). Um deles, Blue Gilly, foi lutar no Coliseu de Dressrosa com uma arte marcial feita só de chutes: as pernas estalam como chicotes e chegam aonde ninguém espera. Derrubava um adversário depois do outro no Bloco B até que um velho rei deu um único soco, e quase o ringue inteiro caiu com ele."
                 }
               }
             }

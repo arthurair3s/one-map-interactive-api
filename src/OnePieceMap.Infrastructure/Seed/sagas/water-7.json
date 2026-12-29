@@ -14,7 +14,7 @@
     {
       "id": 1, "name": "Long Ring Long Land", "slug": "long-ring-long-land",
       "description": "Ten small islands in a circle, all grass and wind. In fact they are the hilltops of a single one: once a year the sea goes down, and for a few hours you can walk from one to the next. There is so much room here that everything grows long, the trees, the bamboo, the horses, the dogs.",
-      "coordinateX": 4228.1, "coordinateY": 0, "coordinateZ": 2218,
+      "coordinateX": 3908.1, "coordinateY": 0, "coordinateZ": 2228,
       "rotationY": 0, "scale": 6.451,
       "modelUrl": "/models/long-ring-long-land.glb", "thumbnailUrl": "/thumbs/long-ring-long-land.png",
       "isActive": true,
@@ -28,7 +28,7 @@
     {
       "id": 2, "name": "Water 7", "slug": "water-7",
       "description": "The city of water. Canals instead of streets, seven shipyards in a ring, houses climbing the hill and an enormous fountain at the top. The best ships in the world are built here. The city is sinking a little every year, so people build new houses on top of the old ones.",
-      "coordinateX": 5599.4, "coordinateY": 0, "coordinateZ": 2219.2,
+      "coordinateX": 5539.4, "coordinateY": 0, "coordinateZ": 2219.2,
       "rotationY": 0, "scale": 5.803,
       "modelUrl": "/models/water-7.glb", "thumbnailUrl": "/thumbs/water-7.png",
       "isActive": true,
@@ -42,8 +42,8 @@
     {
       "id": 3, "name": "Enies Lobby", "slug": "enies-lobby",
       "description": "An island where it never gets dark, hanging over a hole in the middle of the sea. The water falls all around it, and no one knows where it goes. This is where the World Government holds its trials. In eight hundred years, nobody has ever been found innocent.",
-      "coordinateX": 6556.9, "coordinateY": 0, "coordinateZ": 2388.4,
-      "rotationY": 0, "scale": 8.142,
+      "coordinateX": 6167.5, "coordinateY": 0, "coordinateZ": 2563,
+      "rotationY": 0, "scale": 8.751,
       "modelUrl": "/models/enies-lobby.glb", "thumbnailUrl": "/thumbs/enies-lobby.png",
       "isActive": true,
       "translations": {

@@ -8,7 +8,7 @@
     {
       "id": 1, "name": "Thriller Bark", "slug": "thriller-bark",
       "description": "Something the size of an island drifts through the fog of the Florian Triangle, with a round wall and a mouth for a gate. Behind the wall there is calm water, a dark forest, a graveyard with crooked crosses and a mansion with purple towers. Above everything, a black sail that catches no wind. Whoever comes in rarely finds the way out.",
-      "coordinateX": 6640, "coordinateY": 0, "coordinateZ": 1703.2,
+      "coordinateX": 6460, "coordinateY": 0, "coordinateZ": 1893.2,
       "rotationY": 0, "scale": 5.066,
       "modelUrl": "/models/thriller-bark.glb", "thumbnailUrl": "/thumbs/thriller-bark.png",
       "isActive": true,

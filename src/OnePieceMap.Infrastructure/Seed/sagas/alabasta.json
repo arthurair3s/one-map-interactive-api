@@ -27,7 +27,7 @@
     {
       "id": 2, "name": "Whisky Peak", "slug": "whisky-peak",
       "description": "A town of clay houses on both banks of a river, at the foot of rocks shaped like giant cacti. It is the only town on Cactus Island and one of the first stops on the Grand Line. It makes good liquor, loves music and has an unusual habit: it welcomes pirates with a party.",
-      "coordinateX": -1739.5, "coordinateY": 0, "coordinateZ": 1871.3,
+      "coordinateX": -1739.5, "coordinateY": 0, "coordinateZ": 1981.3,
       "rotationY": 0, "scale": 4.37,
       "modelUrl": "/models/whisky-peak.glb", "thumbnailUrl": "/thumbs/whisky-peak.png",
       "isActive": true,
@@ -41,7 +41,7 @@
     {
       "id": 3, "name": "Little Garden", "slug": "little-garden",
       "description": "An island where time stopped in the age of the dinosaurs. A hot jungle covers everything between small volcanoes and two pale mountains full of holes. The Log Pose takes a whole year to set here, and few people last that long. The explorer Louis Arnote gave it its name: to those who live here, he wrote, the island is just a little garden.",
-      "coordinateX": -1086.8, "coordinateY": 0, "coordinateZ": 1720.8,
+      "coordinateX": -906.8, "coordinateY": 0, "coordinateZ": 1890.8,
       "rotationY": 0, "scale": 5.273,
       "modelUrl": "/models/little-garden.glb", "thumbnailUrl": "/thumbs/little-garden.png",
       "isActive": true,
@@ -55,7 +55,7 @@
     {
       "id": 4, "name": "Drum Island", "slug": "drum-island",
       "description": "A winter island where the snow never melts. Huge drum-shaped mountains rise out of the ground, and a white castle stands on top of the tallest, more than five thousand meters up. In the villages below, people live in round brick houses. The country was once famous for its medicine. Today it has a single doctor, and they say she is a witch.",
-      "coordinateX": -320.5, "coordinateY": 0, "coordinateZ": 1838.5,
+      "coordinateX": -230.5, "coordinateY": 0, "coordinateZ": 1468.5,
       "rotationY": 0, "scale": 5.558,
       "modelUrl": "/models/drum-island.glb", "thumbnailUrl": "/thumbs/drum-island.png",
       "isActive": true,
@@ -69,7 +69,7 @@
     {
       "id": 5, "name": "Nanohana", "slug": "nanohana",
       "description": "The port where most travelers first set foot in Alabasta. The houses are pale, pink and lilac, the market smells of perfume, and beyond the last street the desert begins. It has not rained here for three years.",
-      "coordinateX": 909.9, "coordinateY": 0, "coordinateZ": 2027.1,
+      "coordinateX": 909.9, "coordinateY": 0, "coordinateZ": 2187.1,
       "rotationY": 0, "scale": 2.2,
       "modelUrl": "/models/nanohana.glb", "thumbnailUrl": "/thumbs/nanohana.png",
       "isActive": true,
@@ -83,7 +83,7 @@
     {
       "id": 6, "name": "Yuba", "slug": "yuba",
       "description": "An oasis that became a town, where the caravans of the west used to cross. Sandstorms keep coming, and the sand has swallowed streets, wells and most of the palm trees. Almost everyone has left. At night you can hear one shovel.",
-      "coordinateX": 560.7, "coordinateY": 0, "coordinateZ": 1785.3,
+      "coordinateX": 560.7, "coordinateY": 0, "coordinateZ": 1945.3,
       "rotationY": 0, "scale": 1.415,
       "modelUrl": "/models/yuba.glb", "thumbnailUrl": "/thumbs/yuba.png",
       "isActive": true,
@@ -97,7 +97,7 @@
     {
       "id": 7, "name": "Rainbase", "slug": "rainbase",
       "description": "The city of dreams, where people come to get rich in one night. While the rest of the country counts drops of water, here there is a lake, and in the middle of it a casino in the shape of a pyramid, with a golden crocodile on top. It belongs to the hero of the kingdom.",
-      "coordinateX": 605.8, "coordinateY": 0, "coordinateZ": 1639.9,
+      "coordinateX": 605.8, "coordinateY": 0, "coordinateZ": 1799.9,
       "rotationY": 0, "scale": 2.305,
       "modelUrl": "/models/rainbase.glb", "thumbnailUrl": "/thumbs/rainbase.png",
       "isActive": true,
@@ -111,7 +111,7 @@
     {
       "id": 8, "name": "Alubarna", "slug": "alubarna",
       "description": "The capital of Alabasta, built on top of a huge round rock in the middle of the desert. Long stairways climb the walls, every avenue leads to the white palace, and the golden domes can be seen from the dunes. The royal family has lived here for thousands of years.",
-      "coordinateX": 1010.1, "coordinateY": 0, "coordinateZ": 1681.6,
+      "coordinateX": 1010.1, "coordinateY": 0, "coordinateZ": 1841.6,
       "rotationY": 0, "scale": 3.788,
       "modelUrl": "/models/alubarna.glb", "thumbnailUrl": "/thumbs/alubarna.png",
       "isActive": true,
