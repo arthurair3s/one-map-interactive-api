@@ -88,7 +88,7 @@ dotnet test tests/OnePieceMap.Tests
 - **API tests** — the command above.
 - **Production image** — builds the `Dockerfile`, starts it over an empty database and checks that the islands are there and that it only reads. It catches what the tests can't see, like a seed file left out of the image.
 
-Railway deploys every push to `main`. For it to wait for these, **Wait for CI** has to be on in the service's settings ([docs](https://docs.railway.com/deployments/github-autodeploys)): then a commit that fails is never deployed.
+Railway deploys every push to `main`, but only after these pass: **Wait for CI** is on in the service's settings ([docs](https://docs.railway.com/deployments/github-autodeploys)). A commit that fails is never deployed. That switch lives in Railway, not here: with it off, everything goes online at once.
 
 ## Project structure
 
