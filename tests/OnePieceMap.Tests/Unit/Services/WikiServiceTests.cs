@@ -103,6 +103,41 @@ public class WikiServiceTests
         Assert.Equal("Loguetown", result.Name);
     }
 
+    // Left to the database, the order changed from one to another, and the first card with it.
+    [Fact]
+    public async Task GetIslandDetailsBySlug_ListsCharactersAsTheyComeIntoTheStory()
+    {
+        var context = TestDbContextFactory.Create();
+        var faction = new Faction { Name = "Straw Hat Pirates", Slug = "straw-hats" };
+        var arc = new Arc { Name = "Baratie", Slug = "baratie-arc", Order = 1, GlobalOrder = 1, Saga = new Saga { Name = "East Blue", Slug = "east-blue", Order = 1 } };
+        var visit = new ArcIsland { Arc = arc, Order = 1, Island = new Island { Name = "Baratie", Slug = "baratie", Description = "...", ModelUrl = "", ThumbnailUrl = "" } };
+        // In the order of the roster, which decides between those who come in together.
+        var versions = new[] { "Luffy", "Zoro", "Mihawk", "Sanji" }.Select(name => new CharacterVersion
+        {
+            Character = new Character { Name = name, Slug = name.ToLowerInvariant() }, Arc = arc, Faction = faction,
+            Alias = name, Epithet = "", ImageUrl = "", Description = "..."
+        }).ToArray();
+        context.CharacterVersions.AddRange(versions);
+        await context.SaveChangesAsync();
+        var (luffy, zoro, mihawk, sanji) = (versions[0], versions[1], versions[2], versions[3]);
+
+        // Saved last to first: what counts is the place in the story, not in the table.
+        context.Events.AddRange(
+            Event("The duel", 2, luffy, zoro, mihawk),
+            Event("The cook", 1, sanji));
+        await context.SaveChangesAsync();
+
+        var result = await new WikiService(context, new CharacterVersionService(context)).GetIslandDetailsBySlugAsync("baratie", arc.Id);
+
+        Assert.Equal(["Sanji", "Luffy", "Zoro", "Mihawk"], result.Characters.Select(c => c.Name));
+
+        Event Event(string title, int order, params CharacterVersion[] who) => new()
+        {
+            ArcIsland = visit, Title = title, Description = "...", Type = EventType.Combat, Order = order,
+            Participants = [.. who.Select(version => new EventParticipant { CharacterVersion = version })]
+        };
+    }
+
     // RN14: a place the journey never sails to. Known from the start, but what's told about it waits for its arc.
     private static async Task<(WikiService Service, int[] ArcIds)> SeedOffRouteAsync()
     {

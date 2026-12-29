@@ -112,10 +112,13 @@ public class WikiService(AppDbContext context, CharacterVersionService character
 
         // Chronological across visits: the arc's absolute position first, then the island's
         // place in that arc's route, then the event's own order within the visit.
-        var eventSummaries = events
+        var told = events
             .OrderBy(e => visitById[e.ArcIslandId].Arc.GlobalOrder)
             .ThenBy(e => visitById[e.ArcIslandId].Order)
             .ThenBy(e => e.Order)
+            .ToList();
+
+        var eventSummaries = told
             .Select(e =>
             {
                 var arc = visitById[e.ArcIslandId].Arc;
@@ -129,13 +132,20 @@ public class WikiService(AppDbContext context, CharacterVersionService character
             })
             .ToList();
 
-        var eventIds = events.Select(e => e.Id).ToList();
+        var eventIds = told.Select(e => e.Id).ToList();
 
-        var characterIds = await context.EventParticipants
+        var participations = await context.EventParticipants
             .Where(ep => eventIds.Contains(ep.EventId))
-            .Select(ep => ep.CharacterVersion.CharacterId)
-            .Distinct()
+            .Select(ep => new { ep.EventId, ep.CharacterVersion.CharacterId })
             .ToListAsync();
+
+        // As they come into the story here. Those who come in together go by the roster (Seed/characters.json),
+        // that starts with Luffy. Left to the database, the order changed from one to another.
+        var characterIds = participations
+            .GroupBy(p => p.CharacterId)
+            .OrderBy(own => own.Min(p => eventIds.IndexOf(p.EventId)))
+            .ThenBy(own => own.Key)
+            .Select(own => own.Key);
 
         var characters = new List<CharacterAppearanceDto>();
         foreach (var characterId in characterIds)
@@ -239,6 +249,7 @@ public class WikiService(AppDbContext context, CharacterVersionService character
             .Include(cv => cv.Character)
             .Include(cv => cv.Faction)
             .Where(cv => cv.ArcId == arc.Id)
+            .OrderBy(cv => cv.CharacterId)
             .ToListAsync();
 
         var characters = versions.Select(v => new CharacterAppearanceDto(
