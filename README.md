@@ -81,6 +81,15 @@ dotnet test tests/OnePieceMap.Tests
 - **Unit tests** (`Unit/`) — Service-layer business rules (RN01, RN05, RN12), backed by EF Core's InMemory provider. No external dependency.
 - **Integration tests** (`Integration/`) — hit real HTTP endpoints via `WebApplicationFactory`, backed by a real Postgres instance spun up per test run with Testcontainers (covers RN07, RN08, RN11). **Requires Docker running.**
 
+### On GitHub
+
+`.github/workflows/tests.yml` runs on every push to `main` and on every pull request:
+
+- **API tests** — the command above.
+- **Production image** — builds the `Dockerfile`, starts it over an empty database and checks that the islands are there and that it only reads. It catches what the tests can't see, like a seed file left out of the image.
+
+Railway deploys every push to `main`. For it to wait for these, **Wait for CI** has to be on in the service's settings ([docs](https://docs.railway.com/deployments/github-autodeploys)): then a commit that fails is never deployed.
+
 ## Project structure
 
 ```
