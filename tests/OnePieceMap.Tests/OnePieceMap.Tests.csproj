@@ -38,6 +38,9 @@
     <None Include="..\..\src\OnePieceMap.Infrastructure\Seed\sagas\**\*.json"
           Link="OnePieceMap.Infrastructure\Seed\sagas\%(RecursiveDir)%(Filename)%(Extension)"
           CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\src\OnePieceMap.Infrastructure\Seed\seas\**\*.json"
+          Link="OnePieceMap.Infrastructure\Seed\seas\%(RecursiveDir)%(Filename)%(Extension)"
+          CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
 </Project>

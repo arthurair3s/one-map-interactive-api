@@ -18,6 +18,8 @@ public class ApiFactoryFixture : IAsyncLifetime
 
     public HttpClient CreateClient() => factory!.CreateClient();
 
+    public string ConnectionString => postgres.GetConnectionString();
+
     // The API as it goes public: nothing about writes is configured, like in production.
     public WebApplicationFactory<Program> PublicApi => publicFactory ??= CreateFactory([]);
 
