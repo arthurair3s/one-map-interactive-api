@@ -38,6 +38,10 @@ Once running:
 - Scalar API reference (interactive docs): `http://localhost:5000/scalar/v1`
 - Operational endpoints, outside `/api/v1`: `/health` (liveness), `/ready` (checks the database) and `/version`
 
+### Writes are off by default
+
+There's no login yet, so the API only reads unless `Api__WritesEnabled=true` is set: without it the `POST`/`PUT`/`DELETE` routes don't exist (`405`, or `404` where there's nothing to read) and Scalar doesn't list them. `docker-compose.yml` and `launchSettings.json` turn it on for local use. Never turn it on in a public deployment.
+
 ## Production
 
 Deployed on [Railway](https://railway.app) (API + Postgres), auto-deploying from `main`:
@@ -46,7 +50,7 @@ Deployed on [Railway](https://railway.app) (API + Postgres), auto-deploying from
 - Scalar API reference: `https://api-production-15b3.up.railway.app/scalar/v1`
 - Consumed by the frontend at `https://one-map-interactive-web.vercel.app`
 
-Runs with `ASPNETCORE_ENVIRONMENT=Development` in production too — this is what triggers the automatic migrate-on-boot + reseed-from-`Seed/` behavior described above, which currently doubles as the only content-update mechanism (no admin panel — see `project_overview.md` §10). A side effect: the database is truncated and reloaded from the seed files on every deploy/restart, and Scalar stays publicly reachable. Revisit this once there's a real reason to (an admin panel, or write endpoints gaining auth).
+Runs with `ASPNETCORE_ENVIRONMENT=Development` in production too — this is what triggers the automatic migrate-on-boot + reseed-from-`Seed/` behavior described above, which currently doubles as the only content-update mechanism (no admin panel — see `project_overview.md` §10). A side effect: the database is truncated and reloaded from the seed files on every deploy/restart, and Scalar stays publicly reachable, listing only reads: `Api__WritesEnabled` isn't set there, so nobody can write (see [Writes are off by default](#writes-are-off-by-default)). Revisit this once there's a real reason to (an admin panel, or write endpoints gaining auth).
 
 Stop everything with:
 

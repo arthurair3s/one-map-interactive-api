@@ -14,25 +14,18 @@ public class ApiFactoryFixture : IAsyncLifetime
 
     private WebApplicationFactory<Program>? factory;
 
+    private WebApplicationFactory<Program>? publicFactory;
+
     public HttpClient CreateClient() => factory!.CreateClient();
+
+    // The API as it goes public: nothing about writes is configured, like in production.
+    public WebApplicationFactory<Program> PublicApi => publicFactory ??= CreateFactory([]);
 
     public async Task InitializeAsync()
     {
         await postgres.StartAsync();
 
-        factory = new WebApplicationFactory<Program>().WithWebHostBuilder(builder =>
-        {
-            // Development triggers Program.cs's own migrate + seed on startup, so
-            // tests reuse the exact same startup path production runs through.
-            builder.UseEnvironment("Development");
-            builder.ConfigureAppConfiguration((_, config) =>
-            {
-                config.AddInMemoryCollection(new Dictionary<string, string?>
-                {
-                    ["ConnectionStrings:DefaultConnection"] = postgres.GetConnectionString()
-                });
-            });
-        });
+        factory = CreateFactory(new() { ["Api:WritesEnabled"] = "true" });
     }
 
     public async Task DisposeAsync()
@@ -42,8 +35,26 @@ public class ApiFactoryFixture : IAsyncLifetime
             await factory.DisposeAsync();
         }
 
+        if (publicFactory is not null)
+        {
+            await publicFactory.DisposeAsync();
+        }
+
         await postgres.DisposeAsync();
     }
+
+    private WebApplicationFactory<Program> CreateFactory(Dictionary<string, string?> settings) =>
+        new WebApplicationFactory<Program>().WithWebHostBuilder(builder =>
+        {
+            // Development triggers Program.cs's own migrate + seed on startup, so
+            // tests reuse the exact same startup path production runs through.
+            builder.UseEnvironment("Development");
+            builder.ConfigureAppConfiguration((_, config) =>
+            {
+                settings["ConnectionStrings:DefaultConnection"] = postgres.GetConnectionString();
+                config.AddInMemoryCollection(settings);
+            });
+        });
 }
 
 [CollectionDefinition("Api")]

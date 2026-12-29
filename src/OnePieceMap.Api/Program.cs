@@ -26,6 +26,13 @@ builder.Services.AddRouting(options => options.LowercaseUrls = true);
 builder.Services.AddControllers(options =>
 {
     options.Conventions.Add(new RoutePrefixConvention("api/v1"));
+
+    // Fechada por padrão, e não por ambiente: a produção também roda como Development (README).
+    // Quem precisa escrever (dev local, testes) liga com Api__WritesEnabled=true.
+    if (!builder.Configuration.GetValue("Api:WritesEnabled", defaultValue: false))
+    {
+        options.Conventions.Add(new ReadOnlyConvention());
+    }
 });
 
 builder.Services.AddValidatorsFromAssemblyContaining<Program>();
