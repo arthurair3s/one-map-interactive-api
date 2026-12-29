@@ -1,0 +1,1478 @@
+{
+  "islands": [
+    {
+      "name": "Kyuka Island",
+      "slug": "kyuka-island",
+      "description": "An island made for vacations. A tree shaped like a giant beach umbrella grows on the hill and shades almost all of it, with a hotel on top and more hotels piled up below. In Japanese, its name sounds like the word for a day off.",
+      "coordinateX": -806.8,
+      "coordinateY": 0.0,
+      "coordinateZ": 2062.9,
+      "scale": 3.039,
+      "modelUrl": "/models/kyuka-island.glb",
+      "thumbnailUrl": "/thumbs/kyuka-island.png",
+      "translations": {
+        "pt": {
+          "name": "Ilha Kyuka (Kyuka Island)",
+          "description": "Uma ilha feita para as férias. Uma árvore em forma de guarda-sol gigante cresce no morro e faz sombra em quase tudo, com um hotel em cima e outros amontoados embaixo. Em japonês, o nome soa como a palavra para folga."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "little-garden",
+          "events": [
+            {
+              "title": "Tea Before Work",
+              "description": "Mr. 3 was having tea here, and Miss Goldenweek was complaining of boredom, when they heard that Mr. 5 had been beaten. They packed up and went after the princess and the pirates.",
+              "characters": [
+                "mr-3",
+                "miss-goldenweek"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Chá Antes do Trabalho",
+                  "description": "Mr. 3 tomava chá aqui, e Miss Goldenweek reclamava do tédio, quando souberam que Mr. 5 tinha sido derrotado. Os dois fizeram as malas e foram atrás da princesa e dos piratas."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arc": "water-7",
+          "events": [
+            {
+              "title": "Nobody Gets to Rest",
+              "description": "What was left of Baroque Works fell from the sky right onto the island where Captain Hina was looking for them. Miss Valentine was caught, and Miss Goldenweek and Mr. 5 disguised themselves and came back for her. Jango and Fullbody were on the case too, though they looked more like tourists.",
+              "characters": [
+                "miss-goldenweek",
+                "mr-5",
+                "miss-valentine",
+                "jango",
+                "fullbody"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Ninguém Consegue Descansar",
+                  "description": "O que sobrou da Baroque Works caiu do céu bem na ilha em que a capitã Hina os procurava. Miss Valentine foi presa, e Miss Goldenweek e Mr. 5 se disfarçaram e voltaram para buscá-la. Jango e Fullbody também estavam no caso, embora parecessem mais turistas."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Renaisse",
+      "slug": "renaisse",
+      "description": "A small rocky island near the start of the Grand Line. Almost nothing is known about it.",
+      "coordinateX": -1058.3,
+      "coordinateY": 0.0,
+      "coordinateZ": 2436.0,
+      "scale": 1.874,
+      "modelUrl": "/models/renaisse.glb",
+      "thumbnailUrl": "/thumbs/renaisse.png",
+      "translations": {
+        "pt": {
+          "name": "Renaisse",
+          "description": "Uma pequena ilha rochosa perto do começo da Grand Line. Quase nada se sabe sobre ela."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "little-garden",
+          "events": [
+            {
+              "title": "The Prisoner Who Said Too Much",
+              "description": "Smoker and Tashigi arrested a Baroque Works agent here, Mr. 11. He refused to talk, until Smoker bluffed about some papers and he gave himself away. Together with a call the Marines had overheard, it was enough: Smoker turned his ship toward Alabasta.",
+              "characters": [
+                "smoker",
+                "tashigi"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "O Preso que Falou Demais",
+                  "description": "Smoker e Tashigi prenderam aqui um agente da Baroque Works, Mr. 11. Ele não queria falar, até que Smoker blefou sobre uns papéis e ele mesmo se entregou. Com uma ligação que a Marinha tinha interceptado, foi o bastante: Smoker virou o navio para Alabasta."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Boin Archipelago",
+      "slug": "boin-archipelago",
+      "description": "A group of islands shaped like flowers, with six petals covered in jungle. Food grows everywhere here, and so do giant insects. Getting in is easy. The closer you get to the edge, the fiercer the animals, and people say that nobody has ever left alive.",
+      "coordinateX": -1611.8,
+      "coordinateY": 0.0,
+      "coordinateZ": 2524.5,
+      "scale": 6.239,
+      "modelUrl": "/models/boin-archipelago.glb",
+      "thumbnailUrl": "/thumbs/boin-archipelago.png",
+      "translations": {
+        "pt": {
+          "name": "Arquipélago Boin (Boin Archipelago)",
+          "description": "Um grupo de ilhas em forma de flor, com seis pétalas cobertas de selva. Aqui nasce comida por todo lado, e insetos gigantes também. Entrar é fácil. Quanto mais perto da beira, mais ferozes são os bichos, e dizem que ninguém nunca saiu vivo."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "amazon-lily",
+          "events": [
+            {
+              "title": "A Hero in the Jungle",
+              "description": "Bartholomew Kuma sent Usopp flying, and this is where he landed. A giant beetle was about to finish him when a man in armor and a helmet jumped in: Heracles, who lives among the plants.",
+              "characters": [
+                "usopp"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Um Herói na Selva",
+                  "description": "Bartholomew Kuma mandou Usopp pelos ares, e foi aqui que ele caiu. Um besouro gigante estava prestes a acabar com ele quando um homem de armadura e capacete apareceu: Heracles, que vive entre as plantas."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arc": "post-war",
+          "events": [
+            {
+              "title": "The Island That Eats",
+              "description": "Usopp ate so much that he became round, and then he found out why there was so much food: the island is a carnivorous plant, and he was the meal. After learning what had happened to his captain, he stopped running. He asked Heracles to teach him and spent two years learning to fight with seeds that sprout in an instant.",
+              "characters": [
+                "usopp"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "A Ilha que Come",
+                  "description": "Usopp comeu tanto que ficou redondo, e só então entendeu por que havia tanta comida: a ilha é uma planta carnívora, e a refeição era ele. Quando soube o que tinha acontecido com o seu capitão, parou de fugir. Pediu a Heracles que o ensinasse e passou dois anos aprendendo a lutar com sementes que brotam num instante."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nanimonai Island",
+      "slug": "nanimonai-island",
+      "description": "A vast, bare plain in the middle of the sea. There are no trees, no animals and no springs. Compasses point to it like any other island, and sailors who land here do not stay long. In Japanese, its name simply means that there is nothing.",
+      "coordinateX": -61.1,
+      "coordinateY": 0.0,
+      "coordinateZ": 2330.2,
+      "scale": 5.007,
+      "modelUrl": "/models/nanimonai-island.glb",
+      "thumbnailUrl": "/thumbs/nanimonai-island.png",
+      "translations": {
+        "pt": {
+          "name": "Ilha Nanimonai (Nanimonai Island)",
+          "description": "Uma planície vasta e nua no meio do mar. Não tem árvores, nem bichos, nem nascentes. As bússolas apontam para ela como para qualquer outra ilha, e quem desembarca não fica muito tempo. Em japonês, o nome quer dizer apenas que não há nada."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "little-garden",
+          "events": [
+            {
+              "title": "What the Giants Stepped On",
+              "description": "Dorry and Brogy once came ashore here and took it for a continent. It was dung. The Island Eater, a goldfish that swallows whole islands, leaves this behind, and since it is made of islands, a compass cannot tell the difference.",
+              "characters": [
+                "dorry",
+                "brogy"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "No Que os Gigantes Pisaram",
+                  "description": "Dorry e Brogy uma vez desembarcaram aqui e acharam que era um continente. Era cocô. O Devorador de Ilhas (Island Eater), um peixinho dourado que engole ilhas inteiras, deixa isso para trás e, como é feito de ilhas, a bússola não percebe a diferença."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Porco Kingdom",
+      "slug": "porco-kingdom",
+      "description": "A small kingdom on the Grand Line. Little is known about it beyond its name.",
+      "coordinateX": 188.2,
+      "coordinateY": 0.0,
+      "coordinateZ": 1502.8,
+      "scale": 2.357,
+      "modelUrl": "/models/porco-kingdom.glb",
+      "thumbnailUrl": "/thumbs/porco-kingdom.png",
+      "translations": {
+        "pt": {
+          "name": "Reino de Porco (Porco Kingdom)",
+          "description": "Um pequeno reino da Grand Line. Pouco se sabe dele além do nome."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "egghead",
+          "events": [
+            {
+              "title": "Ginny's First Home",
+              "description": "Ginny was born here, and at the age of four she was taken by the World Nobles as a slave. She escaped at thirteen, in the chaos of God Valley, together with Kuma and Ivankov, and grew up to command an army of revolutionaries.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "A Primeira Casa de Ginny",
+                  "description": "Ginny nasceu aqui e, aos quatro anos, foi levada como escrava pelos Nobres Mundiais. Fugiu aos treze, no caos de God Valley, junto com Kuma e Ivankov, e cresceu para comandar um exército de revolucionários."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bourgeois Kingdom",
+      "slug": "bourgeois-kingdom",
+      "description": "A wealthy kingdom that is very fond of its royal family. At one point, a little too fond.",
+      "coordinateX": -501.3,
+      "coordinateY": 0.0,
+      "coordinateZ": 2682.5,
+      "scale": 2.751,
+      "modelUrl": "/models/bourgeois-kingdom.glb",
+      "thumbnailUrl": "/thumbs/bourgeois-kingdom.png",
+      "translations": {
+        "pt": {
+          "name": "Reino Bourgeois (Bourgeois Kingdom)",
+          "description": "Um reino rico, que gosta muito da sua família real. Houve um tempo em que gostou até demais."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "whole-cake-island",
+          "events": [
+            {
+              "title": "Too Handsome to Stay",
+              "description": "Prince Cavendish was so handsome that no woman in the kingdom wanted to marry anyone else. The solution was to send him away. He left with seventy-four followers and five hundred million berries.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "Bonito Demais para Ficar",
+                  "description": "O príncipe Cavendish era tão bonito que nenhuma mulher do reino queria se casar com mais ninguém. A solução foi mandá-lo embora. Ele partiu com setenta e quatro seguidores e quinhentos milhões de berries."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rommel Kingdom",
+      "slug": "rommel-kingdom",
+      "description": "A windy kingdom with a story that people still tell in a low voice: the Kamaitachi, a wind that cut like a blade and left no trace of whoever was behind it.",
+      "coordinateX": -90.3,
+      "coordinateY": 0.0,
+      "coordinateZ": 2802.9,
+      "scale": 2.386,
+      "modelUrl": "/models/rommel-kingdom.glb",
+      "thumbnailUrl": "/thumbs/rommel-kingdom.png",
+      "translations": {
+        "pt": {
+          "name": "Reino de Rommel (Rommel Kingdom)",
+          "description": "Um reino de muito vento, com uma história que ainda se conta em voz baixa: o Kamaitachi, um vento que cortava como lâmina e não deixava rastro de quem estava por trás dele."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "dressrosa",
+          "events": [
+            {
+              "title": "The Man behind the Wind",
+              "description": "The wind killed Marines, and they followed the trail to a man they called Hakuba. He appeared wherever a certain pirate had stopped. Hakuba was the other side of Cavendish, the prince: a killer who only woke up when he fell asleep.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "O Homem por Trás do Vento",
+                  "description": "O vento matou marinheiros, e a Marinha seguiu a pista até um homem que chamou de Hakuba. Ele aparecia onde certo pirata tivesse parado. Hakuba era o outro lado de Cavendish, o príncipe: um assassino que só acordava quando ele dormia."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mt. Kintoki",
+      "slug": "mt-kintoki",
+      "description": "A single mountain covered in forest, where the bears are in charge. The people of the nearest village avoid climbing it.",
+      "coordinateX": 309.3,
+      "coordinateY": 0.0,
+      "coordinateZ": 2619.5,
+      "scale": 2.62,
+      "modelUrl": "/models/mt-kintoki.glb",
+      "thumbnailUrl": "/thumbs/mt-kintoki.png",
+      "translations": {
+        "pt": {
+          "name": "Monte Kintoki (Mt. Kintoki)",
+          "description": "Uma montanha só, coberta de mata, em que quem manda são os ursos. O povo da vila mais próxima evita subir."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "egghead",
+          "events": [
+            {
+              "title": "The Boy Who Beat the Bears",
+              "description": "Sentomaru was so strong and so much trouble that his village sent him to live up here, still a child. He fought the bears with sumo until they left the village alone. Doctor Vegapunk found him starving, gave him food and hired him as a bodyguard.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "O Menino que Vencia os Ursos",
+                  "description": "Sentomaru era tão forte e dava tanto trabalho que a vila o mandou viver aqui em cima, ainda criança. Ele lutou sumô com os ursos até que deixassem a vila em paz. O doutor Vegapunk o encontrou faminto, deu comida a ele e o contratou como guarda-costas."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shade Port",
+      "slug": "shade-port",
+      "description": "A port wedged between dark cliffs, where the sun barely comes in. Nobody knows for certain which country it belongs to.",
+      "coordinateX": -560.2,
+      "coordinateY": 0.0,
+      "coordinateZ": 1429.9,
+      "scale": 1.698,
+      "modelUrl": "/models/shade-port.glb",
+      "thumbnailUrl": "/thumbs/shade-port.png",
+      "translations": {
+        "pt": {
+          "name": "Porto Shade (Shade Port)",
+          "description": "Um porto apertado entre paredões escuros, em que o sol quase não entra. Ninguém sabe ao certo a que país pertence."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "jaya",
+          "events": [
+            {
+              "title": "Where Blackbeard Was Born",
+              "description": "Marshall D. Teach, the pirate known as Blackbeard, was born here some forty years ago. No scene has ever shown the place.",
+              "characters": [
+                "teach"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Onde Barba Negra Nasceu",
+                  "description": "Marshall D. Teach, o pirata conhecido como Barba Negra, nasceu aqui, há uns quarenta anos. Nenhuma cena mostrou o lugar até hoje."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ukkari Hot-Spring Island",
+      "slug": "ukkari-hot-spring-island",
+      "description": "An island of hot springs. The baths climb the hillside in three levels, under curved black roofs, and the steam never stops.",
+      "coordinateX": 1309.0,
+      "coordinateY": 0.0,
+      "coordinateZ": 2243.7,
+      "scale": 1.866,
+      "modelUrl": "/models/ukkari-hot-spring-island.glb",
+      "thumbnailUrl": "/thumbs/ukkari-hot-spring-island.png",
+      "translations": {
+        "pt": {
+          "name": "Ilha Termal de Ukkari (Ukkari Hot-Spring Island)",
+          "description": "Uma ilha de fontes termais. Os banhos sobem a encosta em três andares, debaixo de telhados pretos e curvos, e o vapor não para nunca."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "long-ring-long-land",
+          "events": [
+            {
+              "title": "A Resort by Accident",
+              "description": "Gedatsu, a priest from the sky, fell out of it and landed here headfirst. Goro, who spent his life looking for hot water, dug him out, and the two of them started digging together. They found a giant mole, won the fight and hired it. They dug one tunnel too many and came out in Yuba, where Goro's brother lives. Today the people of Alabasta come through that tunnel to take a bath, and Gedatsu works at the front desk.",
+              "characters": [
+                "gedatsu",
+                "toto",
+                "koza",
+                "igaram",
+                "pell",
+                "karoo"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Um Balneário por Engano",
+                  "description": "Gedatsu, um sacerdote do céu, caiu lá de cima e aterrissou aqui de cabeça. Goro, que vivia à procura de água quente, o desenterrou, e os dois passaram a cavar juntos. Encontraram uma toupeira gigante, venceram a briga e a contrataram. Cavaram um túnel a mais e saíram em Yuba, na terra do irmão de Goro. Hoje o povo de Alabasta vem por esse túnel tomar banho, e Gedatsu cuida do balcão."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Foolshout Island",
+      "slug": "foolshout-island",
+      "description": "A dry island where the cacti grow as tall as ships. There is one small village in a clearing, and strangers are watched from the windows.",
+      "coordinateX": 1188.3,
+      "coordinateY": 0.0,
+      "coordinateZ": 2680.7,
+      "scale": 2.778,
+      "modelUrl": "/models/foolshout-island.glb",
+      "thumbnailUrl": "/thumbs/foolshout-island.png",
+      "translations": {
+        "pt": {
+          "name": "Ilha Foolshout (Foolshout Island)",
+          "description": "Uma ilha seca em que os cactos crescem do tamanho de navios. Há uma vila pequena numa clareira, e quem chega de fora é observado pelas janelas."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "fish-man-island",
+          "events": [
+            {
+              "title": "The Girl Who Smiled",
+              "description": "Koala had been a slave of the World Nobles and had learned to smile at everything, so as not to be punished. The Sun Pirates, a crew of fish-men, agreed to take her home. Their captain, Fisher Tiger, covered her slave mark with the mark of his own crew and told her that on his ship she was allowed to cry. She got back to her mother here.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "A Menina que Sorria",
+                  "description": "Koala tinha sido escrava dos Nobres Mundiais e aprendeu a sorrir para tudo, para não ser castigada. Os Piratas do Sol, um bando de homens-peixe, aceitaram levá-la para casa. O capitão, Fisher Tiger, cobriu a marca de escrava dela com a marca do próprio bando e disse que, no navio dele, ela podia chorar. Foi aqui que ela reencontrou a mãe."
+                }
+              }
+            },
+            {
+              "title": "The Price of the Village",
+              "description": "Tiger was walking back to his ship when the Marines opened fire. The villagers had told them where he was, in exchange for leaving Koala alone. His crew had human blood that could save him. He could not bring himself to accept it, and he died at sea.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "O Preço da Vila",
+                  "description": "Tiger voltava para o navio quando a Marinha abriu fogo. Os moradores tinham contado onde ele estava, em troca de deixarem Koala em paz. O bando tinha sangue humano para salvá-lo. Ele não conseguiu aceitar e morreu no mar."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vira",
+      "slug": "vira",
+      "description": "A town of colorful houses around a square by the water. There are barricades at the corners and torn flags on the poles. Nobody is sure who is in charge this week.",
+      "coordinateX": 729.3,
+      "coordinateY": 0.0,
+      "coordinateZ": 2530.4,
+      "scale": 2.299,
+      "modelUrl": "/models/vira.glb",
+      "thumbnailUrl": "/thumbs/vira.png",
+      "translations": {
+        "pt": {
+          "name": "Vira",
+          "description": "Uma cidade de casas coloridas em volta de uma praça à beira da água. Há barricadas nas esquinas e bandeiras rasgadas nos mastros. Ninguém sabe bem quem manda nesta semana."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "loguetown",
+          "events": [
+            {
+              "title": "Another Coup",
+              "description": "Nami reads in the newspaper that there has been another coup in Vira. The world is in a bad state, she says, and turns the page.",
+              "characters": [
+                "nami"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Mais um Golpe",
+                  "description": "Nami lê no jornal que houve mais um golpe de Estado em Vira. O mundo anda agitado, comenta ela, e vira a página."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arc": "jaya",
+          "events": [
+            {
+              "title": "The Cheerful Town",
+              "description": "Four hundred years ago, the explorer Mont Blanc Noland wrote in his logbook that he had just set sail from Vira, a cheerful town.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "A Cidade Alegre",
+                  "description": "Há quatrocentos anos, o explorador Mont Blanc Noland anotou no diário de bordo que acabava de partir de Vira, uma cidade alegre."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kenzan Island",
+      "slug": "kenzan-island",
+      "description": "Towers of golden rock rise out of a hillside packed with houses. It is the home of the Longarm Tribe, people with two elbows on each arm. In the middle of the town there is a cage with a red roof, and tickets are sold at the door.",
+      "coordinateX": 2327.7,
+      "coordinateY": 0.0,
+      "coordinateZ": 2753.1,
+      "scale": 2.665,
+      "modelUrl": "/models/kenzan-island.glb",
+      "thumbnailUrl": "/thumbs/kenzan-island.png",
+      "translations": {
+        "pt": {
+          "name": "Ilha Kenzan (Kenzan Island)",
+          "description": "Torres de rocha dourada se erguem de uma encosta coberta de casas. É a terra da tribo dos braços-longos (Longarm Tribe), gente com dois cotovelos em cada braço. No meio da cidade há uma jaula de telhado vermelho, com ingressos à venda na porta."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "post-war",
+          "events": [
+            {
+              "title": "The Skeleton Behind Bars",
+              "description": "The people of the Tena Gena Kingdom find it amusing that anyone should have only one elbow, and they kidnap foreigners to put them on show. On another island, a living skeleton named Brook freed three of them who had been locked up, because no one deserves to be an attraction. They thanked him, tied him up and brought him here to be one. Inside the cage, he picked up a guitar and began to play. The audience grew, and the three of them became his managers.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "O Esqueleto atrás das Grades",
+                  "description": "O povo do Reino Tena Gena acha graça em quem só tem um cotovelo e sequestra estrangeiros para exibi-los. Em outra ilha, um esqueleto vivo chamado Brook soltou três deles que estavam presos, porque ninguém merece virar atração. Eles agradeceram, o amarraram e o trouxeram para cá, para ser uma. Dentro da jaula, ele pegou uma guitarra e começou a tocar. O público cresceu, e os três viraram empresários dele."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Aegis Kingdom",
+      "slug": "aegis-kingdom",
+      "description": "Green hills covered in rows of tea, and a walled town in the shape of a shield. Here everything happens on time. The king makes sure of it.",
+      "coordinateX": 1718.5,
+      "coordinateY": 0.0,
+      "coordinateZ": 1504.5,
+      "scale": 2.511,
+      "modelUrl": "/models/aegis-kingdom.glb",
+      "thumbnailUrl": "/thumbs/aegis-kingdom.png",
+      "translations": {
+        "pt": {
+          "name": "Reino de Aegis (Aegis Kingdom)",
+          "description": "Colinas verdes cobertas de fileiras de chá e uma cidade murada em forma de escudo. Aqui tudo acontece na hora certa. O rei faz questão."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "reverie",
+          "events": [
+            {
+              "title": "The King Who Is Never Late",
+              "description": "King Tea IV wears a beard in the shape of clock hands, and he can't stand delays. He went to the Levely, the great meeting of kings, to discuss the state of the world. After the meeting was over, his own people rose up against the crown.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "O Rei que Nunca se Atrasa",
+                  "description": "O rei Tea IV usa a barba em forma de ponteiros de relógio e não suporta atrasos. Foi ao Levely, a grande reunião dos reis, para discutir a situação do mundo. Depois que a reunião acabou, o próprio povo se levantou contra a coroa."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Aoi Kingdom",
+      "slug": "aoi-kingdom",
+      "description": "Broken walls, craters and blue flowers growing over everything. There was a kingdom here, with its own army and its own captain of the guard. The war took it off the maps.",
+      "coordinateX": 2327.9,
+      "coordinateY": 0.0,
+      "coordinateZ": 1500.0,
+      "scale": 2.375,
+      "modelUrl": "/models/aoi-kingdom.glb",
+      "thumbnailUrl": "/thumbs/aoi-kingdom.png",
+      "translations": {
+        "pt": {
+          "name": "Reino de Aoi (Aoi Kingdom)",
+          "description": "Muros quebrados, crateras e flores azuis crescendo por cima de tudo. Aqui houve um reino, com exército e capitão da guarda. A guerra o tirou dos mapas."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "dressrosa",
+          "events": [
+            {
+              "title": "The Captain of a Lost Country",
+              "description": "Issho, the blind admiral known as Fujitora, commanded the guard of this kingdom before he joined the Marines. The country lost the war and disappeared, and the World Government put his name on the list of those to blame. He was working as a bouncer in a gambling house when they came to recruit him.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "O Capitão de um País Perdido",
+                  "description": "Issho, o almirante cego conhecido como Fujitora, comandava a guarda deste reino antes de entrar para a Marinha. O país perdeu a guerra e desapareceu, e o Governo Mundial pôs o nome dele na lista dos culpados. Trabalhava de segurança numa casa de jogo quando foram recrutá-lo."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Birka",
+      "slug": "birka",
+      "description": "A torn ring of cloud, burned on the inside, with a few white columns still standing. Below them there is nothing, only the sea, a long way down. This was an island in the sky, with a town and people in it.",
+      "coordinateX": 3009.0,
+      "coordinateY": 130.0,
+      "coordinateZ": 2470.2,
+      "scale": 2.262,
+      "modelUrl": "/models/birka.glb",
+      "thumbnailUrl": "/thumbs/birka.png",
+      "translations": {
+        "pt": {
+          "name": "Birka",
+          "description": "Um anel de nuvem rasgado, queimado por dentro, com algumas colunas brancas ainda de pé. Embaixo delas não há nada, só o mar, muito longe. Aqui havia uma ilha do céu, com cidade e gente."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "skypiea",
+          "events": [
+            {
+              "title": "What God Did First",
+              "description": "Enel was born here. He grew up hearing that the Moon was an endless land where God lives. Then he ate the fruit that turned him into lightning, erased his own island from the sky and set out with his soldiers to take Skypiea.",
+              "characters": [
+                "enel"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "O que Deus Fez Primeiro",
+                  "description": "Enel nasceu aqui. Cresceu ouvindo que a Lua era uma terra sem fim, onde Deus mora. Então comeu a fruta que o transformou em raio, apagou do céu a própria ilha e partiu com os soldados para tomar Skypiea."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arc": "thriller-bark",
+          "events": [
+            {
+              "title": "The Same Name on the Moon",
+              "description": "Enel reached the Moon and found the ruins of a city. The paintings on the walls showed people with wings, who had left for the blue planet long ago, when the Moon ran out of resources. The city was called Birka.",
+              "characters": [
+                "enel"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "O Mesmo Nome na Lua",
+                  "description": "Enel chegou à Lua e encontrou as ruínas de uma cidade. As pinturas nas paredes mostravam um povo de asas, que partiu para o planeta azul há muito tempo, quando os recursos da Lua acabaram. A cidade se chamava Birka."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Banaro Island",
+      "slug": "banaro-island",
+      "description": "Gray rocks as big as hills, all leaning the same way, and a town of settlers with a single street at their feet. The biggest one is called Banana Rock.",
+      "coordinateX": 3869.5,
+      "coordinateY": 0.0,
+      "coordinateZ": 1542.7,
+      "scale": 2.866,
+      "modelUrl": "/models/banaro-island.glb",
+      "thumbnailUrl": "/thumbs/banaro-island.png",
+      "translations": {
+        "pt": {
+          "name": "Ilha Banaro (Banaro Island)",
+          "description": "Rochas cinzentas do tamanho de morros, todas inclinadas para o mesmo lado, e uma vila de colonos com uma rua só ao pé delas. A maior se chama Rocha Banana (Banana Rock)."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "post-enies-lobby",
+          "events": [
+            {
+              "title": "Fire against Darkness",
+              "description": "Ace has finally caught up with Blackbeard, who used to serve under him and killed a crewmate to steal a Devil Fruit. It is the fruit of darkness, and it swallows everything: the light, the attacks, the whole town. Ace throws all the fire he has against it. When it's over, there is no town left, and his hat is lying on the ground. The world will only learn later what this fight set in motion.",
+              "characters": [
+                "ace",
+                "teach"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Fogo contra Escuridão",
+                  "description": "Ace enfim alcança Barba Negra, que servia sob as suas ordens e matou um companheiro para roubar uma Fruta do Diabo. É a fruta da escuridão, e ela engole tudo: a luz, os golpes, a vila inteira. Ace lança contra ela todo o fogo que tem. Quando acaba, a vila já não existe, e o chapéu dele está caído no chão. O mundo só vai entender mais tarde o que essa luta pôs em movimento."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kuraigana Island",
+      "slug": "kuraigana-island",
+      "description": "The clouds never leave this place. There was a kingdom here, Shikkearu, until a war left it empty. Now there are ruins, wet ground, hills that curl like waves and a castle with a single light on.",
+      "coordinateX": 3828.8,
+      "coordinateY": 0.0,
+      "coordinateZ": 2694.8,
+      "scale": 3.197,
+      "modelUrl": "/models/kuraigana-island.glb",
+      "thumbnailUrl": "/thumbs/kuraigana-island.png",
+      "translations": {
+        "pt": {
+          "name": "Ilha Kuraigana (Kuraigana Island)",
+          "description": "As nuvens nunca saem daqui. Houve um reino neste lugar, Shikkearu, até que uma guerra o esvaziou. Sobraram ruínas, chão molhado, morros que se enrolam como ondas e um castelo com uma luz só acesa."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "amazon-lily",
+          "events": [
+            {
+              "title": "The Lord of the Castle",
+              "description": "Perona, a girl who controls ghosts, was sent flying here from the other side of the sea and found the castle empty. Then a wounded swordsman fell from the sky, and she bandaged him. It was Zoro. The owner of the castle came home soon after: Mihawk, the best swordsman in the world.",
+              "characters": [
+                "zoro",
+                "mihawk"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "O Dono do Castelo",
+                  "description": "Perona, uma garota que controla fantasmas, foi arremessada para cá do outro lado do mar e encontrou o castelo vazio. Depois, um espadachim ferido caiu do céu, e ela fez os curativos. Era Zoro. O dono do castelo voltou logo em seguida: Mihawk, o melhor espadachim do mundo."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arc": "post-war",
+          "events": [
+            {
+              "title": "The Student Who Knelt",
+              "description": "The baboons of the island learned to fight by watching the war, and they use swords like soldiers. Zoro had to beat them all to be allowed to leave. Instead of leaving, he knelt before Mihawk, the man he has sworn to defeat, and asked him to teach him. Mihawk laughed. Then he understood that it was for the captain's sake, and he accepted.",
+              "characters": [
+                "zoro",
+                "mihawk"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "O Aluno que se Ajoelhou",
+                  "description": "Os babuínos da ilha aprenderam a lutar vendo a guerra e usam espadas como soldados. Zoro precisava vencer todos para poder ir embora. Em vez de partir, ajoelhou-se diante de Mihawk, o homem que jurou derrotar, e pediu que o ensinasse. Mihawk riu. Depois entendeu que era por causa do capitão e aceitou."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Baltigo",
+      "slug": "baltigo",
+      "description": "An island of white earth. The wind raises so much dust that ships pass by without seeing it. In the middle of the desert, against a pile of rocks, stands a fortress that is on no map.",
+      "coordinateX": 4479.4,
+      "coordinateY": 0.0,
+      "coordinateZ": 1532.2,
+      "scale": 3.234,
+      "modelUrl": "/models/baltigo.glb",
+      "thumbnailUrl": "/thumbs/baltigo.png",
+      "translations": {
+        "pt": {
+          "name": "Baltigo",
+          "description": "Uma ilha de terra branca. O vento levanta tanto pó que os navios passam sem vê-la. No meio do deserto, encostada numa pilha de rochas, há uma fortaleza que não está em mapa nenhum."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "post-war",
+          "events": [
+            {
+              "title": "The House of the Revolution",
+              "description": "For years, this was the headquarters of the Revolutionary Army, which wants to bring down the World Government. From here, Dragon, the most wanted man in the world, gave orders to every sea. The world had just found out that he was Luffy's father.",
+              "characters": [
+                "dragon",
+                "luffy"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "A Casa da Revolução",
+                  "description": "Durante anos, aqui foi a sede do Exército Revolucionário, que quer derrubar o Governo Mundial. Era daqui que Dragon, o homem mais procurado do mundo, dava ordens a todos os mares. O mundo tinha acabado de descobrir que ele era o pai de Luffy."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arc": "zou",
+          "events": [
+            {
+              "title": "Found",
+              "description": "One of Blackbeard's men got a call through to the fortress, and his fleet followed the signal. When the news reached the papers, Baltigo was in ruins. The revolutionaries had time to escape and set up their base somewhere else.",
+              "characters": [
+                "teach",
+                "dragon"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Encontrada",
+                  "description": "Um homem de Barba Negra conseguiu fazer uma ligação para a fortaleza, e a frota dele seguiu o sinal. Quando a notícia saiu nos jornais, Baltigo estava em ruínas. Os revolucionários tiveram tempo de fugir e montaram a base em outro lugar."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Namakura Island",
+      "slug": "namakura-island",
+      "description": "Harahettania is a country that hardly ever eats. The houses are patched with whatever is at hand, and all hope has gone into the temple and the red circle drawn in front of it.",
+      "coordinateX": 3398.4,
+      "coordinateY": 0.0,
+      "coordinateZ": 2122.6,
+      "scale": 2.224,
+      "modelUrl": "/models/namakura-island.glb",
+      "thumbnailUrl": "/thumbs/namakura-island.png",
+      "translations": {
+        "pt": {
+          "name": "Ilha Namakura (Namakura Island)",
+          "description": "Harahettania é um país que quase nunca come. As casas são remendadas com o que aparece, e toda a esperança foi parar no templo e no círculo vermelho riscado na frente dele."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "amazon-lily",
+          "events": [
+            {
+              "title": "The Demon They Asked For",
+              "description": "Kidnappers from the Longarm Tribe were taking people away, and no one was coming to help. So the villagers did a ritual to summon a demon. At that very moment a skeleton in a top hat fell from the sky into the middle of the circle. It was Brook, who had been sent flying across the world. The first thing he did was make a very rude request to the priestess.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "O Demônio que Eles Pediram",
+                  "description": "Sequestradores da tribo dos braços-longos levavam gente embora, e ninguém vinha ajudar. Então os moradores fizeram um ritual para invocar um demônio. Bem nessa hora, um esqueleto de cartola caiu do céu no meio do círculo. Era Brook, que tinha sido arremessado através do mundo. A primeira coisa que fez foi um pedido muito mal-educado à sacerdotisa."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arc": "post-war",
+          "events": [
+            {
+              "title": "A Song and a Fight",
+              "description": "When the kidnappers came back, Brook played, and the people who had only prayed until then went out and won. Afterwards he freed three prisoners, because nobody should live in a cage. The three tied him up and carried him off to Kenzan Island to show him for money. The village lit the circle again, this time to bring back its demon.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "Uma Canção e uma Briga",
+                  "description": "Quando os sequestradores voltaram, Brook tocou, e o povo que até então só rezava saiu para lutar e venceu. Depois, ele soltou três prisioneiros, porque ninguém deve viver numa jaula. Os três o amarraram e o levaram para a Ilha Kenzan, para exibi-lo por dinheiro. A vila acendeu o círculo outra vez, agora para trazer o seu demônio de volta."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Guanhao",
+      "slug": "guanhao",
+      "description": "An old tower without a roof, with a tree growing on top. Below it there is a yard full of wooden posts, worn down by the blows of very small hands.",
+      "coordinateX": 3360.2,
+      "coordinateY": 0.0,
+      "coordinateZ": 1502.7,
+      "scale": 2.111,
+      "modelUrl": "/models/guanhao.glb",
+      "thumbnailUrl": "/thumbs/guanhao.png",
+      "translations": {
+        "pt": {
+          "name": "Guanhao",
+          "description": "Uma torre antiga, sem telhado, com uma árvore crescendo no topo. Embaixo há um pátio cheio de postes de madeira, gastos pelos golpes de mãos muito pequenas."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "enies-lobby",
+          "events": [
+            {
+              "title": "The School without a Name",
+              "description": "The World Government has a group of agents who officially don't exist, and this is where they learned to kill. They arrived as children. Rob Lucci, the most dangerous of them all, was born here. The training has never stopped, and there are always new children in the yard.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "A Escola sem Nome",
+                  "description": "O Governo Mundial tem um grupo de agentes que oficialmente não existe, e foi aqui que eles aprenderam a matar. Chegaram crianças. Rob Lucci, o mais perigoso de todos, nasceu aqui. O treinamento nunca parou, e sempre há crianças novas no pátio."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pepe Kingdom",
+      "slug": "pepe-kingdom",
+      "description": "Plowed fields where nothing grows, round granaries with nothing inside and a river of dry mud. Every year more than a thousand people die of hunger here.",
+      "coordinateX": 3368.8,
+      "coordinateY": 0.0,
+      "coordinateZ": 2739.3,
+      "scale": 2.654,
+      "modelUrl": "/models/pepe-kingdom.glb",
+      "thumbnailUrl": "/thumbs/pepe-kingdom.png",
+      "translations": {
+        "pt": {
+          "name": "Reino de Pepe (Pepe Kingdom)",
+          "description": "Campos arados em que nada cresce, celeiros redondos sem nada dentro e um rio de barro seco. Todo ano, mais de mil pessoas morrem de fome aqui."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "egghead",
+          "events": [
+            {
+              "title": "The Price of a Good Man",
+              "description": "The Cross Guild, Buggy's organization, pays rewards for Marines, the way the government does for pirates. In this kingdom, a man with a starving family killed T-Bone, an officer known for his kindness, and collected the money. The Guild gave him shelter. In the Marines, everyone understood that from now on any hungry person could be an enemy.",
+              "characters": [
+                "buggy"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "O Preço de um Homem Bom",
+                  "description": "A Cross Guild, a organização de Buggy, paga recompensas por homens da Marinha, como o governo faz com piratas. Neste reino, um homem com a família faminta matou T-Bone, um oficial conhecido pela bondade, e recebeu o dinheiro. A Guild lhe deu abrigo. Na Marinha, todos entenderam que, dali em diante, qualquer pessoa com fome podia ser um inimigo."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Standing Kingdom",
+      "slug": "standing-kingdom",
+      "description": "Seven long docks and hardly a ship in sight. Above the orange roofs stands the palace, in the shape of an egg balanced on its end.",
+      "coordinateX": 4429.7,
+      "coordinateY": 0.0,
+      "coordinateZ": 2791.6,
+      "scale": 2.319,
+      "modelUrl": "/models/standing-kingdom.glb",
+      "thumbnailUrl": "/thumbs/standing-kingdom.png",
+      "translations": {
+        "pt": {
+          "name": "Reino de Standing (Standing Kingdom)",
+          "description": "Sete docas compridas e quase nenhum navio à vista. Acima dos telhados cor de laranja fica o palácio, em forma de um ovo equilibrado em pé."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "dressrosa",
+          "events": [
+            {
+              "title": "The Fleet That Didn't Come Back",
+              "description": "Orlumbus was an explorer, and the king of this land made him admiral of fifty-six ships. In Dressrosa he fought beside Luffy, and he liked it so much that he took the whole fleet with him to be pirates. His flag is a skull inside a broken egg.",
+              "characters": [
+                "luffy"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "A Frota que Não Voltou",
+                  "description": "Orlumbus era um explorador, e o rei desta terra fez dele almirante de cinquenta e seis navios. Em Dressrosa, lutou ao lado de Luffy e gostou tanto que levou a frota inteira para a pirataria. A bandeira dele é uma caveira dentro de um ovo quebrado."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Momoiro Island",
+      "slug": "momoiro-island",
+      "description": "An island in the shape of a heart, where everything is pink: the sand, the woods and even the animals. In the middle rises a castle with hearts on top of the towers, in a kingdom where everyone lives as they please.",
+      "coordinateX": 4875.6,
+      "coordinateY": 0.0,
+      "coordinateZ": 1701.7,
+      "scale": 2.48,
+      "modelUrl": "/models/momoiro-island.glb",
+      "thumbnailUrl": "/thumbs/momoiro-island.png",
+      "translations": {
+        "pt": {
+          "name": "Ilha Momoiro (Momoiro Island)",
+          "description": "Uma ilha em forma de coração, onde tudo é cor-de-rosa: a areia, a mata e até os bichos. No meio se ergue um castelo com corações no alto das torres, num reino em que cada um vive como quer."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "amazon-lily",
+          "events": [
+            {
+              "title": "The Cook Who Ran",
+              "description": "When Kuma scattered the crew across the world, Sanji landed here, in the Kingdom of Kamabakka. Everyone wanted him to put on a dress and stay. He ran, and they ran after him, in high heels and faster than he expected. He was sure that he had fallen into hell.",
+              "characters": [
+                "sanji"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "O Cozinheiro que Corria",
+                  "description": "Quando Kuma espalhou o bando pelo mundo, Sanji caiu aqui, no Reino de Kamabakka. Todos queriam que ele pusesse um vestido e ficasse. Ele correu, e correram atrás dele, de salto alto e mais rápido do que esperava. Tinha certeza de ter caído no inferno."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arc": "post-war",
+          "events": [
+            {
+              "title": "Ninety-Nine Recipes",
+              "description": "The secret of the kingdom is in the kitchen: dishes that make whoever eats them stronger. Queen Ivankov, a revolutionary, set the conditions. Ninety-nine masters each keep a recipe, and Sanji would have to beat them one by one to learn it. He had two years to go back to his friends with something better to put on the table.",
+              "characters": [
+                "sanji"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Noventa e Nove Receitas",
+                  "description": "O segredo do reino está na cozinha: pratos que deixam mais forte quem os come. Ivankov, que reina ali e é da revolução, deu as condições. Noventa e nove mestres guardam uma receita cada, e Sanji teria de vencê-los um a um para aprendê-la. Tinha dois anos para voltar aos amigos com algo melhor para pôr na mesa."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arc": "reverie",
+          "events": [
+            {
+              "title": "The New House of the Revolution",
+              "description": "After Blackbeard's men destroyed Baltigo, Dragon needed another base. Ivankov opened the doors of the kingdom. Since then, the war against the World Government has been planned here, among hearts and pink trees.",
+              "characters": [
+                "dragon"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "A Nova Casa da Revolução",
+                  "description": "Depois que os homens de Barba Negra destruíram Baltigo, Dragon precisou de outra base. Ivankov abriu as portas do reino. Desde então, a guerra contra o Governo Mundial é planejada aqui, entre corações e árvores cor-de-rosa."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Karakuri Island",
+      "slug": "karakuri-island",
+      "description": "Snow all year round, pine trees, and a small wooden town that a genius left behind. At the foot of the mountains, a laboratory made of tanks and pipes has its door nailed shut, with his name painted on top.",
+      "coordinateX": 5399.1,
+      "coordinateY": 0.0,
+      "coordinateZ": 1458.9,
+      "scale": 2.883,
+      "modelUrl": "/models/karakuri-island.glb",
+      "thumbnailUrl": "/thumbs/karakuri-island.png",
+      "translations": {
+        "pt": {
+          "name": "Ilha Karakuri (Karakuri Island)",
+          "description": "Neve o ano inteiro, pinheiros e uma cidadezinha de madeira que um gênio deixou para trás. Ao pé das montanhas, um laboratório feito de tanques e canos tem a porta pregada, com o nome dele pintado em cima."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "amazon-lily",
+          "events": [
+            {
+              "title": "Where Vegapunk Was Born",
+              "description": "This is Baldimore, the land where Vegapunk was born, the greatest scientist in the world. As a young man, he dreamed of heating the whole island from under the ground so that nobody would be cold. He didn't finish. Franky landed here when Kuma scattered the crew, and the first animal that he met was half dog, half machine.",
+              "characters": [
+                "franky"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Onde Vegapunk Nasceu",
+                  "description": "Esta é Baldimore, a terra natal de Vegapunk, o maior cientista do mundo. Quando jovem, ele sonhou em aquecer a ilha inteira por baixo do chão, para que ninguém sentisse frio. Não terminou. Franky caiu aqui quando Kuma espalhou o bando, e o primeiro bicho que encontrou era metade cachorro, metade máquina."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arc": "post-war",
+          "events": [
+            {
+              "title": "The Skull Button",
+              "description": "In the laboratory, Franky found plans two hundred years ahead of their time. He also found a button with a skull on it and thought that it had to do with pirates. It was the self-destruct button. The explosion went down in history as the Nightmare of Baldimore. In the part that was left standing, he found other plans, and he spent two years rebuilding himself with them.",
+              "characters": [
+                "franky"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "O Botão da Caveira",
+                  "description": "No laboratório, Franky achou projetos duzentos anos à frente do seu tempo. Achou também um botão com uma caveira e pensou que tinha a ver com piratas. Era o da autodestruição. A explosão entrou para a história como o Pesadelo de Baldimore. Na parte que ficou de pé, encontrou outros projetos e passou dois anos se refazendo com eles."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pants Hazard",
+      "slug": "pants-hazard",
+      "description": "A stone tower with a mushroom cap covered in hearts, and a village of pointed houses around it, decorated with little flags. The people are kind. Only their taste in hats keeps visitors away.",
+      "coordinateX": 5329.5,
+      "coordinateY": 0.0,
+      "coordinateZ": 1794.1,
+      "scale": 2.231,
+      "modelUrl": "/models/pants-hazard.glb",
+      "thumbnailUrl": "/thumbs/pants-hazard.png",
+      "translations": {
+        "pt": {
+          "name": "Pants Hazard",
+          "description": "Uma torre de pedra com chapéu de cogumelo coberto de corações e, em volta, uma vila de casas pontudas, enfeitada de bandeirinhas. O povo é gentil. Só o gosto para chapéus é que afasta as visitas."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "egghead",
+          "events": [
+            {
+              "title": "The Other Genius of the Family",
+              "description": "Here everyone wears women's underwear on their head, and nobody thinks it's strange. The rest of the world does, and prefers to keep its distance. This is the home of Vegapants, a cousin of Vegapunk. The author told this himself, answering a reader's letter.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "O Outro Gênio da Família",
+                  "description": "Aqui todo mundo usa roupa de baixo feminina na cabeça, e ninguém acha estranho. O resto do mundo acha e prefere manter distância. É a casa de Vegapants, primo de Vegapunk. Quem contou foi o próprio autor, ao responder à carta de um leitor."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pucci",
+      "slug": "pucci",
+      "description": "The city of good food. The bay is lined with restaurants, every house has a chimney going and the market never closes. The sea train arrives full of hungry people.",
+      "coordinateX": 5001.9,
+      "coordinateY": 0.0,
+      "coordinateZ": 2148.0,
+      "scale": 2.783,
+      "modelUrl": "/models/pucci.glb",
+      "thumbnailUrl": "/thumbs/pucci.png",
+      "translations": {
+        "pt": {
+          "name": "Pucci",
+          "description": "A cidade da boa comida. A baía é cercada de restaurantes, toda casa tem uma chaminé acesa, e o mercado nunca fecha. O trem do mar chega cheio de gente com fome."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "water-7",
+          "events": [
+            {
+              "title": "A Stop on the Sea Train",
+              "description": "Pucci was one of the three towns that Tom promised to link to Water 7 when he asked for time to build his train. Before the rails, a storm was enough to cut it off from its neighbors. Now people come from far away just to have lunch.",
+              "characters": [
+                "tom"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Uma Parada do Trem do Mar",
+                  "description": "Pucci foi uma das três cidades que Tom prometeu ligar a Water 7 quando pediu tempo para construir o trem. Antes dos trilhos, bastava uma tempestade para separá-la das vizinhas. Hoje vem gente de longe só para almoçar."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "San Faldo",
+      "slug": "san-faldo",
+      "description": "The city of carnival. There is a striped tent, an avenue for the parade and little flags from one roof to the next. The houses are of every color, so that no day looks gray.",
+      "coordinateX": 4986.3,
+      "coordinateY": 0.0,
+      "coordinateZ": 2560.3,
+      "scale": 2.637,
+      "modelUrl": "/models/san-faldo.glb",
+      "thumbnailUrl": "/thumbs/san-faldo.png",
+      "translations": {
+        "pt": {
+          "name": "San Faldo",
+          "description": "A cidade do carnaval. Há uma tenda listrada, uma avenida para o desfile e bandeirinhas de um telhado ao outro. As casas são de todas as cores, para que nenhum dia pareça cinzento."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "water-7",
+          "events": [
+            {
+              "title": "Masks from the Next Island",
+              "description": "When the crew arrived in Water 7, the shops were selling masks, and people were walking around in costume. They came from San Faldo, or were on their way there: it's only a train ride away. In that crowd, a man in a mask could pass by without anyone noticing.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "Máscaras da Ilha ao Lado",
+                  "description": "Quando o bando chegou a Water 7, as lojas vendiam máscaras, e havia gente fantasiada na rua. Vinham de San Faldo, ou estavam a caminho: é só uma viagem de trem. No meio daquela multidão, um homem mascarado podia passar sem que ninguém notasse."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "St. Poplar",
+      "slug": "st-poplar",
+      "description": "The town of the spring queen, warm all year round. In the square, a tall fountain ends in a stone flower, and the trees are always in bloom. In the harbor is the biggest timber market in the region, and pirates know it.",
+      "coordinateX": 5448.4,
+      "coordinateY": 0.0,
+      "coordinateZ": 2746.8,
+      "scale": 2.563,
+      "modelUrl": "/models/st-poplar.glb",
+      "thumbnailUrl": "/thumbs/st-poplar.png",
+      "translations": {
+        "pt": {
+          "name": "St. Poplar",
+          "description": "A cidade da rainha da primavera, quente o ano inteiro. Na praça, uma fonte alta termina numa flor de pedra, e as árvores estão sempre floridas. No porto fica o grande mercado de madeira da região, e os piratas sabem disso."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "sabaody-archipelago",
+          "events": [
+            {
+              "title": "The Killers Who Swept the Streets",
+              "description": "After Enies Lobby fell, the CP9 agents arrived here on foot, walking along the train tracks, with Lucci unconscious. They had no money for the hospital. So the most feared killers in the world swept streets, washed roofs and performed in the square. When Lucci got better, pirates attacked the town, and the group saved it. But they did it so cruelly that the people were frightened, and they had to leave. They planted the flower that they had been given as thanks.",
+              "characters": [
+                "lucci",
+                "kaku",
+                "kalifa",
+                "blueno",
+                "jabra",
+                "kumadori",
+                "fukurou"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Os Assassinos que Varriam a Rua",
+                  "description": "Depois da queda de Enies Lobby, os agentes da CP9 chegaram aqui a pé, andando pelos trilhos do trem, com Lucci desacordado. Não tinham dinheiro para o hospital. Então os assassinos mais temidos do mundo varreram rua, lavaram telhado e se apresentaram na praça. Quando Lucci melhorou, piratas atacaram a cidade, e o grupo a salvou. Mas foi com tanta crueldade que o povo teve medo, e eles precisaram partir. Antes, plantaram a flor que tinham ganhado como agradecimento."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Weatheria",
+      "slug": "weatheria",
+      "description": "An island of cloud that people built, in steps, like a cake with grass on top. Scientists who study the weather live here, among pinwheels, balloons and a rainbow that never goes out. It has no fixed address: it drifts around the world with the wind, and it may be anywhere when you look for it.",
+      "coordinateX": -1560.0,
+      "coordinateY": 130.0,
+      "coordinateZ": 1470.9,
+      "scale": 2.375,
+      "modelUrl": "/models/weatheria.glb",
+      "thumbnailUrl": "/thumbs/weatheria.png",
+      "translations": {
+        "pt": {
+          "name": "Weatheria",
+          "description": "Uma ilha de nuvem feita por gente, em andares, como um bolo com grama em cima. Nela vivem cientistas que estudam o tempo, entre cata-ventos, balões e um arco-íris que nunca se apaga. Não tem endereço fixo: vaga pelo mundo com o vento e pode estar em qualquer parte quando alguém a procura."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "amazon-lily",
+          "events": [
+            {
+              "title": "The Girl Who Fell from the Sky",
+              "description": "Nami fell here when Kuma scattered the crew, and woke up in the house of an old man with a very long beard. Haredas showed her a rope with knots: untie one, and a breeze comes out. It was a lifetime of science, and he was proud of it. Nami only wanted to know how to get back. But the island goes wherever the wind takes it.",
+              "characters": [
+                "nami"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "A Moça que Caiu do Céu",
+                  "description": "Nami caiu aqui quando Kuma espalhou o bando e acordou na casa de um velho de barba compridíssima. Haredas lhe mostrou uma corda com nós: desfaça um, e sai uma brisa. Era a ciência de uma vida inteira, e ele se orgulhava disso. Nami só queria saber como voltar. Mas a ilha vai para onde o vento leva."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arc": "post-war",
+          "events": [
+            {
+              "title": "The Storms Ahead",
+              "description": "First she robbed the scientists, was locked up and escaped with Haredas as a hostage. Then she read Luffy's message in the newspaper and came back. The weather of the New World doesn't obey any rule that she knows, and her captain has no sense of direction. She cried a few fake tears, threatened to jump, and they agreed to teach her. She had two years to learn the sky.",
+              "characters": [
+                "nami",
+                "luffy"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "As Tempestades que Vêm",
+                  "description": "Primeiro ela roubou os cientistas, foi trancada e fugiu com Haredas de refém. Depois leu no jornal a mensagem de Luffy e voltou. O tempo do Novo Mundo não obedece a nenhuma regra que ela conheça, e o capitão não tem senso de direção. Chorou umas lágrimas falsas, ameaçou pular, e eles aceitaram ensiná-la. Tinha dois anos para aprender o céu."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arc": "return-to-sabaody",
+          "events": [
+            {
+              "title": "Rain at the Right Time",
+              "description": "Two years later, the island brought Nami back to Sabaody. The crew was running to the ship with the Marines behind it when a cloud stopped overhead and it began to pour, only there. Wet gunpowder doesn't fire. It was Haredas and his friends saying goodbye.",
+              "characters": [
+                "nami"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Chuva na Hora Certa",
+                  "description": "Dois anos depois, a ilha levou Nami de volta a Sabaody. O bando corria para o navio com a Marinha atrás quando uma nuvem parou lá em cima e começou a chover forte, só ali. Pólvora molhada não dispara. Eram Haredas e os amigos se despedindo."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lulusia Kingdom",
+      "slug": "lulusia-kingdom",
+      "description": "A small kingdom squeezed between the mountains and the sea. The castle, with its red towers, looks down from the hill, and the town lives around a long wooden pier. There are cows on the slopes and fresh milk every morning. Its people are used to paying dearly for the peace that they have.",
+      "coordinateX": 6189.9,
+      "coordinateY": 0.0,
+      "coordinateZ": 1886.0,
+      "scale": 2.855,
+      "modelUrl": "/models/lulusia-kingdom.glb",
+      "thumbnailUrl": "/thumbs/lulusia-kingdom.png",
+      "translations": {
+        "pt": {
+          "name": "Reino de Lulusia",
+          "description": "Um reino pequeno, apertado entre as montanhas e o mar. O castelo de torres vermelhas olha do alto do morro, e a vila vive em volta de um cais comprido de madeira. Há vacas nas encostas e leite fresco toda manhã. O povo está acostumado a pagar caro pela paz que tem."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "skypiea",
+          "events": [
+            {
+              "title": "The Milkmaid by the River",
+              "description": "Moda sells milk. One day she pulled a man with a hat out of the river, half drowned: it was Ace, on the trail of Blackbeard. She gave him a bed, food and a favor to ask. She had written a letter to her parents, who cook for the Marines, and there was nobody to take it. A pirate wanted all over the world became a postman.",
+              "characters": [
+                "ace"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "A Leiteira do Rio",
+                  "description": "Moda vende leite. Um dia tirou do rio um homem de chapéu, meio afogado: era Ace, na pista de Barba Negra. Ela lhe deu cama, comida e um pedido. Tinha escrito uma carta aos pais, que cozinham para a Marinha, e não havia quem levasse. Um pirata procurado no mundo inteiro virou carteiro."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arc": "reverie",
+          "events": [
+            {
+              "title": "Pick Up Your Weapons",
+              "description": "Pirates looted the town while the kingdom's soldiers were far away, escorting the king. Those who came to help weren't the Marines: they were the commanders of the Revolutionary Army. They could have done everything alone. Instead, they handed the weapons to the people and told them that whoever wants to be free has to fight. Moda was the first to hit the captain on the head.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "Peguem as Suas Armas",
+                  "description": "Piratas saquearam a vila enquanto os soldados do reino estavam longe, na escolta do rei. Quem veio ajudar não foi a Marinha: foram os comandantes do Exército Revolucionário. Podiam ter feito tudo sozinhos. Em vez disso, puseram as armas na mão do povo e disseram que quem quer ser livre precisa lutar. Moda foi a primeira a acertar a cabeça do capitão."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arc": "egghead",
+          "events": [
+            {
+              "title": "Erased from the Map",
+              "description": "The people rose up against their king, and Sabo passed through here with a secret about who really rules the world. He was telling it by Den Den Mushi when the sky turned dark, without a cloud. A light fell. Where there had been a kingdom, there was a hole in the sea. The Marines received orders to say that Lulusia never existed.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "Apagado do Mapa",
+                  "description": "O povo se levantou contra o rei, e Sabo passou por aqui com um segredo sobre quem governa o mundo de verdade. Contava-o por Den Den Mushi quando o céu escureceu, sem nenhuma nuvem. Uma luz caiu. Onde havia um reino, ficou um buraco no mar. A Marinha recebeu ordem de dizer que Lulusia nunca existiu."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "G-2",
+      "slug": "g-2",
+      "description": "A Marine base in the shape of a tower, with five floors that get narrower as they go up and the name in big letters at the entrance. Around it, trees and four lookout towers. The vice admiral in charge prefers to bend the rules a little than to break people. The only complaint is about the coffee.",
+      "coordinateX": 7009.5,
+      "coordinateY": 0.0,
+      "coordinateZ": 1422.1,
+      "scale": 2.056,
+      "modelUrl": "/models/g-2.glb",
+      "thumbnailUrl": "/thumbs/g-2.png",
+      "translations": {
+        "pt": {
+          "name": "G-2",
+          "description": "Uma base da Marinha em forma de torre, com cinco andares que afinam para o alto e o nome em letras grandes na entrada. Em volta, árvores e quatro torres de vigia. O vice-almirante no comando prefere dobrar um pouco as regras a quebrar as pessoas. A única queixa é do café."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "skypiea",
+          "events": [
+            {
+              "title": "A Postman in Uniform",
+              "description": "Ace knocked out a Marine, put on his uniform and walked in to deliver Moda's letter. While he was looking for the right person, pirates set fire to a ship with secret documents, and he jumped aboard to pull a man out. He took the papers too, and in them he found what he was looking for: news of Blackbeard. The letter arrived. Since then, Vice Admiral Comil's coffee has come with fresh milk from Lulusia.",
+              "characters": [
+                "ace"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Um Carteiro de Farda",
+                  "description": "Ace derrubou um marinheiro, vestiu a farda dele e entrou para entregar a carta de Moda. Enquanto procurava a pessoa certa, piratas puseram fogo num navio com documentos secretos, e ele pulou a bordo para tirar um homem de lá. Levou também os papéis e neles achou o que procurava: notícia de Barba Negra. A carta chegou. Desde então, o café do vice-almirante Comil vem com leite fresco de Lulusia."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Asshina Gainone Kingdom",
+      "slug": "asshina-gainone-kingdom",
+      "description": "The land of the people with long legs. Everything here is stretched upward: the houses, the doors, the tables, even the trees. A visitor of ordinary size needs a ladder to sit down to dinner. From outside, the kingdom looks like a bundle of narrow towers with straw roofs.",
+      "coordinateX": 6719.1,
+      "coordinateY": 0.0,
+      "coordinateZ": 2855.1,
+      "scale": 2.55,
+      "modelUrl": "/models/asshina-gainone-kingdom.glb",
+      "thumbnailUrl": "/thumbs/asshina-gainone-kingdom.png",
+      "translations": {
+        "pt": {
+          "name": "Reino Asshina Gainone",
+          "description": "A terra do povo de pernas compridas. Tudo aqui é esticado para cima: as casas, as portas, as mesas, até as árvores. Uma visita de tamanho comum precisa de escada para se sentar e jantar. De fora, o reino parece um feixe de torres estreitas com telhado de palha."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "dressrosa",
+          "events": [
+            {
+              "title": "Legs Like Whips",
+              "description": "The Longleg Tribe comes from here. One of them, Blue Gilly, went to fight in the Dressrosa Colosseum with a martial art that is all kicks: his legs snap like whips and reach where nobody expects. He was knocking down one opponent after another in Block B until an old king threw a single punch, and almost the whole ring went down with him.",
+              "characters": [],
+              "translations": {
+                "pt": {
+                  "title": "Pernas como Chicotes",
+                  "description": "É daqui que vem a Tribo das Pernas Longas (Longleg Tribe). Um deles, Blue Gilly, foi lutar no Coliseu de Dressrosa com uma arte marcial feita só de chutes: as pernas estalam como chicotes e chegam aonde ninguém espera. Derrubava um adversário depois do outro no Bloco B até que um velho rei deu um único soco, e quase o ringue inteiro caiu com ele."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,883 @@
+{
+  "saga": {"id": 1, "name": "Sky Island", "slug": "sky-island", "order": 3, "translations": {"pt": {"name": "Ilha do Céu"}}},
+  "arcs": [
+    { "id": 1, "name": "Jaya", "slug": "jaya", "order": 1, "globalOrder": 12,
+      "translations": { "pt": { "name": "Jaya" } } },
+    { "id": 2, "name": "Skypiea", "slug": "skypiea", "order": 2, "globalOrder": 13,
+      "translations": { "pt": { "name": "Skypiea" } } }
+  ],
+  "islands": [
+    {
+      "id": 1, "name": "Jaya", "slug": "jaya",
+      "description": "A spring island covered in forest, with a straight cliff to the north, as if something had been cut off. In the western bay lies Mock Town, where pirates spend their loot and nobody calls the Marines. On the cliff, far from everyone, stands a castle that is only a painted board.",
+      "coordinateX": 1899.7, "coordinateY": 0, "coordinateZ": 2395,
+      "rotationY": 0, "scale": 4.596,
+      "modelUrl": "/models/jaya.glb", "thumbnailUrl": "/thumbs/jaya.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Jaya",
+          "description": "Uma ilha de primavera coberta de mata, com um paredão reto ao norte, como se algo tivesse sido cortado dali. Na baía do oeste fica Mock Town, onde piratas gastam o que roubaram e ninguém chama a Marinha. Na beira do paredão, longe de todos, há um castelo que é só uma tábua pintada."
+        }
+      }
+    },
+    {
+      "id": 2, "name": "Angel Island", "slug": "angel-island",
+      "description": "A town built on clouds, ten thousand meters above the sea. The ground gives way under your feet like a mattress, the houses are round and pale, and everyone has a small pair of wings on their back. Across the white water stands a dark forest. The people here look at it and lower their voices.",
+      "coordinateX": 2748.8, "coordinateY": 220, "coordinateZ": 2198.7,
+      "rotationY": 0, "scale": 2.023,
+      "modelUrl": "/models/angel-island.glb", "thumbnailUrl": "/thumbs/angel-island.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Ilha do Anjo",
+          "description": "Uma cidade construída sobre nuvens, dez mil metros acima do mar. O chão afunda debaixo dos pés como um colchão, as casas são claras e redondas, e todo mundo tem um par de asinhas nas costas. Do outro lado da água branca há uma floresta escura. Os moradores olham para ela e abaixam a voz."
+        }
+      }
+    },
+    {
+      "id": 3, "name": "Upper Yard", "slug": "upper-yard",
+      "description": "The only real land in the sky, and forbidden to everyone. The trees have swallowed whole ruins, rivers of cloud run between the roots, and something very large slides around among the trunks. Two peoples have been killing each other over this soil for four hundred years. Now it has only one owner, who calls himself God.",
+      "coordinateX": 2557, "coordinateY": 220, "coordinateZ": 2067.1,
+      "rotationY": 0, "scale": 5.056,
+      "modelUrl": "/models/upper-yard.glb", "thumbnailUrl": "/thumbs/upper-yard.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Upper Yard",
+          "description": "A única terra de verdade no céu, proibida para todos. As árvores engoliram ruínas inteiras, rios de nuvem correm entre as raízes, e alguma coisa muito grande desliza no meio dos troncos. Dois povos se matam por este chão há quatrocentos anos. Hoje ele tem um dono só, que se chama de Deus."
+        }
+      }
+    },
+    {
+      "id": 4, "name": "Shandora", "slug": "shandora",
+      "description": "The city of gold that Noland described and no one ever found. It lies under the clouds of Upper Yard, with its stepped pyramid still standing and its streets covered in vines. Beside it, a beanstalk climbs so high that you can't see the end. The gold is gone. What the Shandia are looking for is the sound of a bell.",
+      "coordinateX": 2595.6, "coordinateY": 220, "coordinateZ": 2019.4,
+      "rotationY": 0, "scale": 2.365,
+      "modelUrl": "/models/shandora.glb", "thumbnailUrl": "/thumbs/shandora.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Shandora",
+          "description": "A cidade de ouro que Noland descreveu e ninguém nunca achou. Fica debaixo das nuvens de Upper Yard, com a pirâmide de degraus ainda de pé e as ruas cobertas de trepadeiras. Ao lado, um pé de feijão sobe tão alto que não se vê o fim. O ouro já não está aqui. O que os Shandia procuram é o som de um sino."
+        }
+      }
+    }
+  ],
+  "arcIslands": [
+    { "id": 1, "arcId": 1, "islandId": 1, "order": 1 },
+    { "id": 2, "arcId": 2, "islandId": 2, "order": 1 },
+    { "id": 3, "arcId": 2, "islandId": 3, "order": 2 },
+    { "id": 4, "arcId": 2, "islandId": 4, "order": 3 }
+  ],
+  "characterVersions": [
+    {
+      "id": 1, "characterId": 74, "arcId": 1,
+      "alias": "Mont Blanc Cricket", "epithet": "", "bounty": 25000000, "status": "Alive",
+      "factionId": 18, "imageUrl": "/portraits/cricket-1.png",
+      "description": "He hated his ancestor for making the whole family a joke. By chance, his own ship brought him to the place where Noland said the city was, and he stayed. Every dive hurts him more, and he goes down again. The painted castle in front of his house is all show. He is not.",
+      "translations": {
+        "pt": {
+          "alias": "Mont Blanc Cricket", "epithet": "",
+          "description": "Odiava o antepassado que fez da família inteira uma piada. Por acaso, o próprio navio o levou ao lugar em que Noland dizia ter visto a cidade, e ele ficou. Cada mergulho o machuca mais, e ele desce de novo. O castelo pintado na frente da casa é só fachada. Ele, não."
+        }
+      }
+    },
+    {
+      "id": 2, "characterId": 75, "arcId": 1,
+      "alias": "Bellamy", "epithet": "The Hyena", "bounty": 55000000, "status": "Alive",
+      "factionId": 17, "imageUrl": "/portraits/bellamy-1.png",
+      "description": "A young captain with a price on his head and a crew that laughs when he laughs. The Spring-Spring Fruit turns his legs into springs. He thinks sky islands and cities of gold are stories for fools, and that a pirate should want only what he can take today.",
+      "translations": {
+        "pt": {
+          "alias": "Bellamy", "epithet": "A Hiena",
+          "description": "Um capitão jovem, com a cabeça a prêmio e um bando que ri quando ele ri. A Fruta da Mola (Spring-Spring Fruit) transforma as pernas dele em molas. Acha que ilhas do céu e cidades de ouro são história para tolos, e que um pirata só deve querer o que dá para tomar hoje."
+        }
+      }
+    },
+    {
+      "id": 3, "characterId": 76, "arcId": 1,
+      "alias": "Sarquiss", "epithet": "Big Knife", "bounty": 38000000, "status": "Alive",
+      "factionId": 17, "imageUrl": "/portraits/sarquiss-1.png",
+      "description": "Bellamy's right hand, always in a fur coat and dark glasses, always the first to join in the joke. After the punch, he asks his captain to stop playing around and get up. The captain doesn't move.",
+      "translations": {
+        "pt": {
+          "alias": "Sarquiss", "epithet": "Faca Grande (Big Knife)",
+          "description": "O braço direito de Bellamy, sempre de casaco de pele e óculos escuros, sempre o primeiro a entrar na piada. Depois do soco, pede que o capitão pare de brincadeira e se levante. O capitão não se mexe."
+        }
+      }
+    },
+    {
+      "id": 4, "characterId": 77, "arcId": 1,
+      "alias": "Marshall D. Teach", "epithet": "Blackbeard", "bounty": null, "status": "Alive",
+      "factionId": 19, "imageUrl": "/portraits/teach-1.png",
+      "description": "A loud man with missing teeth, who finds the pie delicious in the same bar where Luffy finds it awful. He believes in dreams and in luck, and he says so in the middle of the street. He is also Blackbeard, the man Ace is hunting. Luffy only finds that out when he has come to take him.",
+      "translations": {
+        "pt": {
+          "alias": "Marshall D. Teach", "epithet": "Barba Negra",
+          "description": "Um homem barulhento, a quem faltam dentes, que acha a torta uma delícia no mesmo bar em que Luffy a acha horrível. Acredita em sonhos e em sorte e diz isso no meio da rua. É também Barba Negra, o homem que Ace persegue. Luffy só descobre quando ele já veio buscá-lo."
+        }
+      }
+    },
+    {
+      "id": 5, "characterId": 78, "arcId": 1,
+      "alias": "Masira", "epithet": "Salvage King", "bounty": 23000000, "status": "Alive",
+      "factionId": 18, "imageUrl": "/portraits/masira-1.png",
+      "description": "He pulls sunken ships out of the sea with his bare hands and a very big crane. If you say he looks like a monkey, he thanks you. He grew up on the tales of Noland, and he works for Cricket without asking for a share.",
+      "translations": {
+        "pt": {
+          "alias": "Masira", "epithet": "Rei do Resgate (Salvage King)",
+          "description": "Tira navios afundados do mar com as próprias mãos e um guindaste enorme. Se alguém diz que ele parece um macaco, agradece. Cresceu com as histórias de Noland e trabalha para Cricket sem pedir parte de nada."
+        }
+      }
+    },
+    {
+      "id": 6, "characterId": 79, "arcId": 1,
+      "alias": "Shoujou", "epithet": "Sonar King", "bounty": 36000000, "status": "Alive",
+      "factionId": 18, "imageUrl": "/portraits/shoujou-1.png",
+      "description": "He explores the bottom of the sea with his voice: he shouts, and the echo tells him what is down there. The same shout can shake a ship to pieces, as the Going Merry finds out. He and Masira spend a whole night rebuilding what he broke.",
+      "translations": {
+        "pt": {
+          "alias": "Shoujou", "epithet": "Rei do Sonar (Sonar King)",
+          "description": "Explora o fundo do mar com a voz: grita, e o eco conta o que há lá embaixo. O mesmo grito pode desmontar um navio, como o Going Merry descobre. Ele e Masira passam uma noite inteira consertando o que ele quebrou."
+        }
+      }
+    },
+    {
+      "id": 7, "characterId": 1, "arcId": 1,
+      "alias": "Luffy", "epithet": "Straw Hat", "bounty": 100000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/luffy-7.png",
+      "description": "He lets a whole bar laugh at him and doesn't lift a finger. Hours later he crosses the island at night to get back a friend's gold. He never explains the difference. For him it is obvious.",
+      "translations": {
+        "pt": {
+          "alias": "Luffy", "epithet": "Chapéu de Palha",
+          "description": "Deixa um bar inteiro rir dele e não levanta um dedo. Horas depois, atravessa a ilha de madrugada para buscar o ouro de um amigo. Não explica a diferença. Para ele, é óbvia."
+        }
+      }
+    },
+    {
+      "id": 8, "characterId": 4, "arcId": 1,
+      "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": 60000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/zoro-6.png",
+      "description": "Luffy says not to fight, and he takes the beating without asking why. When Luffy goes back to settle things, Zoro stays behind, because he knows that it won't take long.",
+      "translations": {
+        "pt": {
+          "alias": "Roronoa Zoro", "epithet": "Caçador de Piratas",
+          "description": "Luffy diz para não brigar, e ele apanha sem perguntar por quê. Quando Luffy volta para acertar as contas, Zoro fica, porque sabe que não vai demorar."
+        }
+      }
+    },
+    {
+      "id": 9, "characterId": 10, "arcId": 1,
+      "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/nami-8.png",
+      "description": "Her compass points at the sky, and she trusts it more than the people who laugh. In the bar she is the one who wants them to fight. In the whirlpool she reads the wind that comes with the column of water, and that is how the ship learns to fly.",
+      "translations": {
+        "pt": {
+          "alias": "Nami", "epithet": "",
+          "description": "A bússola dela aponta para o céu, e ela confia mais na bússola do que em quem ri. No bar, é ela quem quer que os dois briguem. No redemoinho, lê o vento que sobe com a coluna de água, e é assim que o navio aprende a voar."
+        }
+      }
+    },
+    {
+      "id": 10, "characterId": 17, "arcId": 1,
+      "alias": "Usopp", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/usopp-5.png",
+      "description": "He knows the story of the Liar Noland, and it hits close to home. He would rather not go up to the sky at all. When Cricket spends the night working on their ship, he is ashamed of having been afraid.",
+      "translations": {
+        "pt": {
+          "alias": "Usopp", "epithet": "",
+          "description": "Conhece a história do Mentiroso Noland, e ela lhe toca de perto. Por ele, ninguém subiria ao céu. Quando Cricket passa a noite trabalhando no navio deles, fica com vergonha de ter tido medo."
+        }
+      }
+    },
+    {
+      "id": 11, "characterId": 22, "arcId": 1,
+      "alias": "Sanji", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/sanji-5.png",
+      "description": "He is from the North Blue, where every child hears about the Liar Noland, and he is the one who tells the others the tale. That night he cooks saury for the whole table, and enemies of that same afternoon end up singing together.",
+      "translations": {
+        "pt": {
+          "alias": "Sanji", "epithet": "",
+          "description": "É do North Blue, onde toda criança ouve falar do Mentiroso Noland, e é ele quem conta a história aos outros. Naquela noite, cozinha para a mesa inteira, e gente que tinha brigado à tarde acaba cantando junto."
+        }
+      }
+    },
+    {
+      "id": 12, "characterId": 60, "arcId": 1,
+      "alias": "Tony Tony Chopper", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/chopper-3.png",
+      "description": "He sees at once what is wrong with Cricket: a body that has come up from the deep too fast, too many times. He can also talk to the South Bird, and he wishes he couldn't, because of what it says.",
+      "translations": {
+        "pt": {
+          "alias": "Tony Tony Chopper", "epithet": "",
+          "description": "Percebe na hora o que Cricket tem: um corpo que subiu das profundezas rápido demais, vezes demais. Também entende o que o Pássaro do Sul diz, e preferia não entender."
+        }
+      }
+    },
+    {
+      "id": 13, "characterId": 55, "arcId": 1,
+      "alias": "Nico Robin", "epithet": "", "bounty": 79000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/miss-all-sunday-3.png",
+      "description": "The newest on board, and still a mystery to the others. While they argue, she steals a compass, buys information and comes back with a map. She remembers the name Noland from books that few people have read.",
+      "translations": {
+        "pt": {
+          "alias": "Nico Robin", "epithet": "",
+          "description": "A mais nova a bordo, e ainda um mistério para os outros. Enquanto eles discutem, ela rouba uma bússola, consegue informações e volta com um mapa. Conhece o nome de Noland de livros que pouca gente leu."
+        }
+      }
+    },
+    {
+      "id": 14, "characterId": 80, "arcId": 2,
+      "alias": "Enel", "epithet": "God", "bounty": null, "status": "Alive",
+      "factionId": 22, "imageUrl": "/portraits/enel-1.png",
+      "description": "He came from another island in the sky, which he destroyed before leaving, and took the title of God by force. The Rumble-Rumble Fruit makes him lightning, and with it he can hear every conversation in the country. He eats an apple while he decides who dies. He believes that people have no place in the sky, and that he belongs on the Moon.",
+      "translations": {
+        "pt": {
+          "alias": "Enel", "epithet": "Deus",
+          "description": "Veio de outra ilha do céu, que destruiu antes de partir, e tomou à força o título de Deus. A Fruta do Trovão (Rumble-Rumble Fruit) faz dele o próprio raio, e com ela escuta toda conversa do país. Come uma maçã enquanto decide quem morre. Acredita que gente não tem lugar no céu e que o lugar dele é na Lua."
+        }
+      }
+    },
+    {
+      "id": 15, "characterId": 81, "arcId": 2,
+      "alias": "Wyper", "epithet": "The Berserker", "bounty": null, "status": "Alive",
+      "factionId": 21, "imageUrl": "/portraits/wyper-1.png",
+      "description": "The leader of the Shandia warriors, and a descendant of Kalgara. As a boy, he was told that his ancestor died trying to ring a bell for a friend, and he has lived for that ever since. He pushes away anyone who tries to help him. In the end, he lets a stranger ring it.",
+      "translations": {
+        "pt": {
+          "alias": "Wyper", "epithet": "O Berserker",
+          "description": "O líder dos guerreiros Shandia e descendente de Kalgara. Quando menino, contaram-lhe que o antepassado morreu tentando tocar um sino para um amigo, e desde então ele vive para isso. Afasta quem tenta ajudá-lo. No fim, deixa que um estranho o toque."
+        }
+      }
+    },
+    {
+      "id": 16, "characterId": 82, "arcId": 2,
+      "alias": "Gan Fall", "epithet": "Knight of the Sky", "bounty": null, "status": "Alive",
+      "factionId": 20, "imageUrl": "/portraits/gan-fall-1.png",
+      "description": "He was God before Enel, when the word only meant the one who governs. He tried to make peace with the Shandia and lost everything. Now he grows pumpkins and rents out his lance to travelers, with his horse Pierre, who is really a bird. When it is all over, the people ask him to come back.",
+      "translations": {
+        "pt": {
+          "alias": "Gan Fall", "epithet": "Cavaleiro do Céu",
+          "description": "Foi Deus antes de Enel, quando a palavra só queria dizer quem governa. Tentou fazer as pazes com os Shandia e perdeu tudo. Hoje planta abóboras e aluga a lança a viajantes, com o cavalo Pierre, que na verdade é um pássaro. Quando tudo acaba, o povo pede que ele volte."
+        }
+      }
+    },
+    {
+      "id": 17, "characterId": 83, "arcId": 2,
+      "alias": "Conis", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 20, "imageUrl": "/portraits/conis-1.png",
+      "description": "She plays the harp on the beach and greets visitors with a smile, and she has been taught to report them. She obeys once. She can't live with it, and she becomes the first person in Skypiea to say out loud what everyone is thinking.",
+      "translations": {
+        "pt": {
+          "alias": "Conis", "epithet": "",
+          "description": "Toca harpa na praia e recebe os visitantes com um sorriso, e foi ensinada a denunciá-los. Obedece uma vez. Não consegue viver com isso e se torna a primeira pessoa de Skypiea a dizer em voz alta o que todos pensam."
+        }
+      }
+    },
+    {
+      "id": 18, "characterId": 84, "arcId": 2,
+      "alias": "Pagaya", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 20, "imageUrl": "/portraits/pagaya-1.png",
+      "description": "Conis's father, an engineer who repairs boats that run on wind. He apologizes for everything, even for being thanked. He steps in front of a bolt of lightning for his daughter and lives to apologize for that too.",
+      "translations": {
+        "pt": {
+          "alias": "Pagaya", "epithet": "",
+          "description": "Pai de Conis, um engenheiro que conserta barcos movidos a vento. Pede desculpas por tudo, até quando lhe agradecem. Entra na frente de um raio pela filha e sobrevive para se desculpar também por isso."
+        }
+      }
+    },
+    {
+      "id": 19, "characterId": 85, "arcId": 2,
+      "alias": "Aisa", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 21, "imageUrl": "/portraits/aisa-1.png",
+      "description": "A little girl who was born hearing the voices of others, and who can tell when one of them goes out. On the day of the battle, she hears them go out one after another. She has always wanted a handful of real earth, and she goes to get it alone.",
+      "translations": {
+        "pt": {
+          "alias": "Aisa", "epithet": "",
+          "description": "Uma menina que nasceu ouvindo a voz dos outros e que sabe quando uma delas se apaga. No dia da batalha, ouve uma se apagar atrás da outra. Sempre quis um punhado de terra de verdade e vai buscá-lo sozinha."
+        }
+      }
+    },
+    {
+      "id": 20, "characterId": 86, "arcId": 2,
+      "alias": "Kalgara", "epithet": "Great Warrior of Shandora", "bounty": null, "status": "Deceased",
+      "factionId": 21, "imageUrl": "/portraits/kalgara-1.png",
+      "description": "The great warrior of Shandora, four hundred years ago. He trusted no one who came from the sea, and the one man he did trust, he sent away in anger. He spent the rest of his life trying to make up for it with the sound of a bell.",
+      "translations": {
+        "pt": {
+          "alias": "Kalgara", "epithet": "Grande Guerreiro de Shandora",
+          "description": "O grande guerreiro de Shandora, há quatrocentos anos. Não confiava em ninguém que viesse do mar, e o único homem em quem confiou, ele mandou embora com raiva. Passou o resto da vida tentando consertar isso com o som de um sino."
+        }
+      }
+    },
+    {
+      "id": 21, "characterId": 87, "arcId": 2,
+      "alias": "Mont Blanc Noland", "epithet": "The Liar", "bounty": null, "status": "Deceased",
+      "factionId": 23, "imageUrl": "/portraits/noland-1.png",
+      "description": "An explorer and botanist who wrote down everything he saw, exactly as it was. He would rather be hated than let a village die, and he didn't explain the trees because he didn't want to hurt anyone. His country remembers him as the greatest liar of all time. His logbook told the truth on every page.",
+      "translations": {
+        "pt": {
+          "alias": "Mont Blanc Noland", "epithet": "O Mentiroso",
+          "description": "Um explorador e botânico que anotava tudo o que via, exatamente como era. Preferia ser odiado a deixar uma vila morrer e não explicou o caso das árvores para não magoar ninguém. Seu país se lembra dele como o maior mentiroso de todos os tempos. O diário dizia a verdade em todas as páginas."
+        }
+      }
+    },
+    {
+      "id": 22, "characterId": 88, "arcId": 2,
+      "alias": "Satori", "epithet": "Satori of the Forest", "bounty": null, "status": "Alive",
+      "factionId": 22, "imageUrl": "/portraits/satori-1.png",
+      "description": "The priest of the forest of balls, round like them, who laughs while he fights. He reads what others are about to do and treats the whole thing as a party game. Only one visitor in ten gets out of his wood.",
+      "translations": {
+        "pt": {
+          "alias": "Satori", "epithet": "Satori da Floresta",
+          "description": "O sacerdote do bosque das bolas, redondo como elas, que ri enquanto luta. Adivinha o que os outros vão fazer e trata tudo como brincadeira de festa. Só um visitante em cada dez sai do bosque dele."
+        }
+      }
+    },
+    {
+      "id": 23, "characterId": 89, "arcId": 2,
+      "alias": "Shura", "epithet": "Sky Rider", "bounty": null, "status": "Alive",
+      "factionId": 22, "imageUrl": "/portraits/shura-1.png",
+      "description": "The priest of the ordeal of string. He fights from the back of a giant bird, with a lance that burns, and he fills the air with threads that no one notices until it is too late. He is the first to fall when the game begins.",
+      "translations": {
+        "pt": {
+          "alias": "Shura", "epithet": "Sky Rider",
+          "description": "O sacerdote da provação dos fios. Luta montado num pássaro gigante, com uma lança que queima, e enche o ar de fios que ninguém nota até ser tarde demais. É o primeiro a cair quando o jogo começa."
+        }
+      }
+    },
+    {
+      "id": 24, "characterId": 90, "arcId": 2,
+      "alias": "Ohm", "epithet": "Sky Breeder", "bounty": null, "status": "Alive",
+      "factionId": 22, "imageUrl": "/portraits/ohm-1.png",
+      "description": "The priest of the ordeal of iron, from which no one has ever come back. He says that he kills out of pity, because as long as people live they fight over land. He has a giant dog that obeys anyone, and that is how he loses it.",
+      "translations": {
+        "pt": {
+          "alias": "Ohm", "epithet": "Sky Breeder",
+          "description": "O sacerdote da provação do ferro, da qual ninguém jamais voltou. Diz que mata por pena, porque enquanto houver gente viva vai haver briga por terra. Tem um cachorro gigante que obedece a qualquer um, e é assim que o perde."
+        }
+      }
+    },
+    {
+      "id": 25, "characterId": 91, "arcId": 2,
+      "alias": "Gedatsu", "epithet": "Sky Boss", "bounty": null, "status": "Alive",
+      "factionId": 22, "imageUrl": "/portraits/gedatsu-1.png",
+      "description": "The most dangerous priest, on the days when he remembers what he is doing. He forgets to open his eyes, to speak out loud and to breathe. He loses his fight by falling into his own swamp, and he goes right through the clouds, headfirst, toward the blue sea.",
+      "translations": {
+        "pt": {
+          "alias": "Gedatsu", "epithet": "Sky Boss",
+          "description": "O sacerdote mais perigoso, nos dias em que se lembra do que está fazendo. Esquece de abrir os olhos, de falar em voz alta e de respirar. Perde a luta ao cair no próprio pântano e atravessa as nuvens, de cabeça, rumo ao mar azul."
+        }
+      }
+    },
+    {
+      "id": 26, "characterId": 1, "arcId": 2,
+      "alias": "Luffy", "epithet": "Straw Hat", "bounty": 100000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/luffy-8.png",
+      "description": "There is no rubber in the sky, so no one there can explain him. He could leave with his friends and the gold. He stays because he promised himself that an old man would hear a bell.",
+      "translations": {
+        "pt": {
+          "alias": "Luffy", "epithet": "Chapéu de Palha",
+          "description": "No céu não existe borracha, então ninguém lá consegue explicá-lo. Poderia ir embora com os amigos e o ouro. Fica porque prometeu a si mesmo que um velho ouviria um sino."
+        }
+      }
+    },
+    {
+      "id": 27, "characterId": 4, "arcId": 2,
+      "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": 60000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/zoro-7.png",
+      "description": "He doesn't believe in God, and he says so to God's face. He gets lost, is carried off by a bird, and still arrives where the strongest are. Here he learns to send his cut farther than his swords can reach.",
+      "translations": {
+        "pt": {
+          "alias": "Roronoa Zoro", "epithet": "Caçador de Piratas",
+          "description": "Não acredita em Deus e diz isso na cara dele. Perde-se, é levado por um pássaro e, mesmo assim, chega aonde estão os mais fortes. Aqui aprende a mandar o corte mais longe do que as espadas alcançam."
+        }
+      }
+    },
+    {
+      "id": 28, "characterId": 10, "arcId": 2,
+      "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/nami-9.png",
+      "description": "She comes up for the gold, and she is the only one who can ride the little boats of the sky. To stay alive, she tells Enel that she will go with him. When she has to choose, she jumps: a world with no friends in it is worth nothing, not even full of treasure.",
+      "translations": {
+        "pt": {
+          "alias": "Nami", "epithet": "",
+          "description": "Sobe atrás do ouro e é a única que sabe pilotar os barquinhos do céu. Para continuar viva, diz a Enel que vai com ele. Na hora de escolher, salta: um mundo sem amigos não vale nada, nem cheio de tesouro."
+        }
+      }
+    },
+    {
+      "id": 29, "characterId": 17, "arcId": 2,
+      "alias": "Usopp", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/usopp-6.png",
+      "description": "He is convinced that he will die up here, and he keeps a list of reasons. He gets on Enel's ship anyway. Before leaving, he trades rubber bands for shells that will be worth more than any gun.",
+      "translations": {
+        "pt": {
+          "alias": "Usopp", "epithet": "",
+          "description": "Tem certeza de que vai morrer aqui em cima e guarda uma lista de motivos. Sobe no navio de Enel mesmo assim. Antes de ir embora, troca elásticos por conchas que vão valer mais do que qualquer arma."
+        }
+      }
+    },
+    {
+      "id": 30, "characterId": 22, "arcId": 2,
+      "alias": "Sanji", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/sanji-6.png",
+      "description": "He is struck by lightning twice on the same day, both times for standing in front of someone. The second time, he had already done what he went there to do. He lights a cigarette before he falls.",
+      "translations": {
+        "pt": {
+          "alias": "Sanji", "epithet": "",
+          "description": "Leva dois raios no mesmo dia, as duas vezes por se pôr na frente de alguém. Na segunda, já tinha feito o que foi fazer ali. Acende um cigarro antes de cair."
+        }
+      }
+    },
+    {
+      "id": 31, "characterId": 60, "arcId": 2,
+      "alias": "Tony Tony Chopper", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/chopper-4.png",
+      "description": "They leave him to guard the ship because it seems the safest job, and it isn't. He is afraid the whole time and goes in all the same. He beats a priest on his own, and then heals the people of both sides.",
+      "translations": {
+        "pt": {
+          "alias": "Tony Tony Chopper", "epithet": "",
+          "description": "Deixam-no guardando o navio porque parece o trabalho mais seguro, e não é. Sente medo o tempo todo e entra assim mesmo. Vence um sacerdote sozinho e depois cuida dos feridos dos dois lados."
+        }
+      }
+    },
+    {
+      "id": 32, "characterId": 55, "arcId": 2,
+      "alias": "Nico Robin", "epithet": "", "bounty": 79000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/miss-all-sunday-4.png",
+      "description": "She walks alone among the ruins as if she were in a library, and she loses her temper only when someone breaks a wall. In Alabasta she had given up on her search. Beside a bell in the sky, she finds a reason to go on with it.",
+      "translations": {
+        "pt": {
+          "alias": "Nico Robin", "epithet": "",
+          "description": "Anda sozinha pelas ruínas como se estivesse numa biblioteca e só perde a calma quando alguém quebra uma parede. Em Alabasta, tinha desistido da sua busca. Ao lado de um sino, no céu, encontra um motivo para continuar."
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 1, "arcIslandId": 1, "order": 1, "type": "Lore",
+      "title": "A Ship Falls from the Sky",
+      "description": "A giant ship drops out of a clear sky and breaks up around the Going Merry. Then the compass that shows the next island turns its needle straight up. In the wreckage they find a map of a place called Skypiea, an island above the clouds. They dive for more clues and run into Masira, a salvager who wants the wreck for himself. Robin comes out of the mess with something useful: a compass that always points to Jaya. Maybe someone there knows the way up.",
+      "translations": {
+        "pt": {
+          "title": "Um Navio Cai do Céu",
+          "description": "Um navio gigante despenca do céu limpo e se despedaça em volta do Going Merry. Em seguida, a bússola que indica a próxima ilha vira a agulha direto para cima. Entre os destroços, eles acham o mapa de um lugar chamado Skypiea, uma ilha acima das nuvens. Mergulham atrás de mais pistas e topam com Masira, que vive de resgatar navios e quer aquele só para ele. Robin sai da confusão com algo útil: uma bússola que aponta sempre para Jaya. Talvez alguém lá saiba o caminho."
+        }
+      }
+    },
+    {
+      "id": 2, "arcIslandId": 1, "order": 2, "type": "Lore",
+      "title": "The Fight They Refused",
+      "description": "In a bar in Mock Town, Nami asks how to get to the sky island, and the whole room laughs. Bellamy, a pirate on the rise, says that the age of dreamers is over, and he breaks a bottle over Luffy's head. Luffy tells Zoro not to fight back. The two of them take the beating in silence and leave on their feet. Outside, a big man eating cherry pie tells them that they won. People's dreams never end, he says. Luffy had argued with him about that same pie earlier that day.",
+      "translations": {
+        "pt": {
+          "title": "A Briga que Eles Recusaram",
+          "description": "Num bar de Mock Town, Nami pergunta como se chega à ilha do céu, e o salão inteiro ri. Bellamy, um pirata em ascensão, diz que a era dos sonhadores acabou e quebra uma garrafa na cabeça de Luffy. Luffy manda Zoro não revidar. Os dois apanham em silêncio e saem andando. Do lado de fora, um homem enorme, comendo torta de cereja, diz que quem venceu foram eles. O sonho das pessoas não acaba nunca, afirma. Mais cedo, Luffy tinha discutido com ele por causa daquela mesma torta."
+        }
+      }
+    },
+    {
+      "id": 3, "arcIslandId": 1, "order": 3, "type": "Lore",
+      "title": "The Liar's Descendant",
+      "description": "Behind the painted castle there is half a house, and in it lives Mont Blanc Cricket. Everyone in the North Blue knows the tale of his ancestor Noland, who swore he had seen a city of gold on Jaya and was executed as a liar when it was gone. Cricket has been diving off this cliff for ten years, until his body can hardly take it. He isn't after the gold. He wants to know whether the city existed. He believes in the sky island too, and he knows how to get there: on a column of sea that shoots up into the clouds, and that is due tomorrow.",
+      "translations": {
+        "pt": {
+          "title": "O Descendente do Mentiroso",
+          "description": "Atrás do castelo pintado há meia casa, e nela mora Mont Blanc Cricket. No North Blue, todo mundo conhece a história do seu antepassado Noland, que jurou ter visto uma cidade de ouro em Jaya e foi executado como mentiroso quando ela sumiu. Cricket mergulha diante desse paredão há dez anos, a ponto de o corpo quase não aguentar mais. Não procura o ouro. Quer saber se a cidade existiu. Ele também acredita na ilha do céu e sabe como chegar lá: numa coluna de mar que dispara até as nuvens, e a próxima é amanhã."
+        }
+      }
+    },
+    {
+      "id": 4, "arcIslandId": 1, "order": 4, "type": "Lore",
+      "title": "The Bird That Faces South",
+      "description": "No compass points to an empty stretch of sea. For that they need a South Bird, which can't help facing south wherever it is. The crew spends the night in the forest being chased by giant insects, all sent by a bird that laughs at them. When they come back with it, Cricket and his men are on the ground. Bellamy has been there. He broke what he could and took the little gold that ten years of diving had brought up.",
+      "translations": {
+        "pt": {
+          "title": "O Pássaro que Olha para o Sul",
+          "description": "Nenhuma bússola aponta para um pedaço vazio de mar. Para isso, é preciso um Pássaro do Sul (South Bird), que não consegue deixar de olhar para o sul, esteja onde estiver. A tripulação passa a noite na mata, perseguida por insetos gigantes que o próprio pássaro manda, às gargalhadas. Quando volta com ele, Cricket e os companheiros estão no chão. Bellamy passou por ali. Quebrou o que pôde e levou o pouco ouro que dez anos de mergulho tinham trazido à tona."
+        }
+      }
+    },
+    {
+      "id": 5, "arcIslandId": 1, "order": 5, "type": "Combat",
+      "title": "One Punch",
+      "description": "Luffy walks to Mock Town alone, along the shore, and promises to be back by morning. In the bar someone has just seen the new posters: the boy they all laughed at is worth one hundred million. Bellamy doesn't believe it. He turns his legs into springs, bounces from roof to roof faster than the eye can follow and asks whether Luffy even knows how to throw a punch. Luffy throws one. It is enough. He picks up Cricket's gold and goes back.",
+      "translations": {
+        "pt": {
+          "title": "Um Soco Só",
+          "description": "Luffy vai sozinho até Mock Town, pela praia, e promete voltar antes do amanhecer. No bar, alguém acaba de ver os cartazes novos: o garoto de quem todos riram vale cem milhões. Bellamy não acredita. Transforma as pernas em molas, salta de telhado em telhado mais rápido do que a vista acompanha e pergunta se Luffy sabe ao menos dar um soco. Luffy dá um. É o bastante. Pega de volta o ouro de Cricket e vai embora."
+        }
+      }
+    },
+    {
+      "id": 6, "arcIslandId": 1, "order": 6, "type": "Lore",
+      "title": "Straight Up",
+      "description": "Overnight, Cricket's friends patched up the Going Merry and gave it wings, a tail and the look of a chicken. In the middle of the sea a whirlpool swallows everything and then goes quiet. A raft shows up, with the man from the pie on board. His name is Blackbeard, and he has come for Luffy's one hundred million. He is one minute late. The sea explodes under all of them, the raft goes flying, and the Merry climbs the column of water with its sails open, into the clouds.",
+      "translations": {
+        "pt": {
+          "title": "Direto para Cima",
+          "description": "Durante a noite, os amigos de Cricket remendaram o Going Merry e puseram nele asas, cauda e cara de galinha. No meio do mar, um redemoinho engole tudo e, de repente, se cala. Aparece uma jangada, com o homem da torta a bordo. Ele se chama Barba Negra e veio buscar os cem milhões de Luffy. Chega um minuto atrasado. O mar explode debaixo de todos, a jangada voa longe, e o Merry sobe a coluna de água com as velas abertas, nuvens adentro."
+        }
+      }
+    },
+    {
+      "id": 7, "arcIslandId": 2, "order": 1, "type": "Lore",
+      "title": "A Whistle for an Emergency",
+      "description": "The Merry comes out on top of the clouds, in a sea of white where the air is too thin to breathe. A masked warrior attacks before anyone can say hello, and Luffy, Zoro and Sanji can hardly stand up to him. An old knight on a flying horse drives him off. His name is Gan Fall, and he leaves them a whistle: the first rescue is free. At Heaven's Gate, an old lady with a camera asks for a fortune to let them in. They can't pay. She says they may go in anyway, and doesn't tell them what that means.",
+      "translations": {
+        "pt": {
+          "title": "Um Apito para uma Emergência",
+          "description": "O Merry sai em cima das nuvens, num mar todo branco em que o ar mal dá para respirar. Um guerreiro mascarado ataca antes que alguém diga oi, e Luffy, Zoro e Sanji quase não conseguem enfrentá-lo. Quem o afasta é um velho cavaleiro, montado num cavalo voador. Ele se chama Gan Fall e deixa um apito: o primeiro socorro é de graça. Na Porta do Céu, uma velhinha com uma câmera cobra uma fortuna para deixá-los entrar. Eles não têm como pagar. Ela diz que podem entrar mesmo assim e não explica o que isso significa."
+        }
+      }
+    },
+    {
+      "id": 8, "arcIslandId": 2, "order": 2, "type": "Lore",
+      "title": "Shells That Remember",
+      "description": "On a beach made of cloud, a girl named Conis and her father Pagaya invite the crew to lunch. Up here, life runs on dials, shells from the sky that store things: a sound, a light, a smell, the wind that moves a boat. Nami borrows a little boat like that and rides it farther than she should. She finds a coast with trees as tall as towers, growing on real earth. There she sees a man running for his life, and a column of light that comes down on him.",
+      "translations": {
+        "pt": {
+          "title": "Conchas que Guardam",
+          "description": "Numa praia feita de nuvem, uma garota chamada Conis e o pai, Pagaya, convidam a tripulação para almoçar. Aqui em cima, a vida funciona com dials, conchas do céu que guardam coisas: um som, uma luz, um cheiro, o vento que move um barco. Nami pega emprestado um barquinho desses e vai mais longe do que devia. Encontra uma costa com árvores altas como torres, nascidas em terra de verdade. Ali vê um homem correndo para salvar a vida e uma coluna de luz que cai em cima dele."
+        }
+      }
+    },
+    {
+      "id": 9, "arcIslandId": 2, "order": 3, "type": "Lore",
+      "title": "The Duty of an Honest Girl",
+      "description": "Coming in without paying was a crime. A giant shrimp grabs the ship and carries it to the forbidden forest, with Nami, Zoro, Robin and Chopper on board. Conis shows the others the way there, shaking the whole time. Then she stops and confesses: it was she who called the shrimp, because the law orders every citizen to hand criminals over to God. God hears her. A bolt of lightning falls on the spot where she is standing, and Gan Fall pulls her out in time. Luffy isn't angry with her. He only asks for the road.",
+      "translations": {
+        "pt": {
+          "title": "O Dever de uma Moça Honesta",
+          "description": "Entrar sem pagar era crime. Um camarão gigante agarra o navio e o leva para a floresta proibida, com Nami, Zoro, Robin e Chopper a bordo. Conis mostra o caminho aos outros, tremendo o tempo todo. Então para e confessa: foi ela quem chamou o camarão, porque a lei manda todo cidadão entregar os criminosos a Deus. Deus a escuta. Um raio cai no lugar em que ela está, e Gan Fall a tira de lá a tempo. Luffy não fica bravo com ela. Só pergunta por onde se vai."
+        }
+      }
+    },
+    {
+      "id": 10, "arcIslandId": 2, "order": 4, "type": "Lore",
+      "title": "He Is Not God",
+      "description": "A dying soldier tells Conis the truth: Enel is going to bring the whole country down from the sky. Her father takes the lightning meant for her. She goes to the main square and tells everyone, out loud, knowing what happens to those who speak. They throw stones at her. She doesn't stop. He isn't God, she says, and they have to run. Little by little, the people get into the boats. When Enel drops a ball of storm the size of the town, Angel Island disappears from the sky. It is empty.",
+      "translations": {
+        "pt": {
+          "title": "Ele Não É Deus",
+          "description": "Um soldado, antes de morrer, conta a verdade a Conis: Enel vai derrubar do céu o país inteiro. O pai dela recebe o raio que era para a filha. Ela vai para a praça e conta a todos, em voz alta, sabendo o que acontece com quem fala. Jogam pedras nela. Ela não para. Ele não é Deus, diz, e é preciso fugir. Aos poucos, o povo entra nos barcos. Quando Enel solta uma bola de tempestade do tamanho da cidade, a Ilha do Anjo some do céu. Está vazia."
+        }
+      }
+    },
+    {
+      "id": 11, "arcIslandId": 3, "order": 1, "type": "Combat",
+      "title": "The Ordeal of Balls",
+      "description": "To reach their friends, Luffy, Usopp and Sanji have to get past one of God's four priests. Satori waits for them in a wood full of floating balls. Each one hides something: a snake, a flower, a bomb. And he can tell every move before they make it. They hit nothing but air. Then Luffy stops thinking altogether, and there is nothing left to read. He holds the priest still, and Sanji does the rest.",
+      "translations": {
+        "pt": {
+          "title": "A Provação das Bolas",
+          "description": "Para chegar aos amigos, Luffy, Usopp e Sanji precisam passar por um dos quatro sacerdotes de Deus. Satori espera por eles num bosque cheio de bolas que flutuam. Cada uma esconde uma coisa: uma cobra, uma flor, uma bomba. E ele adivinha cada golpe antes que saia. Os três só acertam o ar. Então Luffy para de pensar de vez, e não sobra nada para adivinhar. Ele segura o sacerdote, e Sanji faz o resto."
+        }
+      }
+    },
+    {
+      "id": 12, "arcIslandId": 3, "order": 2, "type": "Combat",
+      "title": "Chopper Blows the Whistle",
+      "description": "The Merry has been left on top of an old altar, and Chopper stays alone to look after it. Shura, a priest who rides a huge bird, sets the mast on fire. Chopper blows the whistle with all the air he has. Gan Fall comes, and he fights well, until he can't move: the sky around him is full of threads that no one can see. A burning lance goes through him, and he falls into the cloud. Chopper jumps in after him, although he can't swim.",
+      "translations": {
+        "pt": {
+          "title": "Chopper Sopra o Apito",
+          "description": "O Merry ficou em cima de um altar antigo, e Chopper está sozinho, tomando conta dele. Shura, um sacerdote montado num pássaro enorme, põe fogo no mastro. Chopper sopra o apito com todo o ar que tem. Gan Fall aparece e luta bem, até que não consegue mais se mexer: o céu em volta está cheio de fios que ninguém vê. Uma lança em brasa o atravessa, e ele cai na nuvem. Chopper pula atrás dele, mesmo sem saber nadar."
+        }
+      }
+    },
+    {
+      "id": 13, "arcIslandId": 3, "order": 3, "type": "Lore",
+      "title": "The Other Half of the House",
+      "description": "In the forest they find half of a stone house, cut clean at the edge of the land. They have already seen the other half: it is Cricket's. Nami lays an old map of Jaya beside the map of Skypiea, and the two pieces fit together into a skull. This forest is the part of the island that went missing. Noland never lied. The city of gold flew away. They celebrate around a huge fire. Later that night, Usopp sees a small figure on the deck, hammering in the mist. In the morning the ship is mended, and no one in the crew has touched it.",
+      "translations": {
+        "pt": {
+          "title": "A Outra Metade da Casa",
+          "description": "Na floresta, eles encontram metade de uma casa de pedra, cortada rente na beira da terra. A outra metade eles já viram: é a de Cricket. Nami põe um mapa antigo de Jaya ao lado do mapa de Skypiea, e os dois pedaços se encaixam numa caveira. Esta floresta é a parte da ilha que tinha sumido. Noland nunca mentiu. A cidade de ouro saiu voando. Eles comemoram em volta de uma fogueira imensa. Mais tarde, Usopp vê uma figura pequena no convés, martelando na névoa. De manhã, o navio está consertado, e ninguém da tripulação mexeu nele."
+        }
+      }
+    },
+    {
+      "id": 14, "arcIslandId": 3, "order": 4, "type": "Combat",
+      "title": "Three Hours",
+      "description": "The Shandia, the people who were driven from this land, attack to take it back. The crew goes in to look for gold. The priests are waiting. Enel makes a game of it: there are eighty-one people on the island, he says, and in three hours only five will be standing. Wyper, the leader of the Shandia, brings down Shura with a shell that nearly kills him too. Chopper beats a priest who keeps forgetting to breathe. Robin breaks a giant who was stomping on ruins. And Enel goes aboard the ship in person and strikes down Sanji and Usopp without getting up a sweat.",
+      "translations": {
+        "pt": {
+          "title": "Três Horas",
+          "description": "Os Shandia, o povo que foi expulso desta terra, atacam para tomá-la de volta. A tripulação entra em busca do ouro. Os sacerdotes estão à espera. Enel faz disso um jogo: há oitenta e uma pessoas na ilha, diz ele, e daqui a três horas só cinco estarão de pé. Wyper, o líder dos Shandia, derruba Shura com uma concha que quase o mata também. Chopper vence um sacerdote que vive se esquecendo de respirar. Robin quebra um gigante que pisoteava as ruínas. E Enel vai em pessoa ao navio e fulmina Sanji e Usopp sem o menor esforço."
+        }
+      }
+    },
+    {
+      "id": 15, "arcIslandId": 3, "order": 5, "type": "Combat",
+      "title": "The Way through Iron",
+      "description": "At the foot of the giant beanstalk, everyone arrives at once: Zoro, Wyper, Gan Fall, the last priest and a python as long as a street. The snake swallows Nami, Gan Fall and Aisa, a Shandia girl who shouldn't be there. Luffy is already inside, and he thinks it's a cave. Ohm has beaten Chopper, and he fights with a cloud that turns into iron and takes any shape he likes. Zoro is caught inside a ring of barbed wire. He can't get close, so he cuts from where he is: the iron, the wall and the priest.",
+      "translations": {
+        "pt": {
+          "title": "O Caminho pelo Ferro",
+          "description": "Ao pé do pé de feijão gigante, todos chegam ao mesmo tempo: Zoro, Wyper, Gan Fall, o último sacerdote e uma píton do comprimento de uma rua. A cobra engole Nami, Gan Fall e Aisa, uma menina Shandia que nem deveria estar ali. Luffy já está lá dentro e acha que é uma caverna. Ohm derrotou Chopper e luta com uma nuvem que vira ferro e toma a forma que ele quiser. Zoro fica preso num cercado de arame farpado. Como não consegue chegar perto, corta de onde está: o ferro, a parede e o sacerdote."
+        }
+      }
+    },
+    {
+      "id": 16, "arcIslandId": 3, "order": 6, "type": "Combat",
+      "title": "The Man Lightning Can't Touch",
+      "description": "Enel has eaten the Rumble-Rumble Fruit: he is lightning, and nobody has ever survived him. He is about to leave on a golden flying ship, when a boy in a straw hat gets in the way. One bolt, then another, then the strongest he has. Nothing happens. Luffy is made of rubber. For the first time in his life, the god of the sky looks scared. But he learns fast. He melts gold around Luffy's arm, a ball as heavy as a house, and pushes him overboard.",
+      "translations": {
+        "pt": {
+          "title": "O Homem que o Raio Não Atinge",
+          "description": "Enel comeu a Fruta do Trovão (Rumble-Rumble Fruit): ele é o próprio raio, e ninguém jamais sobreviveu a ele. Está prestes a partir num navio voador de ouro, quando um garoto de chapéu de palha se põe na frente. Um raio, depois outro, depois o mais forte que tem. Nada acontece. Luffy é de borracha. Pela primeira vez na vida, o deus do céu faz cara de susto. Mas ele aprende rápido. Derrete ouro em volta do braço de Luffy, uma bola pesada como uma casa, e o joga para fora do navio."
+        }
+      }
+    },
+    {
+      "id": 17, "arcIslandId": 3, "order": 7, "type": "Combat",
+      "title": "Two Stowaways",
+      "description": "Nami is alone on the ship with Enel, and she has just told him that she doesn't want his world. Sanji and Usopp have barely recovered from the lightning, and they are climbing the hull. Usopp gets there first, terrified, and stands in front of her anyway. The two of them jump on Nami's little boat. Sanji stays behind to give them time. He takes the last bolt with a cigarette in his mouth and falls smiling. He has already broken the machine that keeps the ship in the air.",
+      "translations": {
+        "pt": {
+          "title": "Dois Clandestinos",
+          "description": "Nami está sozinha no navio com Enel e acaba de dizer que não quer o mundo dele. Sanji e Usopp mal se recuperaram do raio e estão escalando o casco. Usopp chega primeiro, apavorado, e se põe na frente dela mesmo assim. Os dois saltam no barquinho de Nami. Sanji fica para dar tempo a eles. Recebe o último raio com o cigarro na boca e cai sorrindo. Já tinha quebrado a máquina que mantém o navio no ar."
+        }
+      }
+    },
+    {
+      "id": 18, "arcIslandId": 4, "order": 1, "type": "Lore",
+      "title": "The Liar and the Warrior",
+      "description": "Four hundred years ago, when this was still an island in the blue sea, the explorer Mont Blanc Noland followed the sound of a bell to its shore. A fever was killing the people, and they were about to give a girl to a giant snake to calm the gods. Noland killed the snake. Kalgara, the greatest warrior of the Shandia, wanted his head for it, for the girl was his own daughter and the snake was sacred. Noland asked for one day: he knew the fever, and he knew the cure. An earthquake left him trapped in a crack in the ground, and he went on asking them to take the medicine first.",
+      "translations": {
+        "pt": {
+          "title": "O Mentiroso e o Guerreiro",
+          "description": "Há quatrocentos anos, quando isto ainda era uma ilha no mar azul, o explorador Mont Blanc Noland seguiu o som de um sino até a costa. Uma febre matava o povo, que estava prestes a entregar uma moça a uma cobra gigante para acalmar os deuses. Noland matou a cobra. Kalgara, o maior guerreiro dos Shandia, quis a cabeça dele por isso: a moça era sua própria filha, mas a cobra era sagrada. Noland pediu um dia. Conhecia a febre e conhecia a cura. Um terremoto o deixou preso numa fenda, e ele continuou pedindo que levassem primeiro o remédio."
+        }
+      }
+    },
+    {
+      "id": 19, "arcIslandId": 4, "order": 2, "type": "Lore",
+      "title": "Ring the Bell",
+      "description": "The village was saved, and the two men became like brothers. Then Noland's crew cut down the sacred trees without a word, and the Shandia turned their backs on him. He was already sailing away when Kalgara learned why: the trees were spreading the fever. Kalgara ran to the shore and shouted that the bell would ring until Noland came back. Years later, half the island was thrown into the sky. Noland came back with his king, found nothing, and was executed as a liar. Up above, Kalgara died fighting to reach the bell. He only wanted to tell his friend: we are here.",
+      "translations": {
+        "pt": {
+          "title": "Toquem o Sino",
+          "description": "A vila se salvou, e os dois ficaram como irmãos. Então a tripulação de Noland derrubou as árvores sagradas sem dizer por quê, e os Shandia lhe deram as costas. Ele já estava de partida quando Kalgara soube a razão: as árvores espalhavam a febre. Kalgara correu até a praia e gritou que o sino tocaria até Noland voltar. Anos depois, metade da ilha foi lançada para o céu. Noland voltou com o rei, não achou nada e foi executado como mentiroso. Lá em cima, Kalgara morreu lutando para chegar ao sino. Só queria dizer ao amigo: estamos aqui."
+        }
+      }
+    },
+    {
+      "id": 20, "arcIslandId": 4, "order": 3, "type": "Combat",
+      "title": "Five Left Standing",
+      "description": "Robin finds the city under the clouds, and Enel finds Robin. He has already taken every piece of gold, except for the bell, because he never heard about it. The three hours are up, and there are six people standing. So he strikes Gan Fall, who used to be God before him, and now his prophecy is right. Then he strikes Robin. Then Zoro. Wyper grabs hold of him with a stone that cancels his power, and sets off the forbidden shell against his chest. Enel's heart stops. He starts it again himself, with a bolt of lightning.",
+      "translations": {
+        "pt": {
+          "title": "Cinco de Pé",
+          "description": "Robin encontra a cidade debaixo das nuvens, e Enel encontra Robin. Ele já levou todo o ouro, menos o sino, porque nunca tinha ouvido falar dele. As três horas acabaram, e há seis pessoas de pé. Então ele fulmina Gan Fall, que foi Deus antes dele, e a profecia dá certo. Depois, fulmina Robin. Depois, Zoro. Wyper o agarra com uma pedra que anula o poder dele e dispara a concha proibida contra o seu peito. O coração de Enel para. Ele mesmo o põe para bater de novo, com um raio."
+        }
+      }
+    },
+    {
+      "id": 21, "arcIslandId": 4, "order": 4, "type": "Combat",
+      "title": "Cutting Down the Sky",
+      "description": "Enel wants to take the bell and leave nothing behind. Everyone else has only one thing to do: run. Luffy won't. He wants to ring that bell, so that an old man down below can hear it. To get him up there, the beanstalk has to fall in the right direction. Zoro cuts it half through before a bolt knocks him down. Wyper, who can barely stand, uses the forbidden shell for the third time. The great snake throws itself against the trunk. Nami drives her little boat up the falling stalk, and Luffy, with a ball of gold on his arm, jumps into the storm.",
+      "translations": {
+        "pt": {
+          "title": "Derrubar o Pé de Feijão",
+          "description": "Enel quer levar o sino e não deixar nada para trás. Aos outros, só resta fugir. Luffy não vai. Quer tocar aquele sino, para que um velho lá embaixo possa ouvir. Para que ele chegue lá em cima, o pé de feijão precisa tombar para o lado certo. Zoro o corta até a metade antes que um raio o derrube. Wyper, que mal para em pé, usa a concha proibida pela terceira vez. A grande cobra se atira contra o tronco. Nami sobe com o barquinho pelo caule que tomba, e Luffy, com uma bola de ouro no braço, salta para dentro da tempestade."
+        }
+      }
+    },
+    {
+      "id": 22, "arcIslandId": 4, "order": 5, "type": "Combat",
+      "title": "The Light of Shandora",
+      "description": "The gold on his arm carries the lightning away, and the storm breaks apart. Luffy hits Enel with the ball that was meant to sink him, and he drives him straight into the golden bell. It rings for the first time in four hundred years. It is heard in the sky, by people who had only fought until then. It is heard below, in Jaya. Cricket looks up and sees a giant shadow in the clouds, with a straw hat on its head. The city exists. It was in the sky the whole time. He cries.",
+      "translations": {
+        "pt": {
+          "title": "A Luz de Shandora",
+          "description": "O ouro no braço dele leva o raio embora, e a tempestade se desfaz. Luffy acerta Enel com a bola que devia afundá-lo e o lança direto contra o sino de ouro. Ele toca pela primeira vez em quatrocentos anos. É ouvido no céu, por gente que até então só tinha lutado. É ouvido lá embaixo, em Jaya. Cricket olha para cima e vê uma sombra gigante nas nuvens, com um chapéu de palha na cabeça. A cidade existe. Esteve no céu esse tempo todo. Ele chora."
+        }
+      }
+    },
+    {
+      "id": 23, "arcIslandId": 4, "order": 6, "type": "Lore",
+      "title": "The Wrong Way to Say Goodbye",
+      "description": "Enel leaves on his broken ship, toward the Moon, where he has always wanted to go. The two peoples dance around the same fire, with the snake in the middle. Beside the bell, Robin reads an ancient stone and next to it a message left by Gold Roger. At last she understands what these stones are for. In the morning the crew runs off with a bag of gold, sure that it is stealing. The people run after them with a whole pillar of it, a gift, and don't understand why they are running. The Merry falls gently from the sky, hanging from an octopus, to the sound of the bell.",
+      "translations": {
+        "pt": {
+          "title": "O Jeito Errado de se Despedir",
+          "description": "Enel parte no navio quebrado, rumo à Lua, aonde sempre quis ir. Os dois povos dançam em volta da mesma fogueira, com a cobra no meio. Ao lado do sino, Robin lê uma pedra antiga e, junto dela, um recado deixado por Gold Roger. Enfim entende para que servem essas pedras. De manhã, a tripulação foge com um saco de ouro, certa de que está roubando. O povo corre atrás dela com um pilar inteiro, de presente, e não entende por que ela foge. O Merry desce devagar do céu, pendurado num polvo, ao som do sino."
+        }
+      }
+    }
+  ],
+  "eventParticipants": [
+    { "eventId": 1, "characterVersionId": 7 },
+    { "eventId": 1, "characterVersionId": 8 },
+    { "eventId": 1, "characterVersionId": 9 },
+    { "eventId": 1, "characterVersionId": 10 },
+    { "eventId": 1, "characterVersionId": 11 },
+    { "eventId": 1, "characterVersionId": 12 },
+    { "eventId": 1, "characterVersionId": 13 },
+    { "eventId": 1, "characterVersionId": 5 },
+    { "eventId": 2, "characterVersionId": 7 },
+    { "eventId": 2, "characterVersionId": 8 },
+    { "eventId": 2, "characterVersionId": 9 },
+    { "eventId": 2, "characterVersionId": 2 },
+    { "eventId": 2, "characterVersionId": 3 },
+    { "eventId": 2, "characterVersionId": 4 },
+    { "eventId": 3, "characterVersionId": 1 },
+    { "eventId": 3, "characterVersionId": 5 },
+    { "eventId": 3, "characterVersionId": 6 },
+    { "eventId": 3, "characterVersionId": 7 },
+    { "eventId": 3, "characterVersionId": 9 },
+    { "eventId": 3, "characterVersionId": 10 },
+    { "eventId": 3, "characterVersionId": 11 },
+    { "eventId": 3, "characterVersionId": 12 },
+    { "eventId": 3, "characterVersionId": 13 },
+    { "eventId": 3, "characterVersionId": 8 },
+    { "eventId": 4, "characterVersionId": 7 },
+    { "eventId": 4, "characterVersionId": 8 },
+    { "eventId": 4, "characterVersionId": 9 },
+    { "eventId": 4, "characterVersionId": 10 },
+    { "eventId": 4, "characterVersionId": 11 },
+    { "eventId": 4, "characterVersionId": 12 },
+    { "eventId": 4, "characterVersionId": 13 },
+    { "eventId": 4, "characterVersionId": 1 },
+    { "eventId": 4, "characterVersionId": 5 },
+    { "eventId": 4, "characterVersionId": 6 },
+    { "eventId": 4, "characterVersionId": 2 },
+    { "eventId": 4, "characterVersionId": 3 },
+    { "eventId": 5, "characterVersionId": 7 },
+    { "eventId": 5, "characterVersionId": 2 },
+    { "eventId": 5, "characterVersionId": 3 },
+    { "eventId": 5, "characterVersionId": 1 },
+    { "eventId": 6, "characterVersionId": 7 },
+    { "eventId": 6, "characterVersionId": 8 },
+    { "eventId": 6, "characterVersionId": 9 },
+    { "eventId": 6, "characterVersionId": 10 },
+    { "eventId": 6, "characterVersionId": 11 },
+    { "eventId": 6, "characterVersionId": 12 },
+    { "eventId": 6, "characterVersionId": 13 },
+    { "eventId": 6, "characterVersionId": 5 },
+    { "eventId": 6, "characterVersionId": 6 },
+    { "eventId": 6, "characterVersionId": 1 },
+    { "eventId": 6, "characterVersionId": 4 },
+    { "eventId": 7, "characterVersionId": 26 },
+    { "eventId": 7, "characterVersionId": 27 },
+    { "eventId": 7, "characterVersionId": 28 },
+    { "eventId": 7, "characterVersionId": 29 },
+    { "eventId": 7, "characterVersionId": 30 },
+    { "eventId": 7, "characterVersionId": 31 },
+    { "eventId": 7, "characterVersionId": 32 },
+    { "eventId": 7, "characterVersionId": 16 },
+    { "eventId": 7, "characterVersionId": 15 },
+    { "eventId": 8, "characterVersionId": 26 },
+    { "eventId": 8, "characterVersionId": 27 },
+    { "eventId": 8, "characterVersionId": 28 },
+    { "eventId": 8, "characterVersionId": 29 },
+    { "eventId": 8, "characterVersionId": 30 },
+    { "eventId": 8, "characterVersionId": 31 },
+    { "eventId": 8, "characterVersionId": 32 },
+    { "eventId": 8, "characterVersionId": 17 },
+    { "eventId": 8, "characterVersionId": 18 },
+    { "eventId": 9, "characterVersionId": 26 },
+    { "eventId": 9, "characterVersionId": 27 },
+    { "eventId": 9, "characterVersionId": 28 },
+    { "eventId": 9, "characterVersionId": 29 },
+    { "eventId": 9, "characterVersionId": 30 },
+    { "eventId": 9, "characterVersionId": 31 },
+    { "eventId": 9, "characterVersionId": 32 },
+    { "eventId": 9, "characterVersionId": 17 },
+    { "eventId": 9, "characterVersionId": 18 },
+    { "eventId": 9, "characterVersionId": 16 },
+    { "eventId": 9, "characterVersionId": 14 },
+    { "eventId": 10, "characterVersionId": 17 },
+    { "eventId": 10, "characterVersionId": 18 },
+    { "eventId": 10, "characterVersionId": 14 },
+    { "eventId": 10, "characterVersionId": 16 },
+    { "eventId": 11, "characterVersionId": 26 },
+    { "eventId": 11, "characterVersionId": 29 },
+    { "eventId": 11, "characterVersionId": 30 },
+    { "eventId": 11, "characterVersionId": 22 },
+    { "eventId": 12, "characterVersionId": 31 },
+    { "eventId": 12, "characterVersionId": 16 },
+    { "eventId": 12, "characterVersionId": 23 },
+    { "eventId": 13, "characterVersionId": 26 },
+    { "eventId": 13, "characterVersionId": 27 },
+    { "eventId": 13, "characterVersionId": 28 },
+    { "eventId": 13, "characterVersionId": 29 },
+    { "eventId": 13, "characterVersionId": 30 },
+    { "eventId": 13, "characterVersionId": 31 },
+    { "eventId": 13, "characterVersionId": 32 },
+    { "eventId": 13, "characterVersionId": 16 },
+    { "eventId": 14, "characterVersionId": 14 },
+    { "eventId": 14, "characterVersionId": 15 },
+    { "eventId": 14, "characterVersionId": 23 },
+    { "eventId": 14, "characterVersionId": 26 },
+    { "eventId": 14, "characterVersionId": 27 },
+    { "eventId": 14, "characterVersionId": 31 },
+    { "eventId": 14, "characterVersionId": 25 },
+    { "eventId": 14, "characterVersionId": 32 },
+    { "eventId": 14, "characterVersionId": 28 },
+    { "eventId": 14, "characterVersionId": 16 },
+    { "eventId": 14, "characterVersionId": 29 },
+    { "eventId": 14, "characterVersionId": 30 },
+    { "eventId": 15, "characterVersionId": 27 },
+    { "eventId": 15, "characterVersionId": 24 },
+    { "eventId": 15, "characterVersionId": 31 },
+    { "eventId": 15, "characterVersionId": 15 },
+    { "eventId": 15, "characterVersionId": 16 },
+    { "eventId": 15, "characterVersionId": 28 },
+    { "eventId": 15, "characterVersionId": 19 },
+    { "eventId": 15, "characterVersionId": 26 },
+    { "eventId": 16, "characterVersionId": 26 },
+    { "eventId": 16, "characterVersionId": 14 },
+    { "eventId": 16, "characterVersionId": 28 },
+    { "eventId": 16, "characterVersionId": 19 },
+    { "eventId": 17, "characterVersionId": 28 },
+    { "eventId": 17, "characterVersionId": 29 },
+    { "eventId": 17, "characterVersionId": 30 },
+    { "eventId": 17, "characterVersionId": 14 },
+    { "eventId": 18, "characterVersionId": 21 },
+    { "eventId": 18, "characterVersionId": 20 },
+    { "eventId": 19, "characterVersionId": 21 },
+    { "eventId": 19, "characterVersionId": 20 },
+    { "eventId": 20, "characterVersionId": 32 },
+    { "eventId": 20, "characterVersionId": 14 },
+    { "eventId": 20, "characterVersionId": 27 },
+    { "eventId": 20, "characterVersionId": 15 },
+    { "eventId": 20, "characterVersionId": 16 },
+    { "eventId": 20, "characterVersionId": 28 },
+    { "eventId": 21, "characterVersionId": 26 },
+    { "eventId": 21, "characterVersionId": 28 },
+    { "eventId": 21, "characterVersionId": 15 },
+    { "eventId": 21, "characterVersionId": 27 },
+    { "eventId": 21, "characterVersionId": 32 },
+    { "eventId": 21, "characterVersionId": 19 },
+    { "eventId": 21, "characterVersionId": 16 },
+    { "eventId": 21, "characterVersionId": 14 },
+    { "eventId": 22, "characterVersionId": 26 },
+    { "eventId": 22, "characterVersionId": 14 },
+    { "eventId": 22, "characterVersionId": 15 },
+    { "eventId": 22, "characterVersionId": 19 },
+    { "eventId": 22, "characterVersionId": 17 },
+    { "eventId": 22, "characterVersionId": 28 },
+    { "eventId": 22, "characterVersionId": 1 },
+    { "eventId": 22, "characterVersionId": 5 },
+    { "eventId": 22, "characterVersionId": 6 },
+    { "eventId": 23, "characterVersionId": 26 },
+    { "eventId": 23, "characterVersionId": 27 },
+    { "eventId": 23, "characterVersionId": 28 },
+    { "eventId": 23, "characterVersionId": 29 },
+    { "eventId": 23, "characterVersionId": 30 },
+    { "eventId": 23, "characterVersionId": 31 },
+    { "eventId": 23, "characterVersionId": 32 },
+    { "eventId": 23, "characterVersionId": 16 },
+    { "eventId": 23, "characterVersionId": 15 },
+    { "eventId": 23, "characterVersionId": 17 },
+    { "eventId": 23, "characterVersionId": 18 },
+    { "eventId": 23, "characterVersionId": 19 },
+    { "eventId": 23, "characterVersionId": 14 }
+  ]
+}

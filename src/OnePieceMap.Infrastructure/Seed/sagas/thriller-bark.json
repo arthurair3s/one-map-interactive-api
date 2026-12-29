@@ -1,0 +1,436 @@
+{
+  "saga": {"id": 1, "name": "Thriller Bark", "slug": "thriller-bark", "order": 5, "translations": {"pt": {"name": "Thriller Bark"}}},
+  "arcs": [
+    { "id": 1, "name": "Thriller Bark", "slug": "thriller-bark", "order": 1, "globalOrder": 18,
+      "translations": { "pt": { "name": "Thriller Bark" } } }
+  ],
+  "islands": [
+    {
+      "id": 1, "name": "Thriller Bark", "slug": "thriller-bark",
+      "description": "Something the size of an island drifts through the fog of the Florian Triangle, with a round wall and a mouth for a gate. Behind the wall there is calm water, a dark forest, a graveyard with crooked crosses and a mansion with purple towers. Above everything, a black sail that catches no wind. Whoever comes in rarely finds the way out.",
+      "coordinateX": 6640, "coordinateY": 0, "coordinateZ": 1703.2,
+      "rotationY": 0, "scale": 5.066,
+      "modelUrl": "/models/thriller-bark.glb", "thumbnailUrl": "/thumbs/thriller-bark.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Thriller Bark",
+          "description": "Uma coisa do tamanho de uma ilha vaga pela névoa do Triângulo Florian, com um muro redondo e uma boca no lugar do portão. Atrás do muro há água parada, uma mata escura, um cemitério de cruzes tortas e uma mansão de torres roxas. Acima de tudo, uma vela preta que não pega vento nenhum. Quem entra raramente acha a saída."
+        }
+      }
+    }
+  ],
+  "arcIslands": [
+    { "id": 1, "arcId": 1, "islandId": 1, "order": 1 }
+  ],
+  "characterVersions": [
+    {
+      "id": 1, "characterId": 114, "arcId": 1,
+      "alias": "Brook", "epithet": "Humming Swordsman", "bounty": 33000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/brook-1.png",
+      "description": "A gentleman, a musician, a swordsman and a skeleton. He spent fifty years alone on a drifting ship, telling jokes to nobody. His hair stayed, and he thanks heaven for that, because it's how Laboon will recognize him.",
+      "translations": {
+        "pt": {
+          "alias": "Brook", "epithet": "Espadachim Cantarolante (Humming Swordsman)",
+          "description": "Cavalheiro, músico, espadachim e esqueleto. Passou cinquenta anos sozinho num navio à deriva, contando piadas para ninguém. O cabelo ficou, e ele agradece por isso, porque é assim que Laboon vai reconhecê-lo."
+        }
+      }
+    },
+    {
+      "id": 2, "characterId": 115, "arcId": 1,
+      "alias": "Gecko Moria", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 28, "imageUrl": "/portraits/moria-1.png",
+      "description": "One of the Seven Warlords. He once had a crew that he loved and lost it all in the New World. Since then he only trusts the dead: they can't die again. He wants to be King of the Pirates without getting up from his chair.",
+      "translations": {
+        "pt": {
+          "alias": "Gecko Moria", "epithet": "",
+          "description": "Um dos Sete Corsários (Seven Warlords). Já teve um bando que amava e perdeu todos no Novo Mundo. Desde então só confia nos mortos: eles não podem morrer de novo. Quer ser o Rei dos Piratas sem se levantar da cadeira."
+        }
+      }
+    },
+    {
+      "id": 3, "characterId": 116, "arcId": 1,
+      "alias": "Dr. Hogback", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 28, "imageUrl": "/portraits/hogback-1.png",
+      "description": "The most famous surgeon in the world, who one day disappeared. He sews together the corpses that Moria brings to life. He says that he does it to put an end to grief. What he really wanted was one woman back, and obedient.",
+      "translations": {
+        "pt": {
+          "alias": "Dr. Hogback", "epithet": "",
+          "description": "O cirurgião mais famoso do mundo, que um dia desapareceu. Costura os cadáveres que Moria faz andar. Diz que faz isso para acabar com o luto. O que queria mesmo era uma mulher de volta, e obediente."
+        }
+      }
+    },
+    {
+      "id": 4, "characterId": 117, "arcId": 1,
+      "alias": "Absalom", "epithet": "Graveyard Absalom", "bounty": null, "status": "Alive",
+      "factionId": 28, "imageUrl": "/portraits/absalom-1.png",
+      "description": "He can make himself and whatever he touches invisible. His body was put together by Hogback with pieces of lion, elephant and bear. He commands the zombie soldiers and is looking for a wife, without asking the bride.",
+      "translations": {
+        "pt": {
+          "alias": "Absalom", "epithet": "Absalom do Cemitério (Graveyard Absalom)",
+          "description": "Consegue deixar invisível a si mesmo e o que toca. O corpo foi montado por Hogback com pedaços de leão, elefante e urso. Comanda os soldados zumbis e procura uma esposa, sem perguntar à noiva."
+        }
+      }
+    },
+    {
+      "id": 5, "characterId": 118, "arcId": 1,
+      "alias": "Perona", "epithet": "Ghost Princess", "bounty": null, "status": "Alive",
+      "factionId": 28, "imageUrl": "/portraits/perona-1.png",
+      "description": "She makes ghosts that take away anyone's courage. She likes cute things, especially if they're dead and sewn up. She lives surrounded by servants, and being alone is what scares her most.",
+      "translations": {
+        "pt": {
+          "alias": "Perona", "epithet": "Princesa Fantasma",
+          "description": "Faz fantasmas que tiram a coragem de qualquer um. Gosta de coisas fofas, sobretudo se estiverem mortas e costuradas. Vive cercada de criados, e ficar sozinha é o que mais a assusta."
+        }
+      }
+    },
+    {
+      "id": 6, "characterId": 119, "arcId": 1,
+      "alias": "Oars", "epithet": "Continent Puller", "bounty": null, "status": "Deceased",
+      "factionId": 28, "imageUrl": "/portraits/oars-1.png",
+      "description": "A giant who dragged whole countries behind him and froze to death because he went out without a coat. Five hundred years later, he wakes up with Luffy's shadow and wants, before anything else, meat.",
+      "translations": {
+        "pt": {
+          "alias": "Oars", "epithet": "Puxador de Continentes (Continent Puller)",
+          "description": "Um gigante que arrastava países inteiros e morreu de frio porque saiu sem casaco. Quinhentos anos depois, acorda com a sombra de Luffy e quer, antes de tudo, carne."
+        }
+      }
+    },
+    {
+      "id": 7, "characterId": 120, "arcId": 1,
+      "alias": "Ryuma", "epithet": "", "bounty": null, "status": "Deceased",
+      "factionId": 28, "imageUrl": "/portraits/ryuma-1.png",
+      "description": "A swordsman from Wano who died centuries ago without ever losing. They stole his body from the grave and put someone else's shadow in it. The honor stayed: he is ashamed of the body's defeat, and thanks the one who beat him.",
+      "translations": {
+        "pt": {
+          "alias": "Ryuma", "epithet": "",
+          "description": "Um espadachim de Wano que morreu há séculos sem nunca perder. Roubaram o corpo do túmulo e puseram nele a sombra de outro. A honra ficou: envergonha-se pela derrota daquele corpo e agradece a quem o venceu."
+        }
+      }
+    },
+    {
+      "id": 8, "characterId": 121, "arcId": 1,
+      "alias": "Victoria Cindry", "epithet": "", "bounty": null, "status": "Deceased",
+      "factionId": 28, "imageUrl": "/portraits/cindry-1.png",
+      "description": "She was an actress whom everyone loved, on the stage and at home. Now she serves Hogback's table and throws the plates against the wall. She hates plates and doesn't know why.",
+      "translations": {
+        "pt": {
+          "alias": "Victoria Cindry", "epithet": "",
+          "description": "Foi uma atriz que todos amavam, no palco e em casa. Agora serve a mesa de Hogback e atira os pratos na parede. Odeia pratos e não sabe por quê."
+        }
+      }
+    },
+    {
+      "id": 9, "characterId": 122, "arcId": 1,
+      "alias": "Lola", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 29, "imageUrl": "/portraits/lola-1.png",
+      "description": "Captain of the Rolling Pirates. She lives in the forest because she lost her shadow, which walks around in the body of a warthog and asks everyone to marry it. So does she: she has already been turned down more than four thousand times.",
+      "translations": {
+        "pt": {
+          "alias": "Lola", "epithet": "",
+          "description": "Capitã dos Piratas Rolantes (Rolling Pirates). Vive na mata porque perdeu a sombra, que anda por aí no corpo de um javali pedindo todo mundo em casamento. Ela também: já foi recusada mais de quatro mil vezes."
+        }
+      }
+    },
+    {
+      "id": 10, "characterId": 123, "arcId": 1,
+      "alias": "Bartholomew Kuma", "epithet": "Tyrant", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/kuma-1.png",
+      "description": "A Warlord who obeys the World Government without arguing. He carries a Bible, speaks little, and whatever his palm touches flies away: a person, a blow, even pain. Nobody understands why he let the crew live.",
+      "translations": {
+        "pt": {
+          "alias": "Bartholomew Kuma", "epithet": "Tirano",
+          "description": "Um Corsário que obedece ao Governo Mundial sem discutir. Carrega uma Bíblia, fala pouco, e o que a palma da sua mão toca sai voando: uma pessoa, um golpe, até a dor. Ninguém entende por que ele deixou o bando viver."
+        }
+      }
+    },
+    {
+      "id": 11, "characterId": 1, "arcId": 1,
+      "alias": "Luffy", "epithet": "Straw Hat", "bounty": 300000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/luffy-13.png",
+      "description": "He came here because the island looked fun, and he brought a net to catch zombies. Without his shadow, he has until morning to win. He doesn't know what Zoro did for him, and nobody is going to tell him.",
+      "translations": {
+        "pt": {
+          "alias": "Luffy", "epithet": "Chapéu de Palha",
+          "description": "Veio porque a ilha parecia divertida e trouxe uma rede para caçar zumbis. Sem a sombra, tem até o amanhecer para vencer. Não sabe o que Zoro fez por ele, e ninguém vai lhe contar."
+        }
+      }
+    },
+    {
+      "id": 12, "characterId": 4, "arcId": 1,
+      "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": 120000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/zoro-12.png",
+      "description": "He won a black sword from a dead legend and buried his broken one. Then he put his life on the table for his captain's, without raising his voice. A man who wants to be the best in the world gave up being it so that Luffy could go on.",
+      "translations": {
+        "pt": {
+          "alias": "Roronoa Zoro", "epithet": "Caçador de Piratas",
+          "description": "Ganhou a espada negra de uma lenda morta e enterrou a que tinha quebrado. Depois pôs a vida na mesa pela do capitão, sem levantar a voz. Quem quer ser o melhor do mundo abriu mão disso para que Luffy seguisse em frente."
+        }
+      }
+    },
+    {
+      "id": 13, "characterId": 10, "arcId": 1,
+      "alias": "Nami", "epithet": "Cat Burglar", "bounty": 16000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/nami-14.png",
+      "description": "She would have stayed on the ship, if it had been up to her. She came for the treasure and left with it, plus a friend, a piece of paper that points to a stranger and a wedding that never counted.",
+      "translations": {
+        "pt": {
+          "alias": "Nami", "epithet": "Gata Ladra (Cat Burglar)",
+          "description": "Por ela, teria ficado no navio. Entrou pelo tesouro e saiu com ele, mais uma amiga, um papel que aponta para uma desconhecida e um casamento que nunca valeu."
+        }
+      }
+    },
+    {
+      "id": 14, "characterId": 17, "arcId": 1,
+      "alias": "Usopp", "epithet": "Sogeking", "bounty": 30000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/usopp-11.png",
+      "description": "He was afraid of the fog, of the ghosts and of the graves. Of everyone on the island, he was the only one whom the ghosts couldn't bring down. This time he won without a mask.",
+      "translations": {
+        "pt": {
+          "alias": "Usopp", "epithet": "Sogeking",
+          "description": "Teve medo da névoa, dos fantasmas e dos túmulos. De todos na ilha, foi o único que os fantasmas não conseguiram derrubar. Desta vez venceu sem máscara."
+        }
+      }
+    },
+    {
+      "id": 15, "characterId": 22, "arcId": 1,
+      "alias": "Sanji", "epithet": "Black Leg", "bounty": 77000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/sanji-11.png",
+      "description": "The fruit that he wanted most in life is in the stomach of an idiot, and he'll never forgive that. He offered to die in Zoro's place. He discovered what Zoro had done, understood, and kept the secret.",
+      "translations": {
+        "pt": {
+          "alias": "Sanji", "epithet": "Perna Preta (Black Leg)",
+          "description": "A fruta que ele mais queria na vida está no estômago de um idiota, e isso ele não perdoa. Ofereceu-se para morrer no lugar de Zoro. Descobriu o que Zoro tinha feito, entendeu e guardou o segredo."
+        }
+      }
+    },
+    {
+      "id": 16, "characterId": 60, "arcId": 1,
+      "alias": "Tony Tony Chopper", "epithet": "Cotton Candy Lover", "bounty": 50, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/chopper-9.png",
+      "description": "He met his idol and was left without one. He learned medicine from a man who thought that people die when they are forgotten, and here he defended that idea against the best surgeon in the world.",
+      "translations": {
+        "pt": {
+          "alias": "Tony Tony Chopper", "epithet": "Amante de Algodão-Doce (Cotton Candy Lover)",
+          "description": "Conheceu o ídolo e ficou sem ele. Aprendeu medicina com um homem que dizia que a gente morre quando é esquecida, e aqui defendeu essa ideia contra o melhor cirurgião do mundo."
+        }
+      }
+    },
+    {
+      "id": 17, "characterId": 55, "arcId": 1,
+      "alias": "Nico Robin", "epithet": "Devil Child", "bounty": 80000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/miss-all-sunday-9.png",
+      "description": "She finds the graveyard charming and the spiders, polite. She fights beside Chopper without wasting a gesture. When Kuma asks for Luffy, she answers with everyone else. She doesn't hesitate anymore.",
+      "translations": {
+        "pt": {
+          "alias": "Nico Robin", "epithet": "Criança Demônio (Devil Child)",
+          "description": "Acha o cemitério charmoso e as aranhas, educadas. Luta ao lado de Chopper sem gastar um gesto. Quando Kuma pede Luffy, responde junto com os outros. Já não hesita."
+        }
+      }
+    },
+    {
+      "id": 18, "characterId": 99, "arcId": 1,
+      "alias": "Franky", "epithet": "Cyborg", "bounty": 44000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/franky-4.png",
+      "description": "He heard Brook's story and was the one who cried loudest. He fixes a staircase in the middle of the battle because it offended him. On the way out, he repairs a stranger's ship and doesn't charge.",
+      "translations": {
+        "pt": {
+          "alias": "Franky", "epithet": "Ciborgue",
+          "description": "Ouviu a história de Brook e foi quem mais chorou. Conserta uma escada no meio da batalha porque ela o ofendia. Na saída, arruma o navio de uma estranha e não cobra nada."
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 1, "arcIslandId": 1, "order": 1, "type": "Lore",
+      "title": "The Skeleton Who Said Yes",
+      "description": "The Sunny enters the Florian Triangle, a stretch of sea where more than a hundred ships vanish every year. Out of the fog comes one in rags, and on it a skeleton is having tea. His name is Brook. He died, his fruit brought him back, and his soul took so long to find the body that only bones were left. Luffy asks two things: if he goes to the bathroom and if he wants to join the crew. The answer to both is yes. Then he takes the second one back: someone stole his shadow, and the sun would turn him to dust.",
+      "translations": {
+        "pt": {
+          "title": "O Esqueleto que Disse Sim",
+          "description": "O Sunny entra no Triângulo Florian, um trecho de mar onde somem mais de cem navios por ano. Da névoa sai um deles, em farrapos, e nele um esqueleto toma chá. O nome é Brook. Ele morreu, a fruta que tinha comido o trouxe de volta, e a alma demorou tanto a achar o corpo que só sobraram os ossos. Luffy pergunta duas coisas: se ele vai ao banheiro e se quer entrar no bando. A resposta às duas é sim. Depois ele volta atrás na segunda: alguém roubou a sua sombra, e o sol o transformaria em pó."
+        }
+      }
+    },
+    {
+      "id": 2, "arcIslandId": 1, "order": 2, "type": "Lore",
+      "title": "An Island with a Mast",
+      "description": "A gate shaped like a mouth closes behind the Sunny. Inside there is a sea, and in the sea, an island with a forest, a graveyard and a mansion. Nami, Usopp and Chopper are the first to go ashore, and the graves open. It takes them a while to look up and understand what the tower with the sail is. This isn't an island. It's the biggest pirate ship in the world, it came from the West Blue, and its captain is one of the Seven Warlords. Three people serve him: a doctor, an invisible man and a princess of ghosts.",
+      "translations": {
+        "pt": {
+          "title": "Uma Ilha com Mastro",
+          "description": "Um portão em forma de boca se fecha atrás do Sunny. Lá dentro há um mar e, nesse mar, uma ilha com floresta, cemitério e mansão. Nami, Usopp e Chopper são os primeiros a desembarcar, e os túmulos se abrem. Demoram a olhar para cima e entender o que é a torre com a vela. Aquilo não é uma ilha. É o maior navio pirata do mundo, veio do West Blue, e o capitão é um dos Sete Corsários (Seven Warlords). Três pessoas o servem: um médico, um homem invisível e uma princesa dos fantasmas."
+        }
+      }
+    },
+    {
+      "id": 3, "arcIslandId": 1, "order": 3, "type": "Lore",
+      "title": "The Shadow Thief",
+      "description": "Gecko Moria never gets up from his chair. He grabs the shadow of whoever falls into his hands, cuts it with scissors and sews it into a corpse. The dead man stands up with the strength and the manners of the shadow's owner, and obeys. Zoro and Sanji lose theirs, and so does Luffy, who will never be able to walk in the sun again. His goes to the body that Moria kept in the freezer: a giant from five hundred years ago. There is only one flaw. A handful of salt in the mouth, and the shadow goes back home.",
+      "translations": {
+        "pt": {
+          "title": "O Ladrão de Sombras",
+          "description": "Gecko Moria nunca se levanta da cadeira. Agarra a sombra de quem cai nas suas mãos, corta com uma tesoura e a costura num cadáver. O morto fica de pé com a força e o jeito do dono da sombra, e obedece. Zoro e Sanji perdem a deles, e Luffy também, que nunca mais poderá andar no sol. A dele vai para o corpo que Moria guardava no congelador: um gigante de quinhentos anos atrás. Só há uma falha. Um punhado de sal na boca, e a sombra volta para casa."
+        }
+      }
+    },
+    {
+      "id": 4, "arcIslandId": 1, "order": 4, "type": "Lore",
+      "title": "The Man No Ghost Could Sadden",
+      "description": "Perona's ghosts pass through people and take away their will to live. Luffy, Zoro and Sanji end up on their knees, apologizing for having been born. When it's Usopp's turn, the ghost is the one that falls. He already thinks the worst of himself every single day. Alone against a princess and her army of stuffed animals, he has no strength and doesn't pretend to have it. He has glue, fake cockroaches and a balloon painted like a ten-ton hammer. It's enough: she faints from fright.",
+      "translations": {
+        "pt": {
+          "title": "O Homem que Nenhum Fantasma Entristecia",
+          "description": "Os fantasmas de Perona atravessam as pessoas e levam embora a vontade de viver. Luffy, Zoro e Sanji acabam de joelhos, pedindo desculpa por terem nascido. Na vez de Usopp, quem cai é o fantasma. Ele já pensa o pior de si mesmo todos os dias. Sozinho contra uma princesa e o seu exército de bichos de pelúcia, não tem força nem finge ter. Tem cola, baratas de mentira e um balão pintado de martelo de dez toneladas. É o bastante: ela desmaia de susto."
+        }
+      }
+    },
+    {
+      "id": 5, "arcIslandId": 1, "order": 5, "type": "Lore",
+      "title": "The Samurai with a Borrowed Shadow",
+      "description": "One of the corpses belongs to Ryuma, a legendary swordsman from Wano who, people say, once cut down a dragon. The shadow inside him is Brook's, and that's why he laughs like him, sings like him and beats him with his own technique. Zoro comes in when Brook can't stand up anymore. The two fight on top of a tower, and the last cut is made with fire. Before turning to ash, Ryuma admits defeat, and he hands over his black sword, Shusui. Brook gets his shadow back. Zoro gets the sword of a legend.",
+      "translations": {
+        "pt": {
+          "title": "O Samurai de Sombra Emprestada",
+          "description": "Um dos cadáveres é o de Ryuma, espadachim lendário de Wano que, dizem, um dia cortou um dragão. A sombra dentro dele é a de Brook, e por isso ele ri como ele, canta como ele e o vence com a sua própria técnica. Zoro entra quando Brook já não consegue ficar de pé. Os dois lutam no alto de uma torre, e o último corte é de fogo. Antes de virar cinza, Ryuma reconhece a derrota e entrega a sua espada negra, Shusui. Brook recupera a sombra. Zoro ganha a espada de uma lenda."
+        }
+      }
+    },
+    {
+      "id": 6, "arcIslandId": 1, "order": 6, "type": "Lore",
+      "title": "The Doctor's Masterpiece",
+      "description": "Chopper has admired Doctor Hogback for years. Here he discovers what the genius does with his talent. Cindry, the maid who breaks plates, was an actress loved by everyone. She turned Hogback down, died in a fall, and he brought her body back with someone else's shadow so that it would obey him. Chopper says that this isn't medicine, and that a person isn't a doll. Hogback orders her to do absurd things to prove that he's in charge. In the end, something of the real Cindry refuses. She smiles, and the doctor is left alone under the rubble.",
+      "translations": {
+        "pt": {
+          "title": "A Obra-Prima do Doutor",
+          "description": "Chopper admira o doutor Hogback há anos. Aqui descobre o que o gênio faz com o talento. Cindry, a criada que quebra pratos, foi uma atriz que todos amavam. Ela recusou Hogback, morreu numa queda, e ele trouxe o corpo de volta com a sombra de outra pessoa, para que lhe obedecesse. Chopper diz que aquilo não é medicina, e que gente não é boneca. Hogback a manda fazer absurdos, para provar que é ele quem manda. No fim, algo da verdadeira Cindry se recusa. Ela sorri, e o doutor fica sozinho debaixo dos escombros."
+        }
+      }
+    },
+    {
+      "id": 7, "arcIslandId": 1, "order": 7, "type": "Lore",
+      "title": "The Bride in the Church",
+      "description": "Absalom can turn invisible, and he uses it for the worst. He decides that Nami is going to be his wife and takes her, asleep, to the altar. Sanji arrives in a fury: that power was exactly the one that he had dreamed of having as a boy. He leaves the groom in pieces, but he still needs to stop the giant outside. Nami is saved by Lola, a warthog zombie who had been hunting her for being a rival. They became friends in the middle of the chase. Nami wakes up, sees Lola on the floor and finishes Absalom with lightning.",
+      "translations": {
+        "pt": {
+          "title": "A Noiva na Igreja",
+          "description": "Absalom sabe ficar invisível e usa isso para o pior. Decide que Nami vai ser sua esposa e a leva, desacordada, até o altar. Sanji chega furioso: aquele poder era justamente o que ele sonhava ter quando menino. Deixa o noivo em pedaços, mas ainda precisa ir deter o gigante lá fora. Quem salva Nami é Lola, uma zumbi javali que a caçava por ciúme. As duas ficaram amigas no meio da perseguição. Nami acorda, vê Lola no chão e acaba com Absalom com um raio."
+        }
+      }
+    },
+    {
+      "id": 8, "arcIslandId": 1, "order": 8, "type": "Lore",
+      "title": "A Giant with a Rubber Shadow",
+      "description": "Oars is taller than the mansion and drags islands with a rope. With Luffy's shadow, he has Luffy's appetite, Luffy's stubbornness and Luffy's punches. At first he doesn't want to obey anyone: he wants to be King of the Pirates. When he finally fights, he flattens the whole crew, one by one. Then Moria climbs into his belly and makes him stretch like rubber. The crew gets up anyway. Nami makes it rain, Franky and Usopp freeze his legs, the others pull his back straight, and Luffy falls on it from the sky. The spine breaks. Whoever thought that the Straw Hats were only Luffy learns otherwise.",
+      "translations": {
+        "pt": {
+          "title": "Um Gigante com Sombra de Borracha",
+          "description": "Oars é mais alto que a mansão e puxa ilhas com uma corda. Com a sombra de Luffy, tem a fome de Luffy, a teimosia de Luffy e os socos de Luffy. No começo não quer obedecer a ninguém: quer ser o Rei dos Piratas. Quando enfim luta, derruba o bando inteiro, um por um. Depois Moria se instala na barriga dele e o faz esticar como borracha. O bando se levanta mesmo assim. Nami faz chover, Franky e Usopp congelam as pernas dele, os outros esticam as costas, e Luffy cai do céu em cima delas. A coluna se parte. Quem achava que o Chapéu de Palha era só Luffy aprende que não."
+        }
+      }
+    },
+    {
+      "id": 9, "arcIslandId": 1, "order": 9, "type": "Lore",
+      "title": "A Hundred Shadows before Dawn",
+      "description": "The Rolling Pirates have been hiding in the forest for years, without shadows, waiting for someone able to beat Moria. They put their bet on Luffy and push a hundred shadows into his body. He turns blue, enormous, and fights like a swordsman for ten minutes. When the effect wears off, the sky is getting lighter. Moria swallows a thousand shadows to keep up, and they slip out of him like water. With the sun already touching the castle, Luffy delivers the last blow. The shadows fly home. A few seconds more, and there would be no crew.",
+      "translations": {
+        "pt": {
+          "title": "Cem Sombras antes do Amanhecer",
+          "description": "Os Piratas Rolantes (Rolling Pirates) vivem escondidos na mata há anos, sem sombra, à espera de alguém capaz de vencer Moria. Apostam em Luffy e enfiam cem sombras no corpo dele. Ele fica azul, enorme, e luta como um espadachim por dez minutos. Quando o efeito passa, o céu já clareia. Moria engole mil sombras para acompanhar, e elas lhe escapam como água. Com o sol já tocando o castelo, Luffy dá o último golpe. As sombras voam para casa. Mais uns segundos, e não haveria bando."
+        }
+      }
+    },
+    {
+      "id": 10, "arcIslandId": 1, "order": 10, "type": "Lore",
+      "title": "Nothing Happened",
+      "description": "Nobody has any strength left when another Warlord appears: Bartholomew Kuma, sent to erase the witnesses. He offers a deal. If they hand over Luffy, everyone else lives. Everyone else says no. When the dust settles, Zoro is the only one standing, and he offers his own head in place of his captain's. Sanji tries to go in his place, and Zoro knocks him out. Kuma pulls out of Luffy all the pain of the battle and gives it to Zoro. Sanji finds him later, on his feet, covered in blood. He asks what happened. Zoro says that nothing did.",
+      "translations": {
+        "pt": {
+          "title": "Não Aconteceu Nada",
+          "description": "Ninguém tem mais forças quando aparece outro Corsário: Bartholomew Kuma, enviado para apagar as testemunhas. Ele oferece um acordo. Se entregarem Luffy, todos os outros vivem. Todos os outros dizem que não. Quando a poeira baixa, Zoro é o único de pé e oferece a própria cabeça no lugar da do capitão. Sanji tenta ir no lugar dele, e Zoro o derruba. Kuma arranca de Luffy toda a dor da batalha e a entrega a Zoro. Sanji o encontra depois, de pé, coberto de sangue. Pergunta o que houve. Zoro diz que não aconteceu nada."
+        }
+      }
+    },
+    {
+      "id": 11, "arcIslandId": 1, "order": 11, "type": "Lore",
+      "title": "A Song for a Whale",
+      "description": "Fifty years ago, a small whale followed the Rumbar Pirates everywhere because it loved their music. They left it with a lighthouse keeper and promised to come back after going around the world. They didn't come back. Dying from poison, they played one last time, and recorded the song in a shell for Brook to take. The voices went quiet one by one, until only his was left. When Luffy tells him that Laboon is alive and still waiting, the skeleton without eyes cries. Now he has a crew again, and a promise to keep.",
+      "translations": {
+        "pt": {
+          "title": "Uma Canção para uma Baleia",
+          "description": "Há cinquenta anos, uma baleia pequena seguia os Piratas Rumbar por toda parte, porque amava a música deles. Eles a deixaram com um faroleiro e prometeram voltar depois de dar a volta ao mundo. Não voltaram. Morrendo envenenados, tocaram uma última vez e gravaram a canção numa concha, para Brook levar. As vozes foram se calando, uma a uma, até sobrar só a dele. Quando Luffy conta que Laboon está viva e ainda espera, o esqueleto sem olhos chora. Agora ele tem um bando de novo, e uma promessa a cumprir."
+        }
+      }
+    },
+    {
+      "id": 12, "arcIslandId": 1, "order": 12, "type": "Lore",
+      "title": "Three Shapes in the Fog",
+      "description": "Franky repairs a ship for Lola and her people. As a goodbye, she tears a piece of paper in two and gives half to Nami. It points to her mother, a famous pirate from the New World. Luffy has a paper like that, from his brother Ace. When he takes it out of his hat, it's burning and getting smaller, and Lola knows what that means: Ace's life is in danger. The Sunny sails on. Behind it, in the fog, three enormous shapes with shining eyes watch the ships go by. They had nothing to do with Moria. The Triangle has always been like this.",
+      "translations": {
+        "pt": {
+          "title": "Três Vultos na Névoa",
+          "description": "Franky conserta um navio para Lola e a sua gente. Na despedida, ela rasga um papel em dois e dá metade a Nami. Ele aponta para a mãe dela, uma pirata famosa do Novo Mundo. Luffy tem um papel desses, do irmão Ace. Quando o tira do chapéu, está queimando e encolhendo, e Lola sabe o que isso quer dizer: a vida de Ace corre perigo. O Sunny segue viagem. Atrás dele, na névoa, três vultos enormes de olhos acesos olham os navios passarem. Não tinham nada a ver com Moria. O Triângulo sempre foi assim."
+        }
+      }
+    }
+  ],
+  "eventParticipants": [
+    { "eventId": 1, "characterVersionId": 1 },
+    { "eventId": 1, "characterVersionId": 11 },
+    { "eventId": 1, "characterVersionId": 13 },
+    { "eventId": 1, "characterVersionId": 14 },
+    { "eventId": 1, "characterVersionId": 15 },
+    { "eventId": 2, "characterVersionId": 2 },
+    { "eventId": 2, "characterVersionId": 3 },
+    { "eventId": 2, "characterVersionId": 4 },
+    { "eventId": 2, "characterVersionId": 5 },
+    { "eventId": 2, "characterVersionId": 13 },
+    { "eventId": 2, "characterVersionId": 14 },
+    { "eventId": 2, "characterVersionId": 16 },
+    { "eventId": 3, "characterVersionId": 2 },
+    { "eventId": 3, "characterVersionId": 11 },
+    { "eventId": 3, "characterVersionId": 12 },
+    { "eventId": 3, "characterVersionId": 15 },
+    { "eventId": 3, "characterVersionId": 6 },
+    { "eventId": 3, "characterVersionId": 1 },
+    { "eventId": 4, "characterVersionId": 14 },
+    { "eventId": 4, "characterVersionId": 5 },
+    { "eventId": 5, "characterVersionId": 12 },
+    { "eventId": 5, "characterVersionId": 7 },
+    { "eventId": 5, "characterVersionId": 1 },
+    { "eventId": 6, "characterVersionId": 3 },
+    { "eventId": 6, "characterVersionId": 8 },
+    { "eventId": 6, "characterVersionId": 16 },
+    { "eventId": 6, "characterVersionId": 17 },
+    { "eventId": 7, "characterVersionId": 13 },
+    { "eventId": 7, "characterVersionId": 4 },
+    { "eventId": 7, "characterVersionId": 15 },
+    { "eventId": 7, "characterVersionId": 9 },
+    { "eventId": 8, "characterVersionId": 6 },
+    { "eventId": 8, "characterVersionId": 11 },
+    { "eventId": 8, "characterVersionId": 12 },
+    { "eventId": 8, "characterVersionId": 13 },
+    { "eventId": 8, "characterVersionId": 14 },
+    { "eventId": 8, "characterVersionId": 15 },
+    { "eventId": 8, "characterVersionId": 16 },
+    { "eventId": 8, "characterVersionId": 17 },
+    { "eventId": 8, "characterVersionId": 18 },
+    { "eventId": 8, "characterVersionId": 2 },
+    { "eventId": 9, "characterVersionId": 11 },
+    { "eventId": 9, "characterVersionId": 2 },
+    { "eventId": 9, "characterVersionId": 9 },
+    { "eventId": 10, "characterVersionId": 10 },
+    { "eventId": 10, "characterVersionId": 12 },
+    { "eventId": 10, "characterVersionId": 15 },
+    { "eventId": 10, "characterVersionId": 11 },
+    { "eventId": 10, "characterVersionId": 1 },
+    { "eventId": 11, "characterVersionId": 1 },
+    { "eventId": 11, "characterVersionId": 11 },
+    { "eventId": 12, "characterVersionId": 9 },
+    { "eventId": 12, "characterVersionId": 13 },
+    { "eventId": 12, "characterVersionId": 11 },
+    { "eventId": 12, "characterVersionId": 1 },
+    { "eventId": 12, "characterVersionId": 18 }
+  ]
+}

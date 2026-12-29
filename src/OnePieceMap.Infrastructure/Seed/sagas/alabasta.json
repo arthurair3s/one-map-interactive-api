@@ -1,7 +1,13 @@
 {
   "saga": {"id": 1, "name": "Alabasta", "slug": "alabasta", "order": 2},
   "arcs": [
-    { "id": 1, "name": "Reverse Mountain", "slug": "reverse-mountain", "order": 1, "globalOrder": 7 }
+    { "id": 1, "name": "Reverse Mountain", "slug": "reverse-mountain", "order": 1, "globalOrder": 7 },
+    { "id": 2, "name": "Whisky Peak", "slug": "whisky-peak", "order": 2, "globalOrder": 8 },
+    { "id": 3, "name": "Little Garden", "slug": "little-garden", "order": 3, "globalOrder": 9 },
+    { "id": 4, "name": "Drum Island", "slug": "drum-island", "order": 4, "globalOrder": 10,
+      "translations": { "pt": { "name": "Ilha de Drum (Drum Island)" } } },
+    { "id": 5, "name": "Alabasta", "slug": "alabasta", "order": 5, "globalOrder": 11,
+      "translations": { "pt": { "name": "Alabasta" } } }
   ],
   "islands": [
     {
@@ -17,10 +23,115 @@
           "description": "Dois cabos de rocha vermelha ao pé da Reverse Mountain, um de cada lado da correnteza que despeja todos os navios na Grand Line. Cada um tem o seu farol, e o velho faroleiro, Crocus, mora aqui. É o começo de toda viagem por este mar, e a primeira ilha que uma tripulação escolhe decide a sua rota. Uma baleia enorme, chamada Laboon, espera nos cabos há cinquenta anos."
         }
       }
+    },
+    {
+      "id": 2, "name": "Whisky Peak", "slug": "whisky-peak",
+      "description": "A town of clay houses on both banks of a river, at the foot of rocks shaped like giant cacti. It is the only town on Cactus Island and one of the first stops on the Grand Line. It makes good liquor, loves music and has an unusual habit: it welcomes pirates with a party.",
+      "coordinateX": -1739.5, "coordinateY": 0, "coordinateZ": 1871.3,
+      "rotationY": 0, "scale": 4.37,
+      "modelUrl": "/models/whisky-peak.glb", "thumbnailUrl": "/thumbs/whisky-peak.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Whisky Peak",
+          "description": "Uma cidade de casas de barro nas duas margens de um rio, ao pé de rochas em forma de cactos gigantes. É a única cidade da Ilha Cactus (Cactus Island) e uma das primeiras paradas da Grand Line. Faz boa bebida, adora música e tem um costume estranho: recebe piratas com festa."
+        }
+      }
+    },
+    {
+      "id": 3, "name": "Little Garden", "slug": "little-garden",
+      "description": "An island where time stopped in the age of the dinosaurs. A hot jungle covers everything between small volcanoes and two pale mountains full of holes. The Log Pose takes a whole year to set here, and few people last that long. The explorer Louis Arnote gave it its name: to those who live here, he wrote, the island is just a little garden.",
+      "coordinateX": -1086.8, "coordinateY": 0, "coordinateZ": 1720.8,
+      "rotationY": 0, "scale": 5.273,
+      "modelUrl": "/models/little-garden.glb", "thumbnailUrl": "/thumbs/little-garden.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Little Garden",
+          "description": "Uma ilha em que o tempo parou na era dos dinossauros. Uma selva quente cobre tudo, entre vulcões pequenos e duas montanhas claras, cheias de buracos. O Log Pose leva um ano inteiro para se ajustar aqui, e pouca gente dura tanto. Quem deu o nome foi o explorador Louis Arnote: para os seus moradores, escreveu ele, a ilha não passa de um pequeno jardim."
+        }
+      }
+    },
+    {
+      "id": 4, "name": "Drum Island", "slug": "drum-island",
+      "description": "A winter island where the snow never melts. Huge drum-shaped mountains rise out of the ground, and a white castle stands on top of the tallest, more than five thousand meters up. In the villages below, people live in round brick houses. The country was once famous for its medicine. Today it has a single doctor, and they say she is a witch.",
+      "coordinateX": -320.5, "coordinateY": 0, "coordinateZ": 1838.5,
+      "rotationY": 0, "scale": 5.558,
+      "modelUrl": "/models/drum-island.glb", "thumbnailUrl": "/thumbs/drum-island.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Ilha de Drum (Drum Island)",
+          "description": "Uma ilha de inverno em que a neve nunca derrete. Montanhas enormes, em forma de tambor, saem do chão, e no topo da maior, a mais de cinco mil metros, fica um castelo branco. Nas vilas lá embaixo, as pessoas moram em casas redondas de tijolo. O país já foi famoso pela medicina. Hoje tem uma única médica, e dizem que ela é uma bruxa."
+        }
+      }
+    },
+    {
+      "id": 5, "name": "Nanohana", "slug": "nanohana",
+      "description": "The port where most travelers first set foot in Alabasta. The houses are pale, pink and lilac, the market smells of perfume, and beyond the last street the desert begins. It has not rained here for three years.",
+      "coordinateX": 909.9, "coordinateY": 0, "coordinateZ": 2027.1,
+      "rotationY": 0, "scale": 2.2,
+      "modelUrl": "/models/nanohana.glb", "thumbnailUrl": "/thumbs/nanohana.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Nanohana",
+          "description": "O porto por onde quase todo viajante entra em Alabasta. As casas são claras, cor-de-rosa e lilás, o mercado cheira a perfume e, depois da última rua, começa o deserto. Faz três anos que não chove aqui."
+        }
+      }
+    },
+    {
+      "id": 6, "name": "Yuba", "slug": "yuba",
+      "description": "An oasis that became a town, where the caravans of the west used to cross. Sandstorms keep coming, and the sand has swallowed streets, wells and most of the palm trees. Almost everyone has left. At night you can hear one shovel.",
+      "coordinateX": 560.7, "coordinateY": 0, "coordinateZ": 1785.3,
+      "rotationY": 0, "scale": 1.415,
+      "modelUrl": "/models/yuba.glb", "thumbnailUrl": "/thumbs/yuba.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Yuba",
+          "description": "Um oásis que virou cidade, onde se cruzavam as caravanas do oeste. As tempestades não param, e a areia engoliu ruas, poços e quase todas as palmeiras. Quase todo mundo foi embora. À noite, dá para ouvir uma pá."
+        }
+      }
+    },
+    {
+      "id": 7, "name": "Rainbase", "slug": "rainbase",
+      "description": "The city of dreams, where people come to get rich in one night. While the rest of the country counts drops of water, here there is a lake, and in the middle of it a casino in the shape of a pyramid, with a golden crocodile on top. It belongs to the hero of the kingdom.",
+      "coordinateX": 605.8, "coordinateY": 0, "coordinateZ": 1639.9,
+      "rotationY": 0, "scale": 2.305,
+      "modelUrl": "/models/rainbase.glb", "thumbnailUrl": "/thumbs/rainbase.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Rainbase",
+          "description": "A cidade dos sonhos, aonde se vem para ficar rico numa noite. Enquanto o resto do país conta gotas de água, aqui há um lago e, no meio dele, um cassino em forma de pirâmide, com um crocodilo dourado no topo. O dono é o herói do reino."
+        }
+      }
+    },
+    {
+      "id": 8, "name": "Alubarna", "slug": "alubarna",
+      "description": "The capital of Alabasta, built on top of a huge round rock in the middle of the desert. Long stairways climb the walls, every avenue leads to the white palace, and the golden domes can be seen from the dunes. The royal family has lived here for thousands of years.",
+      "coordinateX": 1010.1, "coordinateY": 0, "coordinateZ": 1681.6,
+      "rotationY": 0, "scale": 3.788,
+      "modelUrl": "/models/alubarna.glb", "thumbnailUrl": "/thumbs/alubarna.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Alubarna",
+          "description": "A capital de Alabasta, construída em cima de uma enorme rocha redonda no meio do deserto. Escadarias compridas sobem os paredões, toda avenida leva ao palácio branco, e as cúpulas douradas são vistas das dunas. A família real vive aqui há milhares de anos."
+        }
+      }
     }
   ],
   "arcIslands": [
-    { "id": 1, "arcId": 1, "islandId": 1, "order": 1 }
+    { "id": 1, "arcId": 1, "islandId": 1, "order": 1 },
+    { "id": 2, "arcId": 2, "islandId": 2, "order": 1 },
+    { "id": 3, "arcId": 3, "islandId": 3, "order": 1 },
+    { "id": 4, "arcId": 4, "islandId": 4, "order": 1 },
+    { "id": 5, "arcId": 5, "islandId": 5, "order": 1 },
+    { "id": 6, "arcId": 5, "islandId": 6, "order": 2 },
+    { "id": 7, "arcId": 5, "islandId": 7, "order": 3 },
+    { "id": 8, "arcId": 5, "islandId": 8, "order": 4 }
   ],
   "characterVersions": [
     {
@@ -130,6 +241,570 @@
           "description": "O cozinheiro do Going Merry. Ao ouvir a história de Laboon, diz o que ninguém quer dizer: depois de cinquenta anos, os piratas que a baleia espera devem ter morrido. É todo gentil com Miss Wednesday e não tem paciência com um capitão que come a parte de todo mundo."
         }
       }
+    },
+    {
+      "id": 10, "characterId": 50, "arcId": 2,
+      "alias": "Igaram", "epithet": "Mr. 8", "bounty": null, "status": "Unknown",
+      "factionId": 13, "imageUrl": "/portraits/igaram-1.png",
+      "description": "Mayor of Whisky Peak by day and agent Mr. 8 by night. In truth he is the captain of Alabasta's royal guard. He has enormous curls, clears his throat to tune his voice and hides a shotgun in his saxophone. He would do anything for Vivi, even put on her clothes and sail off as bait.",
+      "translations": {
+        "pt": {
+          "alias": "Igaram", "epithet": "Mr. 8",
+          "description": "De dia, prefeito de Whisky Peak; de noite, o agente Mr. 8. Na verdade, é o capitão da guarda real de Alabasta. Tem cachos enormes, afina a voz antes de falar e esconde uma espingarda no saxofone. Faria tudo por Vivi, até vestir as roupas dela e zarpar como isca."
+        }
+      }
+    },
+    {
+      "id": 11, "characterId": 51, "arcId": 2,
+      "alias": "Miss Monday", "epithet": "", "bounty": null, "status": "Unknown",
+      "factionId": 12, "imageUrl": "/portraits/miss-monday-1.png",
+      "description": "Mr. 8's partner, a woman of enormous strength who goes to the party dressed as a nun. Zoro beats her at her own game, a contest of raw strength. When she learns who Miss Wednesday really is, she stays behind to hold off the killers.",
+      "translations": {
+        "pt": {
+          "alias": "Miss Monday", "epithet": "",
+          "description": "A parceira de Mr. 8, uma mulher de força descomunal que vai à festa vestida de freira. Zoro a vence no jogo dela, uma disputa de pura força. Quando descobre quem é Miss Wednesday, fica para trás para segurar os assassinos."
+        }
+      }
+    },
+    {
+      "id": 12, "characterId": 48, "arcId": 2,
+      "alias": "Mr. 9", "epithet": "", "bounty": null, "status": "Unknown",
+      "factionId": 12, "imageUrl": "/portraits/mr-9-2.png",
+      "description": "The man with the crown turns out to be a low-ranked agent of Baroque Works, who fights with metal bats and more acrobatics than sense. He had no idea that his partner was a princess. He still throws himself in front of an explosion for her.",
+      "translations": {
+        "pt": {
+          "alias": "Mr. 9", "epithet": "",
+          "description": "O homem de coroa é, na verdade, um agente de nível baixo da Baroque Works, que luta com tacos de metal e mais acrobacia do que juízo. Não fazia ideia de que a parceira era uma princesa. Mesmo assim, se joga na frente de uma explosão por ela."
+        }
+      }
+    },
+    {
+      "id": 13, "characterId": 49, "arcId": 2,
+      "alias": "Nefertari Vivi", "epithet": "Princess of Alabasta", "bounty": null, "status": "Alive",
+      "factionId": 13, "imageUrl": "/portraits/miss-wednesday-2.png",
+      "description": "The haughty laugh was part of the costume. Vivi is the princess of Alabasta, and she joined Baroque Works under a false name to discover who was turning her people against her father. Now she knows, and she has to reach home before the war starts. The ones taking her there are pirates.",
+      "translations": {
+        "pt": {
+          "alias": "Nefertari Vivi", "epithet": "Princesa de Alabasta",
+          "description": "A risada arrogante fazia parte da fantasia. Vivi é a princesa de Alabasta e entrou na Baroque Works com um nome falso para descobrir quem jogava o seu povo contra o seu pai. Agora ela sabe, e precisa chegar em casa antes que a guerra comece. Quem vai levá-la são piratas."
+        }
+      }
+    },
+    {
+      "id": 14, "characterId": 52, "arcId": 2,
+      "alias": "Karoo", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 13, "imageUrl": "/portraits/karoo-1.png",
+      "description": "A riding duck as big as a pony, and Vivi's oldest companion on this mission. He is fast when he understands the order, which is not always. When the crew goes looking for him, he is already on the ship.",
+      "translations": {
+        "pt": {
+          "alias": "Karoo", "epithet": "",
+          "description": "Um pato de montaria do tamanho de um pônei, companheiro de Vivi nesta missão. É rápido quando entende a ordem, o que nem sempre acontece. Quando a tripulação sai para procurá-lo, ele já está no navio."
+        }
+      }
+    },
+    {
+      "id": 15, "characterId": 53, "arcId": 2,
+      "alias": "Mr. 5", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 12, "imageUrl": "/portraits/mr-5-1.png",
+      "description": "An agent in a long coat and dark glasses, sent to silence the traitors. He ate the Bomb-Bomb Fruit, and any part of his body can explode, including what he picks out of his nose.",
+      "translations": {
+        "pt": {
+          "alias": "Mr. 5", "epithet": "",
+          "description": "Um agente de casaco comprido e óculos escuros, enviado para calar os traidores. Comeu a Fruta da Explosão (Bomb-Bomb Fruit), e qualquer parte do seu corpo pode explodir, até o que ele tira do nariz."
+        }
+      }
+    },
+    {
+      "id": 16, "characterId": 54, "arcId": 2,
+      "alias": "Miss Valentine", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 12, "imageUrl": "/portraits/miss-valentine-1.png",
+      "description": "Mr. 5's partner, who laughs at everything and never lets go of her parasol. With the Kilo-Kilo Fruit she can weigh as little as one kilo or as much as ten thousand. She floats up on the wind of an explosion and comes down like a boulder.",
+      "translations": {
+        "pt": {
+          "alias": "Miss Valentine", "epithet": "",
+          "description": "A parceira de Mr. 5, que ri de tudo e não larga a sombrinha. Com a Fruta do Quilo (Kilo-Kilo Fruit), pode pesar de um quilo a dez mil. Ela sobe com o vento de uma explosão e desce como um rochedo."
+        }
+      }
+    },
+    {
+      "id": 17, "characterId": 55, "arcId": 2,
+      "alias": "Miss All Sunday", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 12, "imageUrl": "/portraits/miss-all-sunday-1.png",
+      "description": "The vice president of Baroque Works and the only one who works beside Mr. 0. She let Vivi follow her and find out the truth, and nobody knows why. She is calm and always smiling, and she disarms the whole crew without leaving her seat.",
+      "translations": {
+        "pt": {
+          "alias": "Miss All Sunday", "epithet": "",
+          "description": "A vice-presidente da Baroque Works, e a única que trabalha ao lado de Mr. 0. Deixou que Vivi a seguisse e descobrisse a verdade, e ninguém sabe por quê. Calma e sempre sorrindo, desarma a tripulação inteira sem sair do lugar."
+        }
+      }
+    },
+    {
+      "id": 18, "characterId": 1, "arcId": 2,
+      "alias": "Luffy", "epithet": "Straw Hat", "bounty": 30000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/luffy-4.png",
+      "description": "He sleeps through a battle, wakes up and picks a fight with the wrong person. When he learns that one of the Seven Warlords is after them, he can hardly wait to meet him. He agrees to take Vivi home and refuses to let an enemy choose his route.",
+      "translations": {
+        "pt": {
+          "alias": "Luffy", "epithet": "Chapéu de Palha",
+          "description": "Dorme durante uma batalha, acorda e compra briga com a pessoa errada. Quando descobre que um dos Sete Corsários está atrás deles, mal pode esperar para conhecê-lo. Aceita levar Vivi para casa e não deixa um inimigo escolher o seu caminho."
+        }
+      }
+    },
+    {
+      "id": 19, "characterId": 4, "arcId": 2,
+      "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/zoro-4.png",
+      "description": "He never trusted the party. While his friends sleep, he tests his two new swords, Yubashiri and Sandai Kitetsu, on a town full of bounty hunters. They take him for the captain. His real problem that night is Luffy.",
+      "translations": {
+        "pt": {
+          "alias": "Roronoa Zoro", "epithet": "Caçador de Piratas",
+          "description": "Nunca confiou naquela festa. Enquanto os amigos dormem, testa as duas espadas novas, Yubashiri e Sandai Kitetsu, numa cidade cheia de caçadores de recompensas. Todos acham que o capitão é ele. O problema de verdade, naquela noite, é Luffy."
+        }
+      }
+    },
+    {
+      "id": 20, "characterId": 10, "arcId": 2,
+      "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/nami-4.png",
+      "description": "She drinks a nun under the table, pretends to pass out and goes looking for the town's treasure. She takes on the job of escorting a princess for a billion berries, finds out that the princess has no money and that the enemy is a Warlord, and is the only one who understands how bad the news is.",
+      "translations": {
+        "pt": {
+          "alias": "Nami", "epithet": "",
+          "description": "Vence uma freira na bebida, finge que apagou e sai atrás do tesouro da cidade. Aceita escoltar uma princesa por um bilhão de berries, descobre que a princesa não tem dinheiro e que o inimigo é um corsário, e é a única que entende o tamanho do problema."
+        }
+      }
+    },
+    {
+      "id": 21, "characterId": 56, "arcId": 3,
+      "alias": "Dorry", "epithet": "Blue Ogre", "bounty": 100000000, "status": "Alive",
+      "factionId": 14, "imageUrl": "/portraits/dorry-1.png",
+      "description": "A giant from Elbaph with a sword and a laugh that shakes the trees. A century ago he led a pirate crew together with Brogy, the friend he has been fighting ever since. He offers his guests dinosaur meat and does not complain about an unfair fight, because his god does not make mistakes.",
+      "translations": {
+        "pt": {
+          "alias": "Dorry", "epithet": "Ogro Azul",
+          "description": "Um gigante de Elbaph, com uma espada e uma risada que sacode as árvores. Há um século, comandava um bando de piratas junto com Brogy, o amigo com quem luta desde então. Oferece carne de dinossauro às visitas e não reclama de uma luta injusta, porque o deus dele não erra."
+        }
+      }
+    },
+    {
+      "id": 22, "characterId": 57, "arcId": 3,
+      "alias": "Brogy", "epithet": "Red Ogre", "bounty": 100000000, "status": "Alive",
+      "factionId": 14, "imageUrl": "/portraits/brogy-1.png",
+      "description": "Dorry's rival and best friend, with an axe the size of a house. He could have gone home a hundred years ago, but no warrior of Elbaph walks away from a duel. When he believes that he has won at last, he cries so hard that it sounds like a storm.",
+      "translations": {
+        "pt": {
+          "alias": "Brogy", "epithet": "Ogro Vermelho",
+          "description": "O rival e melhor amigo de Dorry, com um machado do tamanho de uma casa. Poderia ter voltado para casa há cem anos, mas nenhum guerreiro de Elbaph abandona um duelo. Quando acredita que enfim venceu, chora tanto que parece uma tempestade."
+        }
+      }
+    },
+    {
+      "id": 23, "characterId": 58, "arcId": 3,
+      "alias": "Mr. 3", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 12, "imageUrl": "/portraits/mr-3-1.png",
+      "description": "An agent who calls his crimes art. His hair is tied in the shape of a 3, and with the Wax-Wax Fruit he makes walls, swords and copies of himself. He never fights if he can set a trap. He wants to turn Vivi and the pirates into statues, with fear still on their faces.",
+      "translations": {
+        "pt": {
+          "alias": "Mr. 3", "epithet": "",
+          "description": "Um agente que chama os seus crimes de arte. Prende o cabelo em forma de 3 e, com a Fruta da Cera (Wax-Wax Fruit), faz paredes, espadas e cópias de si mesmo. Nunca luta quando pode armar uma cilada. Quer transformar Vivi e os piratas em estátuas, com o medo ainda no rosto."
+        }
+      }
+    },
+    {
+      "id": 24, "characterId": 59, "arcId": 3,
+      "alias": "Miss Goldenweek", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 12, "imageUrl": "/portraits/miss-goldenweek-1.png",
+      "description": "Mr. 3's partner, a girl in a big hat who would rather have a picnic than work. She has no Devil Fruit. Her paints are enough: with the right color she makes anyone laugh, cry or stop caring.",
+      "translations": {
+        "pt": {
+          "alias": "Miss Goldenweek", "epithet": "",
+          "description": "A parceira de Mr. 3, uma menina de chapéu grande que prefere um piquenique ao trabalho. Não tem nenhuma Fruta do Diabo. As tintas bastam: com a cor certa, faz qualquer um rir, chorar ou deixar tudo para lá."
+        }
+      }
+    },
+    {
+      "id": 25, "characterId": 17, "arcId": 3,
+      "alias": "Usopp", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/usopp-3.png",
+      "description": "He came ashore trembling and found out what he wants to be. In the giants he sees the brave warriors of the sea he has always made up stories about. He promises himself that one day he will visit Elbaph, and that same day he saves his friends with an idea and a bottle of oil.",
+      "translations": {
+        "pt": {
+          "alias": "Usopp", "epithet": "",
+          "description": "Desembarcou tremendo e descobriu o que quer ser. Nos gigantes, vê os bravos guerreiros do mar sobre os quais sempre inventou histórias. Promete a si mesmo que um dia vai conhecer Elbaph e, no mesmo dia, salva os amigos com uma ideia e um pouco de óleo."
+        }
+      }
+    },
+    {
+      "id": 26, "characterId": 10, "arcId": 3,
+      "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/nami-5.png",
+      "description": "She knew from a book that this island was trouble. She ends up on top of a giant candle, turning into wax from the feet up. She gets out of it, but not unharmed: something bit her in the jungle, and she hides it until she can no longer stand.",
+      "translations": {
+        "pt": {
+          "alias": "Nami", "epithet": "",
+          "description": "Sabia, por um livro, que esta ilha era encrenca. Acaba em cima de uma vela gigante, virando cera dos pés para cima. Sai dessa, mas não ilesa: alguma coisa a picou na selva, e ela só para de esconder quando já não consegue ficar de pé."
+        }
+      }
+    },
+    {
+      "id": 27, "characterId": 22, "arcId": 3,
+      "alias": "Sanji", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/sanji-3.png",
+      "description": "He misses the whole battle and still decides how it ends. While the others fight, he sits down in the enemy's house, answers the phone and convinces the most dangerous man in the company that everyone is dead. He comes back with the way to Alabasta in his pocket.",
+      "translations": {
+        "pt": {
+          "alias": "Sanji", "epithet": "",
+          "description": "Perde a batalha inteira e, mesmo assim, decide o final dela. Enquanto os outros lutam, senta na casa do inimigo, atende a ligação e convence o homem mais perigoso da empresa de que todos morreram. Volta com o caminho de Alabasta no bolso."
+        }
+      }
+    },
+    {
+      "id": 28, "characterId": 60, "arcId": 4,
+      "alias": "Tony Tony Chopper", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/chopper-1.png",
+      "description": "A reindeer with a blue nose who ate the Human-Human Fruit. He can talk, stand on two legs and change shape, and for six years he studied medicine with Kureha. He hides backwards, with his whole body showing, and turns every compliment into an insult and a dance. He wants to become a doctor who can cure anything.",
+      "translations": {
+        "pt": {
+          "alias": "Tony Tony Chopper", "epithet": "",
+          "description": "Uma rena de nariz azul que comeu a Fruta Humano-Humano (Human-Human Fruit). Fala, anda em duas pernas, muda de forma e estudou medicina com Kureha durante seis anos. Esconde-se ao contrário, com o corpo todo de fora, e responde a cada elogio com um xingamento e uma dancinha. Quer ser um médico capaz de curar qualquer doença."
+        }
+      }
+    },
+    {
+      "id": 29, "characterId": 61, "arcId": 4,
+      "alias": "Dr. Kureha", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/dr-kureha-1.png",
+      "description": "The last doctor in Drum, 139 years old and proud of her figure. She charges whatever she likes, usually half of everything the patient owns, and anyone who tries to leave before being cured gets a knife instead of a discharge. She told Hiriluk that she would not take care of his reindeer. She did.",
+      "translations": {
+        "pt": {
+          "alias": "Dra. Kureha", "epithet": "",
+          "description": "A última médica de Drum, com 139 anos e orgulho da boa forma. Cobra o quanto quer, em geral metade de tudo o que o paciente tem, e quem tenta sair antes da cura recebe uma faca em vez de alta. Disse a Hiriluk que não ia cuidar da rena dele. Cuidou."
+        }
+      }
+    },
+    {
+      "id": 30, "characterId": 62, "arcId": 4,
+      "alias": "Dr. Hiriluk", "epithet": "", "bounty": null, "status": "Deceased",
+      "factionId": 5, "imageUrl": "/portraits/dr-hiriluk-1.png",
+      "description": "Once a thief with a heart that no doctor could cure, until the sight of cherry trees in bloom healed him. He spent the next thirty years trying to make them blossom in a land of snow, to heal its people the same way. He was a bad doctor and an unwelcome one. He was the first person to call Chopper his son.",
+      "translations": {
+        "pt": {
+          "alias": "Dr. Hiriluk", "epithet": "",
+          "description": "Já foi um ladrão com um coração que nenhum médico curava, até que a visão de cerejeiras em flor o salvou. Passou os trinta anos seguintes tentando fazê-las florescer numa terra de neve, para curar o povo do mesmo jeito. Era um péssimo médico, e ninguém o queria por perto. Foi a primeira pessoa a chamar Chopper de filho."
+        }
+      }
+    },
+    {
+      "id": 31, "characterId": 63, "arcId": 4,
+      "alias": "Dalton", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 15, "imageUrl": "/portraits/dalton-1.png",
+      "description": "The former captain of the king's guard. With the Ox-Ox Fruit he can turn into a bison. For years he obeyed orders he was ashamed of, until he saw how a quack doctor died for people who laughed at him. He believes that a country is its people, and they would like him to lead them. He thinks he does not deserve it.",
+      "translations": {
+        "pt": {
+          "alias": "Dalton", "epithet": "",
+          "description": "O antigo capitão da guarda do rei. Com a Fruta do Boi (Ox-Ox Fruit), vira um bisão. Por anos, obedeceu a ordens de que se envergonhava, até ver um médico charlatão morrer por gente que ria dele. Acredita que um país é o seu povo, e o povo gostaria que ele o liderasse. Ele acha que não merece."
+        }
+      }
+    },
+    {
+      "id": 32, "characterId": 64, "arcId": 4,
+      "alias": "Wapol", "epithet": "Tin Plate", "bounty": null, "status": "Alive",
+      "factionId": 15, "imageUrl": "/portraits/wapol-1.png",
+      "description": "King of Drum by inheritance and by nothing else. With the Munch-Munch Fruit he can eat houses, cannons and even his own officers, and turn what he eats into weapons. He once slapped a small princess at a meeting of kings, just because he could. He was the first to flee when his country needed him.",
+      "translations": {
+        "pt": {
+          "alias": "Wapol", "epithet": "Lata",
+          "description": "Rei de Drum por herança, e por mais nada. Com a Fruta da Mastigação (Munch-Munch Fruit), come casas, canhões e até os próprios oficiais, e transforma em arma o que comeu. Certa vez, deu um tapa numa princesinha numa reunião de reis, só porque podia. Foi o primeiro a fugir quando o seu país precisou dele."
+        }
+      }
+    },
+    {
+      "id": 33, "characterId": 1, "arcId": 4,
+      "alias": "Luffy", "epithet": "Straw Hat", "bounty": 30000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/luffy-5.png",
+      "description": "He has never been sick a day in his life and cannot see why snow should stop him. In Drum he learns that a captain sometimes has to bow his head. He climbs a mountain with a friend on his back, and he defends a stranger's flag as if it were his own.",
+      "translations": {
+        "pt": {
+          "alias": "Luffy", "epithet": "Chapéu de Palha",
+          "description": "Nunca ficou doente na vida e não entende por que a neve o faria parar. Em Drum, aprende que às vezes um capitão precisa abaixar a cabeça. Sobe uma montanha com uma amiga nas costas e defende a bandeira de um desconhecido como se fosse a dele."
+        }
+      }
+    },
+    {
+      "id": 34, "characterId": 10, "arcId": 4,
+      "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/nami-6.png",
+      "description": "The bite she hid turns out to be from a tick that had been extinct for a hundred years. Even with a fever of forty degrees, she would rather reach Alabasta than look for a doctor, because Vivi's country cannot wait. She pays Kureha with a key stolen from the king himself.",
+      "translations": {
+        "pt": {
+          "alias": "Nami", "epithet": "",
+          "description": "A picada que ela escondia era de um carrapato extinto havia cem anos. Mesmo com quarenta graus de febre, prefere chegar a Alabasta a procurar um médico, porque o país de Vivi não pode esperar. Paga Kureha com uma chave que roubou do próprio rei."
+        }
+      }
+    },
+    {
+      "id": 35, "characterId": 49, "arcId": 4,
+      "alias": "Nefertari Vivi", "epithet": "Princess of Alabasta", "bounty": null, "status": "Alive",
+      "factionId": 13, "imageUrl": "/portraits/miss-wednesday-3.png",
+      "description": "Every hour counts for her country, and she is the one who decides to stop. A crew that lets a friend die, she says, will never reach Alabasta anyway. In front of the rifles she shows Luffy what a princess knows about strength: sometimes it means kneeling.",
+      "translations": {
+        "pt": {
+          "alias": "Nefertari Vivi", "epithet": "Princesa de Alabasta",
+          "description": "Cada hora conta para o seu país, e é ela quem decide parar. Uma tripulação que deixa uma amiga morrer, diz, não chegaria a Alabasta de qualquer jeito. Diante das espingardas, mostra a Luffy o que uma princesa sabe sobre força: às vezes, é preciso se ajoelhar."
+        }
+      }
+    },
+    {
+      "id": 36, "characterId": 65, "arcId": 5,
+      "alias": "Crocodile", "epithet": "Desert King", "bounty": null, "status": "Alive",
+      "factionId": 12, "imageUrl": "/portraits/crocodile-1.png",
+      "description": "To the people of Alabasta he is a hero, one of the seven pirates who work with the government, and he drives off any raider who comes near. He is also Mr. 0, the head of Baroque Works and the man who stole the rain. The Sand-Sand Fruit turns his body into sand and lets him dry up anything he touches. He laughs at anyone who still dreams big.",
+      "translations": {
+        "pt": {
+          "alias": "Crocodile", "epithet": "Rei do Deserto",
+          "description": "Para o povo de Alabasta, é um herói, um dos sete piratas que trabalham com o governo, e espanta qualquer saqueador que se aproxime. É também Mr. 0, o chefe da Baroque Works e o homem que roubou a chuva. A Fruta da Areia (Sand-Sand Fruit) transforma o corpo dele em areia e seca tudo o que ele toca. Zomba de quem ainda sonha alto."
+        }
+      }
+    },
+    {
+      "id": 37, "characterId": 55, "arcId": 5,
+      "alias": "Nico Robin", "epithet": "Miss All Sunday", "bounty": 79000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/miss-all-sunday-2.png",
+      "description": "For four years she stood at Crocodile's side as Miss All Sunday, and she betrayed him with a lie. She is an archaeologist who can read the ancient stones, and there has been a price on her head since she was eight. The Flower-Flower Fruit makes her arms bloom anywhere she likes. She wanted to be left behind under the palace, and Luffy carried her out. Now she says that it is his fault that she is alive.",
+      "translations": {
+        "pt": {
+          "alias": "Nico Robin", "epithet": "Miss All Sunday",
+          "description": "Por quatro anos, ficou ao lado de Crocodile como Miss All Sunday, e o traiu com uma mentira. É uma arqueóloga que sabe ler as pedras antigas, e há um preço pela cabeça dela desde os oito anos. A Fruta da Flor (Flower-Flower Fruit) faz seus braços brotarem onde ela quiser. Queria ficar para trás, debaixo do palácio, e Luffy a tirou de lá. Agora diz que a culpa de estar viva é dele."
+        }
+      }
+    },
+    {
+      "id": 38, "characterId": 66, "arcId": 5,
+      "alias": "Portgas D. Ace", "epithet": "Fire Fist", "bounty": null, "status": "Alive",
+      "factionId": 16, "imageUrl": "/portraits/ace-1.png",
+      "description": "Luffy's older brother, and the commander of Whitebeard's second division. He has the manners that Luffy lacks, though he falls asleep in the middle of lunch. The Flame-Flame Fruit makes him fire itself. He left his crew to settle a debt: the man he is hunting was under his command.",
+      "translations": {
+        "pt": {
+          "alias": "Portgas D. Ace", "epithet": "Punho de Fogo",
+          "description": "O irmão mais velho de Luffy e comandante da segunda divisão de Barba Branca. Tem a educação que falta a Luffy, embora pegue no sono no meio do almoço. A Fruta do Fogo (Flame-Flame Fruit) faz dele o próprio fogo. Deixou o bando para acertar uma conta: o homem que persegue estava sob o seu comando."
+        }
+      }
+    },
+    {
+      "id": 39, "characterId": 49, "arcId": 5,
+      "alias": "Nefertari Vivi", "epithet": "Princess of Alabasta", "bounty": null, "status": "Alive",
+      "factionId": 13, "imageUrl": "/portraits/miss-wednesday-4.png",
+      "description": "She crossed half the sea to come home and found a war. She stands in front of two armies with her arms open, and she shouts until she has no voice, even when no one listens. When it is over, she could leave with her friends. She stays, and keeps the mark on her arm.",
+      "translations": {
+        "pt": {
+          "alias": "Nefertari Vivi", "epithet": "Princesa de Alabasta",
+          "description": "Atravessou meio mar para voltar para casa e encontrou uma guerra. Fica de braços abertos na frente de dois exércitos e grita até perder a voz, mesmo quando ninguém escuta. Quando tudo acaba, poderia ir embora com os amigos. Ela fica, e guarda a marca no braço."
+        }
+      }
+    },
+    {
+      "id": 40, "characterId": 67, "arcId": 5,
+      "alias": "Koza", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 13, "imageUrl": "/portraits/koza-1.png",
+      "description": "Leader of the rebels, and Vivi's friend since they were children. Back then he led a gang of kids who swore to protect the country, with the princess as his deputy. He fights the king because he believes the king betrayed that same country. When he sees the truth, he raises a white flag and is shot in the back.",
+      "translations": {
+        "pt": {
+          "alias": "Koza", "epithet": "",
+          "description": "Líder dos rebeldes e amigo de Vivi desde criança. Naquele tempo, comandava um bando de crianças que jurou proteger o país, com a princesa de vice. Luta contra o rei porque acredita que ele traiu esse mesmo país. Quando descobre a verdade, ergue uma bandeira branca e leva um tiro pelas costas."
+        }
+      }
+    },
+    {
+      "id": 41, "characterId": 68, "arcId": 5,
+      "alias": "Nefertari Cobra", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 13, "imageUrl": "/portraits/nefertari-cobra-1.png",
+      "description": "King of Alabasta and Vivi's father. When the people accuse him of stealing the rain, he refuses to attack them. A country is its people, he says. He would rather risk the tomb of his ancestors, and his own life, than give Crocodile what he is looking for.",
+      "translations": {
+        "pt": {
+          "alias": "Nefertari Cobra", "epithet": "",
+          "description": "Rei de Alabasta e pai de Vivi. Quando o povo o acusa de roubar a chuva, recusa-se a atacá-lo. Um país é o seu povo, diz. Prefere arriscar o túmulo dos antepassados, e a própria vida, a entregar a Crocodile o que ele procura."
+        }
+      }
+    },
+    {
+      "id": 42, "characterId": 69, "arcId": 5,
+      "alias": "Toto", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 13, "imageUrl": "/portraits/toto-1.png",
+      "description": "He founded Yuba with a group of settlers, at the king's request. The storms bury the town and he digs it out again, night after night. He was once a big man, and thirst has left him very thin. His son leads the rebellion, and he has never stopped believing in the king.",
+      "translations": {
+        "pt": {
+          "alias": "Toto", "epithet": "",
+          "description": "Fundou Yuba com um grupo de colonos, a pedido do rei. As tempestades enterram a cidade e ele a desenterra, noite após noite. Já foi um homem gordo, e a sede o deixou muito magro. O filho comanda a rebelião, e ele nunca deixou de acreditar no rei."
+        }
+      }
+    },
+    {
+      "id": 43, "characterId": 70, "arcId": 5,
+      "alias": "Pell", "epithet": "The Falcon", "bounty": null, "status": "Unknown",
+      "factionId": 13, "imageUrl": "/portraits/pell-1.png",
+      "description": "One of the two guardians of the kingdom. With the Bird-Bird Fruit he becomes a falcon, and when Vivi was small he used to take her flying. He carried the bomb away from the city and did not come back. Everyone believes he is dead.",
+      "translations": {
+        "pt": {
+          "alias": "Pell", "epithet": "O Falcão",
+          "description": "Um dos dois guardiões do reino. Com a Fruta do Pássaro (Bird-Bird Fruit), vira um falcão e, quando Vivi era pequena, a levava para voar. Carregou a bomba para longe da cidade e não voltou. Todos acreditam que morreu."
+        }
+      }
+    },
+    {
+      "id": 44, "characterId": 50, "arcId": 5,
+      "alias": "Igaram", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 13, "imageUrl": "/portraits/igaram-2.png",
+      "description": "The ship that carried him blew up, and Vivi mourned him the whole way home. He walks back into Alabasta when the war is over, with his curls intact. On the day of the speech he puts on her dress again, so that she can be somewhere else.",
+      "translations": {
+        "pt": {
+          "alias": "Igaram", "epithet": "",
+          "description": "O navio em que ele viajava explodiu, e Vivi o chorou o caminho inteiro. Ele volta a Alabasta no fim da guerra, com os cachos intactos. No dia do discurso, veste de novo as roupas dela, para que Vivi possa estar em outro lugar."
+        }
+      }
+    },
+    {
+      "id": 45, "characterId": 52, "arcId": 5,
+      "alias": "Karoo", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 13, "imageUrl": "/portraits/karoo-2.png",
+      "description": "He runs across the desert alone, without a drop of water, to put Vivi's letter in the king's hands, and comes back leading the fastest ducks in the kingdom. In Alubarna he does not leave her side, not even wounded.",
+      "translations": {
+        "pt": {
+          "alias": "Karoo", "epithet": "",
+          "description": "Atravessa o deserto sozinho, sem uma gota de água, para pôr a carta de Vivi nas mãos do rei, e volta à frente dos patos mais rápidos do reino. Em Alubarna, não sai do lado dela, nem ferido."
+        }
+      }
+    },
+    {
+      "id": 46, "characterId": 71, "arcId": 5,
+      "alias": "Bon Clay", "epithet": "Mr. 2", "bounty": null, "status": "Alive",
+      "factionId": 12, "imageUrl": "/portraits/mr-2-1.png",
+      "description": "A dancer, an assassin and a very good friend, all at the same time. With the Clone-Clone Fruit he copies any face he has touched, even a king's. He helped start the war without asking why. When the crew is trapped, he remembers that they pulled him out of the sea, and he turns his own ship into bait.",
+      "translations": {
+        "pt": {
+          "alias": "Bon Clay", "epithet": "Mr. 2",
+          "description": "Dançarino, assassino e um ótimo amigo, tudo ao mesmo tempo. Com a Fruta da Cópia (Clone-Clone Fruit), imita qualquer rosto em que já tocou, até o de um rei. Ajudou a começar a guerra sem perguntar por quê. Quando a tripulação fica encurralada, lembra que ela o tirou do mar e faz do próprio navio uma isca."
+        }
+      }
+    },
+    {
+      "id": 47, "characterId": 72, "arcId": 5,
+      "alias": "Daz Bonez", "epithet": "Mr. 1", "bounty": null, "status": "Alive",
+      "factionId": 12, "imageUrl": "/portraits/mr-1-1.png",
+      "description": "The best killer in Baroque Works. The Dice-Dice Fruit turns any part of his body into a blade, and no sword had ever scratched him. He talks little and never jokes. He is the first man of steel that Zoro cuts.",
+      "translations": {
+        "pt": {
+          "alias": "Daz Bonez", "epithet": "Mr. 1",
+          "description": "O melhor assassino da Baroque Works. A Fruta da Lâmina (Dice-Dice Fruit) transforma qualquer parte do corpo dele em gume, e nenhuma espada jamais o arranhou. Fala pouco e não brinca. É o primeiro homem de aço que Zoro corta."
+        }
+      }
+    },
+    {
+      "id": 48, "characterId": 73, "arcId": 5,
+      "alias": "Miss Doublefinger", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 12, "imageUrl": "/portraits/miss-doublefinger-1.png",
+      "description": "She runs the Spiders Cafe, a quiet place in the desert where the agents of Baroque Works meet. With the Spike-Spike Fruit she grows thorns from any part of her body, even the soles of her feet. She underestimates a thief with a strange staff.",
+      "translations": {
+        "pt": {
+          "alias": "Miss Doublefinger", "epithet": "",
+          "description": "Cuida do Spiders Cafe, um lugar sossegado no deserto em que se encontram os agentes da Baroque Works. Com a Fruta do Espinho (Spike-Spike Fruit), faz brotar espinhos de qualquer parte do corpo, até da sola dos pés. Subestima uma ladra com um bastão estranho."
+        }
+      }
+    },
+    {
+      "id": 49, "characterId": 42, "arcId": 5,
+      "alias": "Smoker", "epithet": "White Hunter", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "/portraits/smoker-2.png",
+      "description": "He left Loguetown without permission to chase one pirate. In Rainbase that pirate saves his life, and it bothers him more than losing. He understands before anyone who the real enemy is, and he refuses the honor they want to give him for something he did not do.",
+      "translations": {
+        "pt": {
+          "alias": "Smoker", "epithet": "Caçador Branco",
+          "description": "Saiu de Loguetown sem permissão para perseguir um pirata. Em Rainbase, esse pirata salva a vida dele, e isso o incomoda mais do que perder. Entende antes de todos quem é o verdadeiro inimigo e recusa a homenagem por algo que não fez."
+        }
+      }
+    },
+    {
+      "id": 50, "characterId": 43, "arcId": 5,
+      "alias": "Tashigi", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "/portraits/tashigi-2.png",
+      "description": "Smoker sends her to Alubarna alone and tells her to follow her own justice. She arrives too weak to stop anyone, and she ends up helping pirates to save a city. She arrests Crocodile and cries with anger when she is praised for it.",
+      "translations": {
+        "pt": {
+          "alias": "Tashigi", "epithet": "",
+          "description": "Smoker a manda sozinha para Alubarna e diz que siga a própria justiça. Ela não tem força para deter ninguém e acaba ajudando piratas a salvar uma cidade. Prende Crocodile e chora de raiva quando a elogiam por isso."
+        }
+      }
+    },
+    {
+      "id": 51, "characterId": 1, "arcId": 5,
+      "alias": "Luffy", "epithet": "Straw Hat", "bounty": 100000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/luffy-6.png",
+      "description": "He loses to Crocodile twice, and both times he gets up again. In the desert he guards Toto's water like a treasure. He did not come to save a kingdom. A friend was crying, and that was enough.",
+      "translations": {
+        "pt": {
+          "alias": "Luffy", "epithet": "Chapéu de Palha",
+          "description": "Perde duas vezes para Crocodile e se levanta nas duas. No deserto, guarda a água de Toto como um tesouro. Não veio salvar um reino. Uma amiga estava chorando, e isso bastou."
+        }
+      }
+    },
+    {
+      "id": 52, "characterId": 4, "arcId": 5,
+      "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": 60000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/zoro-5.png",
+      "description": "His old master once told him about swordsmen who can cut nothing at all, or cut steel. He remembers it with no blood left to lose, in front of a man made of blades. He leaves Alabasta with the first bounty of his life, and he is the last to trust the new passenger.",
+      "translations": {
+        "pt": {
+          "alias": "Roronoa Zoro", "epithet": "Caçador de Piratas",
+          "description": "O antigo mestre lhe falou, um dia, de espadachins capazes de não cortar nada, ou de cortar aço. Ele se lembra disso quase sem sangue, diante de um homem feito de lâminas. Sai de Alabasta com a primeira recompensa da vida e é o último a confiar na passageira nova."
+        }
+      }
+    },
+    {
+      "id": 53, "characterId": 10, "arcId": 5,
+      "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/nami-7.png",
+      "description": "She has always read the weather. Now, with the staff that Usopp made for her, she learns to make it: hot air, cold air, a cloud, a lightning bolt. It is her first real fight, and she wins it with a wounded foot, thinking that it hurts less than what Vivi is going through.",
+      "translations": {
+        "pt": {
+          "alias": "Nami", "epithet": "",
+          "description": "Sempre soube ler o tempo. Agora, com o bastão que Usopp fez para ela, aprende a criá-lo: ar quente, ar frio, uma nuvem, um raio. É a sua primeira luta de verdade, e ela vence com o pé ferido, pensando que aquilo dói menos do que o que Vivi está passando."
+        }
+      }
+    },
+    {
+      "id": 54, "characterId": 17, "arcId": 5,
+      "alias": "Usopp", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/usopp-4.png",
+      "description": "He builds Nami a weapon full of party tricks that turns out to work. In Alubarna he runs, falls and is beaten flat, until his enemy laughs at Luffy's dream. There are moments, he says, when a man cannot run away.",
+      "translations": {
+        "pt": {
+          "alias": "Usopp", "epithet": "",
+          "description": "Constrói para Nami uma arma cheia de truques de festa que, no fim, funciona. Em Alubarna, corre, cai e apanha de todo jeito, até o inimigo rir do sonho de Luffy. Há momentos, diz ele, em que um homem não pode fugir."
+        }
+      }
+    },
+    {
+      "id": 55, "characterId": 22, "arcId": 5,
+      "alias": "Sanji", "epithet": "Mr. Prince", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/sanji-4.png",
+      "description": "While everyone else is in the cage, he is outside, and he uses it well. As Mr. Prince, he makes the most dangerous man in the country leave his own house. He wins his duel with kicks, against a ballet dancer.",
+      "translations": {
+        "pt": {
+          "alias": "Sanji", "epithet": "Mr. Prince",
+          "description": "Enquanto os outros estão na jaula, ele está do lado de fora, e aproveita. Como Mr. Prince, faz o homem mais perigoso do país sair da própria casa. Vence o seu duelo aos chutes, contra um bailarino."
+        }
+      }
+    },
+    {
+      "id": 56, "characterId": 60, "arcId": 5,
+      "alias": "Tony Tony Chopper", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/chopper-2.png",
+      "description": "A reindeer from a land of snow in the middle of the desert. He spends the crossing melting in the heat. In Alubarna he fights and, as soon as the fight is over, he goes back to being a doctor and takes care of whoever needs it.",
+      "translations": {
+        "pt": {
+          "alias": "Tony Tony Chopper", "epithet": "",
+          "description": "Uma rena de uma terra de neve no meio do deserto. Passa a travessia derretendo de calor. Em Alubarna, luta e, assim que a luta acaba, volta a ser médico e cuida de quem precisa."
+        }
+      }
     }
   ],
   "events": [
@@ -220,6 +895,413 @@
           "description": "Os dois caçadores voltam para implorar uma carona para casa, uma cidade chamada Whisky Peak. Não querem dizer para quem trabalham. Crocus avisa que a primeira rota só se escolhe uma vez, mas Luffy não se importa: se não gostar, dá outra volta. Laboon se despede com um rugido. Sozinho no farol, Crocus pensa em Roger e se pergunta se este é o homem que eles esperavam."
         }
       }
+    },
+    {
+      "id": 9, "arcIslandId": 2, "order": 1, "type": "Lore",
+      "title": "A Party for Pirates",
+      "description": "The crew sails up the river expecting trouble and finds a crowd cheering for them. The mayor, a man with enormous curls, invites everyone to a banquet. Luffy eats for twenty, Usopp tells tall tales, Sanji is surrounded by girls, and Nami outdrinks a nun. By the end of the night, all five are asleep.",
+      "translations": {
+        "pt": {
+          "title": "Uma Festa para Piratas",
+          "description": "A tripulação sobe o rio esperando problemas e encontra uma multidão comemorando a sua chegada. O prefeito, um homem de cachos enormes, convida todos para um banquete. Luffy come por vinte, Usopp conta vantagem, Sanji vive cercado de moças, e Nami vence uma freira na bebida. No fim da noite, os cinco estão dormindo."
+        }
+      }
+    },
+    {
+      "id": 10, "arcIslandId": 2, "order": 2, "type": "Combat",
+      "title": "One Against a Hundred",
+      "description": "The party was a trap. Everyone in town is a bounty hunter for a secret company called Baroque Works, and the spines on the giant cacti are the graves of pirates who came before. But Zoro was only pretending to sleep. With two new swords to try out, he takes on about a hundred hunters by himself, from rooftop to rooftop, and leaves none of them standing.",
+      "translations": {
+        "pt": {
+          "title": "Um Contra Cem",
+          "description": "A festa era uma armadilha. Todos na cidade são caçadores de recompensas de uma empresa secreta, a Baroque Works, e os espinhos dos cactos gigantes são os túmulos dos piratas que vieram antes. Só que Zoro fingia dormir. Com duas espadas novas para testar, ele enfrenta sozinho uns cem caçadores, de telhado em telhado, e não deixa nenhum de pé."
+        }
+      }
+    },
+    {
+      "id": 11, "arcIslandId": 2, "order": 3, "type": "Lore",
+      "title": "The Princess in Disguise",
+      "description": "Two higher-ranked agents, Mr. 5 and Miss Valentine, arrive to kill a pair of traitors. The mayor is Igaram, captain of Alabasta's royal guard, and Miss Wednesday is Vivi, the kingdom's princess. They had joined the company to find out who was behind the unrest in their country. Mr. 9 and Miss Monday knew nothing about it, but they both stand in the way to give Vivi time to escape.",
+      "translations": {
+        "pt": {
+          "title": "A Princesa Disfarçada",
+          "description": "Dois agentes de nível mais alto, Mr. 5 e Miss Valentine, chegam para matar dois traidores. O prefeito é Igaram, capitão da guarda real de Alabasta, e Miss Wednesday é Vivi, a princesa do reino. Eles tinham entrado na empresa para descobrir quem estava por trás da revolta no seu país. Mr. 9 e Miss Monday não sabiam de nada, mas os dois se põem na frente para dar a Vivi tempo de fugir."
+        }
+      }
+    },
+    {
+      "id": 12, "arcIslandId": 2, "order": 4, "type": "Combat",
+      "title": "The Dumbest Fight on the Grand Line",
+      "description": "Luffy wakes up, sees the whole town on the ground and decides that Zoro attacked the kind people who fed them. He will not listen. The two fight for real, and when Mr. 5 and Miss Valentine try to interrupt, they are swept aside. Nami ends it by punching both of them. She has a deal to protect: Igaram had asked for help, and her price for taking Vivi home was one billion berries.",
+      "translations": {
+        "pt": {
+          "title": "A Briga Mais Boba da Grand Line",
+          "description": "Luffy acorda, vê a cidade inteira no chão e conclui que Zoro atacou as pessoas gentis que deram comida a eles. Não adianta explicar. Os dois brigam para valer e, quando Mr. 5 e Miss Valentine tentam interromper, são varridos do caminho. Quem acaba com a briga é Nami, com um soco em cada um. Ela tem um negócio a proteger: Igaram pediu ajuda, e o preço dela para levar Vivi para casa foi um bilhão de berries."
+        }
+      }
+    },
+    {
+      "id": 13, "arcIslandId": 2, "order": 5, "type": "Lore",
+      "title": "The Name of the Boss",
+      "description": "Vivi cannot pay. Baroque Works is pushing Alabasta toward civil war so that its boss, Mr. 0, can take the kingdom, and the country is running out of time. When Luffy asks who this boss is, the name slips out: Crocodile, one of the Seven Warlords of the Sea. An otter and a vulture that work for the company hear it, draw everyone's portraits and fly off to report.",
+      "translations": {
+        "pt": {
+          "title": "O Nome do Chefe",
+          "description": "Vivi não tem como pagar. A Baroque Works está empurrando Alabasta para uma guerra civil, para que o seu chefe, Mr. 0, tome o reino, e o tempo do país está acabando. Quando Luffy pergunta quem é esse chefe, o nome escapa: Crocodile, um dos Sete Corsários (Seven Warlords of the Sea). Uma lontra e um abutre que trabalham para a empresa ouvem tudo, desenham o retrato de cada um e voam para avisar."
+        }
+      }
+    },
+    {
+      "id": 14, "arcIslandId": 2, "order": 6, "type": "Lore",
+      "title": "A Fire on the Water",
+      "description": "To draw off the hunters, Igaram dresses as Vivi and sails for Alabasta with dummies on board. His ship explodes before their eyes. There is no time to mourn. On the Going Merry a woman is already waiting for them: Miss All Sunday, the boss's partner. She offers a compass that leads to a safer route. Luffy crushes it in his hand. He decides where his ship goes, and he does not like the person who blew up the man with the curls.",
+      "translations": {
+        "pt": {
+          "title": "Fogo no Mar",
+          "description": "Para despistar os caçadores, Igaram se veste de Vivi e zarpa para Alabasta com bonecos a bordo. O navio dele explode diante de todos. Não há tempo para luto. No Going Merry, uma mulher já os espera: Miss All Sunday, a parceira do chefe. Ela oferece uma bússola que leva a um caminho mais seguro. Luffy a esmaga na mão. Quem decide o rumo do navio é ele, e ele não gosta de quem explodiu o homem dos cachos."
+        }
+      }
+    },
+    {
+      "id": 15, "arcIslandId": 3, "order": 1, "type": "Lore",
+      "title": "The Hunting Contest",
+      "description": "Luffy smells adventure and runs into the jungle with Vivi and Karoo. Zoro and Sanji leave too, each sure that he will bring back the bigger prey, and here the prey is dinosaurs. Nami and Usopp would rather stay on the ship. Nami remembers a book she once read about this island, but by then a giant is already looking down at them.",
+      "translations": {
+        "pt": {
+          "title": "A Disputa de Caça",
+          "description": "Luffy sente cheiro de aventura e corre para a selva com Vivi e Karoo. Zoro e Sanji também saem, cada um certo de que vai trazer a maior caça, e aqui a caça são dinossauros. Nami e Usopp preferem ficar no navio. Nami lembra de um livro que leu sobre esta ilha, mas a essa altura um gigante já está olhando para eles."
+        }
+      }
+    },
+    {
+      "id": 16, "arcIslandId": 3, "order": 2, "type": "Lore",
+      "title": "A Hundred Years of Duel",
+      "description": "Dorry and Brogy are giants from Elbaph. By their people's custom, two warriors who cannot settle an argument fight until their god chooses the one who is right. They have been at it for a hundred years. Every time the big volcano erupts, they put down their food and pick up their weapons. The score stands at 73,466 draws. Neither remembers what the argument was about, and neither cares. Usopp has never seen anything so worthy of respect.",
+      "translations": {
+        "pt": {
+          "title": "Cem Anos de Duelo",
+          "description": "Dorry e Brogy são gigantes de Elbaph. Pelo costume do seu povo, dois guerreiros que não resolvem uma discussão lutam até que o deus deles escolha quem tem razão. Já faz cem anos. Toda vez que o vulcão grande entra em erupção, os dois largam a comida e pegam as armas. O placar está em 73.466 empates. Nenhum lembra o motivo da discussão, e nenhum se importa. Usopp nunca viu nada tão digno de respeito."
+        }
+      }
+    },
+    {
+      "id": 17, "arcIslandId": 3, "order": 3, "type": "Combat",
+      "title": "Something in the Rum",
+      "description": "The giants share a barrel of rum from the Going Merry, and Dorry's explodes in his stomach. He blames the pirates and attacks Luffy, who has to knock him down. Then the volcano erupts, and Dorry goes out to fight anyway, wounded. This time he slips on wax at the worst moment, and Brogy strikes him down. He weeps for his friend. The bomb and the wax were the work of Baroque Works, which came for Vivi and found two old bounties worth a hundred million each.",
+      "translations": {
+        "pt": {
+          "title": "Alguma Coisa no Rum",
+          "description": "Os gigantes dividem o rum do Going Merry, e o de Dorry explode no estômago dele. Ele culpa os piratas e ataca Luffy, que precisa derrubá-lo. Então o vulcão entra em erupção, e Dorry vai lutar assim mesmo, ferido. Desta vez, escorrega em cera na pior hora, e Brogy o derruba. E chora pelo amigo. A bomba e a cera eram obra da Baroque Works, que veio atrás de Vivi e encontrou duas recompensas antigas de cem milhões cada."
+        }
+      }
+    },
+    {
+      "id": 18, "arcIslandId": 3, "order": 4, "type": "Combat",
+      "title": "The Giant Candle",
+      "description": "Mr. 3 shapes wax as hard as steel. He pins Brogy to the ground and puts Zoro, Nami and Vivi on top of a giant candle, whose falling mist will turn them into statues. Luffy could end it, but Miss Goldenweek keeps painting his mood: one color makes him laugh, another makes him want tea. It is Usopp who sees the answer. Wax melts. Karoo runs around the candle with a rope soaked in oil, and Luffy sets it on fire. After that, the four agents fall one by one.",
+      "translations": {
+        "pt": {
+          "title": "A Vela Gigante",
+          "description": "Mr. 3 molda uma cera dura como aço. Ele prende Brogy no chão e põe Zoro, Nami e Vivi em cima de uma vela gigante, cuja névoa vai transformar os três em estátuas. Luffy poderia acabar com aquilo, mas Miss Goldenweek pinta o humor dele: uma cor o faz rir, outra lhe dá vontade de tomar chá. Quem enxerga a saída é Usopp. Cera derrete. Karoo corre em volta da vela com uma corda encharcada de óleo, e Luffy põe fogo nela. Depois disso, os quatro agentes caem um por um."
+        }
+      }
+    },
+    {
+      "id": 19, "arcIslandId": 3, "order": 5, "type": "Lore",
+      "title": "Wrong Number",
+      "description": "Sanji, still hunting, finds a house made of wax with tea on the table. The Den Den Mushi rings, and he answers it like a restaurant. On the other end is Mr. 0 himself. Sanji pretends to be Mr. 3 and reports that Vivi and the pirates are dead. When two animals bring the next order, he wins one more thing the crew badly needs: an Eternal Pose, a compass that always points to Alabasta. Nobody will have to wait a year.",
+      "translations": {
+        "pt": {
+          "title": "Ligação por Engano",
+          "description": "Sanji, ainda atrás de caça, encontra uma casa de cera com chá na mesa. O Den Den Mushi toca, e ele atende como se fosse um restaurante. Do outro lado está o próprio Mr. 0. Sanji se passa por Mr. 3 e avisa que Vivi e os piratas morreram. Quando dois animais chegam com a próxima ordem, ele ainda ganha o que a tripulação mais precisava: um Eternal Pose, uma bússola que aponta sempre para Alabasta. Ninguém vai ter que esperar um ano."
+        }
+      }
+    },
+    {
+      "id": 20, "arcIslandId": 3, "order": 6, "type": "Lore",
+      "title": "Straight Ahead",
+      "description": "Dorry was only unconscious. The two giants see the crew off at the shore with one piece of advice: whatever happens, go straight. What happens is a goldfish as big as an island, which opens its mouth and swallows the ship. Luffy and Usopp hold the course. Behind them, Dorry and Brogy strike together, and the blow opens a hole through the fish and the sea beyond. The joy does not last. Nami, bitten by an insect in the jungle, collapses with a high fever.",
+      "translations": {
+        "pt": {
+          "title": "Sempre em Frente",
+          "description": "Dorry só estava desacordado. Os dois gigantes se despedem na praia com um conselho: aconteça o que acontecer, sigam em frente. O que acontece é um peixinho dourado do tamanho de uma ilha, que abre a boca e engole o navio. Luffy e Usopp mantêm o rumo. Atrás deles, Dorry e Brogy golpeiam juntos, e o golpe abre um buraco no peixe e no mar adiante. A alegria dura pouco. Nami, picada por um inseto na selva, desaba com febre alta."
+        }
+      }
+    },
+    {
+      "id": 21, "arcIslandId": 4, "order": 1, "type": "Lore",
+      "title": "Heads in the Snow",
+      "description": "Nami is burning with fever, and there is no doctor on board. The first island they find greets them with rifles: pirates have already destroyed this country once. A shot grazes Vivi. Luffy is about to attack when she puts her forehead to the ground and asks for help. He looks at her, understands and does the same. The captain of the guard, Dalton, lets them in.",
+      "translations": {
+        "pt": {
+          "title": "Cabeça na Neve",
+          "description": "Nami arde em febre, e não há médico a bordo. A primeira ilha que encontram os recebe com espingardas: piratas já destruíram este país uma vez. Um tiro raspa em Vivi. Luffy está pronto para atacar quando ela encosta a testa no chão e pede ajuda. Ele olha para ela, entende e faz o mesmo. O capitão da guarda, Dalton, os deixa entrar."
+        }
+      }
+    },
+    {
+      "id": 22, "arcIslandId": 4, "order": 2, "type": "Lore",
+      "title": "Five Thousand Meters",
+      "description": "The only doctor lives in the castle, and nobody knows when she will come down. So Luffy ties Nami to his back and starts to climb, with Sanji at his side. Giant rabbits hunt them, and an avalanche sweeps them away and buries the village of Bighorn. Sanji is hurt protecting them. Luffy carries them both up the last wall with his bare hands and collapses at the top. Two more days, and Nami would have died.",
+      "translations": {
+        "pt": {
+          "title": "Cinco Mil Metros",
+          "description": "A única médica mora no castelo, e ninguém sabe quando ela vai descer. Então Luffy amarra Nami às costas e começa a subir, com Sanji ao lado. Coelhos gigantes caçam os três, e uma avalanche os arrasta e soterra a vila de Bighorn. Sanji se fere para protegê-los. Luffy carrega os dois pelo último paredão, com as mãos nuas, e desaba lá em cima. Mais dois dias, e Nami teria morrido."
+        }
+      }
+    },
+    {
+      "id": 23, "arcIslandId": 4, "order": 3, "type": "Combat",
+      "title": "The King Who Ran Away",
+      "description": "Wapol ruled Drum like a spoiled child. He threw every doctor out of the country except his own twenty, so that the sick would have to beg him. When a pirate named Blackbeard attacked with only five men, the king was the first to run. Now he is back, hungry, and wants his throne. Dalton, who once served him, stands in his way and takes the arrows meant for the villagers.",
+      "translations": {
+        "pt": {
+          "title": "O Rei que Fugiu",
+          "description": "Wapol governava Drum como uma criança mimada. Expulsou do país todos os médicos, menos os vinte dele, para que os doentes tivessem que implorar. Quando um pirata chamado Barba Negra atacou com apenas cinco homens, o rei foi o primeiro a fugir. Agora está de volta, com fome, e quer o trono. Dalton, que já serviu a ele, fica no caminho e recebe as flechas que eram para os moradores."
+        }
+      }
+    },
+    {
+      "id": 24, "arcIslandId": 4, "order": 4, "type": "Lore",
+      "title": "The Quack and the Reindeer",
+      "description": "Chopper was a reindeer with a blue nose, and his herd kept away from him. Then he ate a Devil Fruit and became something that was neither animal nor person, and people shot at him. The one who picked him up was Hiriluk, a terrible doctor who blew up his own remedies. To show the frightened animal that he meant no harm, he took off all his clothes in the middle of a blizzard. He gave him a name, a hat and a home.",
+      "translations": {
+        "pt": {
+          "title": "O Charlatão e a Rena",
+          "description": "Chopper era uma rena de nariz azul, e o bando não chegava perto dele. Depois comeu uma Fruta do Diabo e virou algo que não era bicho nem gente, e as pessoas atiraram nele. Quem o recolheu foi Hiriluk, um médico péssimo, que explodia os próprios remédios. Para mostrar ao animal assustado que não ia machucá-lo, tirou toda a roupa no meio de uma nevasca. Deu a ele um nome, um chapéu e uma casa."
+        }
+      }
+    },
+    {
+      "id": 25, "arcIslandId": 4, "order": 5, "type": "Lore",
+      "title": "When Does a Man Die?",
+      "description": "Hiriluk was dying. Chopper searched the mountains for a week and came back badly hurt, with a mushroom marked with a skull. He thought the skull meant courage. It meant poison. Hiriluk knew it, and he ate the soup to the last drop and smiled. Then he went to the castle, because Wapol had said that his doctors were ill. It was a trap. Before the soldiers could shoot, he took his own life, so that no one would carry the blame. A man does not die from a bullet or from poison, he told them. He dies when he is forgotten.",
+      "translations": {
+        "pt": {
+          "title": "Quando um Homem Morre?",
+          "description": "Hiriluk estava morrendo. Chopper procurou nas montanhas por uma semana e voltou muito ferido, com um cogumelo marcado por uma caveira. Achava que caveira queria dizer coragem. Queria dizer veneno. Hiriluk sabia, tomou a sopa até a última gota e sorriu. Depois foi ao castelo, porque Wapol dissera que os médicos dele estavam doentes. Era uma armadilha. Antes que os soldados atirassem, tirou a própria vida, para que ninguém carregasse a culpa. Um homem não morre de tiro nem de veneno, disse a eles. Morre quando é esquecido."
+        }
+      }
+    },
+    {
+      "id": 26, "arcIslandId": 4, "order": 6, "type": "Combat",
+      "title": "The Flag on the Tower",
+      "description": "A pirate flag with cherry petals flies over the castle. It is Hiriluk's grave. Wapol fires a cannon at it. Luffy, who never met the man, climbs the tower, plants the flag again and takes the next shot in the chest without letting go. Chopper sees it and remembers what a pirate is. He beats the king's two officers, who had been swallowed and fused into one. Luffy sends Wapol flying off the mountain.",
+      "translations": {
+        "pt": {
+          "title": "A Bandeira na Torre",
+          "description": "Uma bandeira pirata com pétalas de cerejeira tremula sobre o castelo. É o túmulo de Hiriluk. Wapol atira nela com um canhão. Luffy, que nunca conheceu o homem, sobe na torre, finca a bandeira de novo e recebe o tiro seguinte no peito, sem soltar. Chopper vê aquilo e se lembra do que é um pirata. Ele derrota os dois oficiais do rei, engolidos e fundidos num só. E Luffy manda Wapol pelos ares, montanha abaixo."
+        }
+      }
+    },
+    {
+      "id": 27, "arcIslandId": 4, "order": 7, "type": "Lore",
+      "title": "Cherry Blossoms in Winter",
+      "description": "Luffy wants Chopper on the crew. Chopper says he cannot go: he is a monster, he has antlers and hooves. Luffy tells him to shut up and come along. Kureha chases them down the mountain throwing knives, and then she fires the cannons. Hiriluk's last invention, thirty years of work, turns the falling snow pink. The mountain looks like an enormous cherry tree in bloom. The doctor who never cured anyone has healed a country, which would later take the name Sakura Kingdom.",
+      "translations": {
+        "pt": {
+          "title": "Cerejeiras no Inverno",
+          "description": "Luffy quer Chopper na tripulação. Chopper diz que não pode ir: é um monstro, tem chifres e cascos. Luffy manda ele calar a boca e vir junto. Kureha os persegue montanha abaixo, atirando facas, e depois dispara os canhões. A última invenção de Hiriluk, trinta anos de trabalho, deixa cor-de-rosa a neve que cai. A montanha parece uma cerejeira gigante em flor. O médico que nunca curou ninguém curou um país, que mais tarde passaria a se chamar Reino de Sakura."
+        }
+      }
+    },
+    {
+      "id": 28, "arcIslandId": 4, "order": 8, "type": "Lore",
+      "title": "A Message for Luffy",
+      "description": "When the ship is already far away, the villagers remember something. Days before, a young man named Ace came through, looking for Blackbeard. He left word for Luffy: he would wait for him in Alabasta for ten days. Kureha hears the captain's full name for the first time and laughs. So the will of the D is still alive, she says.",
+      "translations": {
+        "pt": {
+          "title": "Um Recado para Luffy",
+          "description": "Quando o navio já vai longe, os moradores se lembram de uma coisa. Dias antes, passou por ali um rapaz chamado Ace, à procura de Barba Negra. Deixou um recado para Luffy: esperaria por ele em Alabasta por dez dias. Kureha ouve pela primeira vez o nome completo do capitão e ri. Então a vontade do D ainda está viva, diz ela."
+        }
+      }
+    },
+    {
+      "id": 29, "arcIslandId": 5, "order": 1, "type": "Lore",
+      "title": "The Mark on the Arm",
+      "description": "On the way to Alabasta, the crew fishes a cheerful dancer out of the sea. He can copy any face he touches, and he shows them off one by one. Only after he leaves do they find out that he is Mr. 2 of Baroque Works, and that one of the faces was Vivi's father. From now on, anyone could be an enemy in disguise. So they agree on a secret: a mark on the left arm, hidden under a bandage, to recognize each other.",
+      "translations": {
+        "pt": {
+          "title": "A Marca no Braço",
+          "description": "A caminho de Alabasta, a tripulação pesca do mar um dançarino animado. Ele copia qualquer rosto que toca e se exibe com um depois do outro. Só quando vai embora descobrem que é o Mr. 2 da Baroque Works, e que um dos rostos era o do pai de Vivi. A partir de agora, qualquer pessoa pode ser um inimigo disfarçado. Por isso combinam um segredo: uma marca no braço esquerdo, escondida debaixo de uma faixa, para se reconhecerem."
+        }
+      }
+    },
+    {
+      "id": 30, "arcIslandId": 5, "order": 2, "type": "Combat",
+      "title": "Asleep on the Plate",
+      "description": "In a restaurant in Nanohana, a man falls asleep in the middle of his meal, with his face in the food. He is Portgas D. Ace, a commander under Whitebeard, and Smoker has just come in to arrest him. Then a hungry boy with a straw hat crashes through the wall and sends them both flying. The chase runs through the whole town, until a wall of fire stops the smoke. Ace has recognized his little brother.",
+      "translations": {
+        "pt": {
+          "title": "Dormindo no Prato",
+          "description": "Num restaurante de Nanohana, um homem pega no sono no meio da refeição, com a cara na comida. É Portgas D. Ace, comandante de Barba Branca, e Smoker acabou de entrar para prendê-lo. Então um garoto faminto, de chapéu de palha, atravessa a parede e joga os dois longe. A perseguição corre a cidade inteira, até que um muro de fogo segura a fumaça. Ace reconheceu o irmão mais novo."
+        }
+      }
+    },
+    {
+      "id": 31, "arcIslandId": 5, "order": 3, "type": "Lore",
+      "title": "A Slip of Paper",
+      "description": "Ace is hunting a man called Blackbeard, who killed one of his own crewmates and ran away. He gives Luffy a blank slip of paper and tells him to keep it, because one day it will bring them together again. He thanks the crew for putting up with his brother and leaves in a small boat, sinking the ships that try to stop him.",
+      "translations": {
+        "pt": {
+          "title": "Um Pedaço de Papel",
+          "description": "Ace persegue um homem chamado Barba Negra, que matou um companheiro do próprio bando e fugiu. Ele entrega a Luffy um pedaço de papel em branco e pede que o guarde, porque um dia vai juntar os dois de novo. Agradece à tripulação por aguentar o irmão e vai embora num barquinho, afundando os navios que tentam detê-lo."
+        }
+      }
+    },
+    {
+      "id": 32, "arcIslandId": 5, "order": 4, "type": "Combat",
+      "title": "The King's Face",
+      "description": "The king appears in Nanohana, says that he stole the rain and orders his soldiers to burn the town. It is Mr. 2 wearing his face, but nobody knows that. A ship full of weapons smashes into the harbor, just when the rebels need weapons. Koza, their leader, had been trying to hold them back. Now he is wounded, with the town in flames behind him, and he gives the order to march on the capital.",
+      "translations": {
+        "pt": {
+          "title": "O Rosto do Rei",
+          "description": "O rei aparece em Nanohana, diz que roubou a chuva e manda os soldados queimarem a cidade. É Mr. 2 com o rosto dele, mas ninguém sabe disso. Um navio cheio de armas se arrebenta no porto, justo quando os rebeldes precisam de armas. Koza, o líder deles, vinha tentando segurá-los. Agora está ferido, com a cidade em chamas às costas, e dá a ordem de marchar sobre a capital."
+        }
+      }
+    },
+    {
+      "id": 33, "arcIslandId": 6, "order": 1, "type": "Lore",
+      "title": "The Green City",
+      "description": "On the way to Yuba, the crew walks through what is left of Erumalu. It was called the Green City. Vivi tells them what happened: the rain stopped everywhere except over the royal palace. Then someone found a shipment of Dance Powder, a dust that steals the rain from neighboring lands. The people blamed the king. It was Crocodile's work, and it was the start of the war.",
+      "translations": {
+        "pt": {
+          "title": "A Cidade Verde",
+          "description": "No caminho para Yuba, a tripulação atravessa o que sobrou de Erumalu, que era chamada de Cidade Verde. Vivi conta o que houve: parou de chover em todo lugar, menos em cima do palácio real. Depois alguém encontrou uma carga de Dance Powder, um pó que rouba a chuva das terras vizinhas. O povo culpou o rei. Era obra de Crocodile, e foi o começo da guerra."
+        }
+      }
+    },
+    {
+      "id": 34, "arcIslandId": 6, "order": 2, "type": "Lore",
+      "title": "One Man and a Shovel",
+      "description": "The crew crosses the desert to talk to the rebels, but the rebels are gone. In the buried town they find only Toto, digging for water. He is Koza's father. When he hears Vivi's name he cries, because he knew her as a little girl and still believes in her father. Yuba will not lose to the sand, he says. The next morning he gives Luffy a small barrel, with all the water he managed to dig up that night.",
+      "translations": {
+        "pt": {
+          "title": "Um Homem e uma Pá",
+          "description": "A tripulação cruza o deserto para falar com os rebeldes, mas eles já não estão lá. Na cidade soterrada, só encontram Toto, que cava em busca de água. Ele é o pai de Koza. Quando ouve o nome de Vivi, chora, porque a conheceu pequena e ainda acredita no pai dela. Yuba não vai perder para a areia, diz ele. Na manhã seguinte, dá a Luffy um barrilzinho com toda a água que conseguiu tirar do chão naquela noite."
+        }
+      }
+    },
+    {
+      "id": 35, "arcIslandId": 6, "order": 3, "type": "Lore",
+      "title": "You Can't Do It with One Life",
+      "description": "Vivi wants to stop the rebels before anyone dies. Luffy sits down in the sand and refuses to go. People die, he tells her, and the only way to end this is to beat Crocodile. She hits him, and he hits her back. She was ready to pay with her own life, and he asks why she does not put theirs on the table too, since they are her friends. At last she cries in front of everyone. Then she shows them the way to Rainbase.",
+      "translations": {
+        "pt": {
+          "title": "Uma Vida Só Não Basta",
+          "description": "Vivi quer deter os rebeldes antes que alguém morra. Luffy senta na areia e se recusa a seguir. Gente morre, diz a ela, e o único jeito de acabar com isso é vencer Crocodile. Ela bate nele, e ele devolve. Vivi estava pronta para pagar com a própria vida, e ele pergunta por que não aposta também a deles, já que são amigos. Ela enfim chora na frente de todos. Depois, mostra o caminho para Rainbase."
+        }
+      }
+    },
+    {
+      "id": 36, "arcIslandId": 7, "order": 1, "type": "Lore",
+      "title": "The House Always Wins",
+      "description": "Luffy runs into the casino shouting Crocodile's name, with the Marines right behind him. The floor opens. He, Zoro, Nami and Usopp land in a cage that not even a Devil Fruit can break, and Smoker lands with them. Crocodile sits down in front of the bars and explains his plan to Vivi. The rebels and the royal army are about to destroy each other, and he will take what is left. Then he drops the key to a pit of giant crocodiles, lets the water in and leaves.",
+      "translations": {
+        "pt": {
+          "title": "A Casa Sempre Ganha",
+          "description": "Luffy entra correndo no cassino, gritando o nome de Crocodile, com a Marinha logo atrás. O chão se abre. Ele, Zoro, Nami e Usopp caem numa jaula que nem uma Fruta do Diabo consegue quebrar, e Smoker cai junto. Diante das grades, Crocodile explica o plano a Vivi. Os rebeldes e o exército do rei estão prestes a se destruir, e ele vai ficar com o que sobrar. Então joga a chave num fosso de crocodilos gigantes, deixa a água entrar e vai embora."
+        }
+      }
+    },
+    {
+      "id": 37, "arcIslandId": 7, "order": 2, "type": "Lore",
+      "title": "Mr. Prince",
+      "description": "Crocodile gets a phone call from someone who calls himself Mr. Prince. It is Sanji, and the call is bait to get him out of the building. Sanji beats the crocodiles, and the cage opens with the water almost at the ceiling. On the way out, Luffy orders Zoro to save Smoker as well. The Marine, who had them in his hands, looks at the pirates who pulled him out of the water and lets them go. Just this once, he says.",
+      "translations": {
+        "pt": {
+          "title": "Mr. Prince",
+          "description": "Crocodile recebe a ligação de alguém que se apresenta como Mr. Prince. É Sanji, e a ligação é uma isca para tirá-lo do prédio. Sanji derrota os crocodilos, e a jaula se abre com a água quase no teto. Na saída, Luffy manda Zoro salvar Smoker também. O homem da Marinha, que tinha todos nas mãos, olha para os piratas que o tiraram da água e os deixa ir. Só desta vez, diz ele."
+        }
+      }
+    },
+    {
+      "id": 38, "arcIslandId": 7, "order": 3, "type": "Combat",
+      "title": "Water in the Desert",
+      "description": "Crocodile's hook catches Vivi as they escape. Luffy takes her place and stays behind in the dunes to face him alone. Punches go straight through a man made of sand. Crocodile dries out Luffy's arm, pierces him with the hook and lets the quicksand have him. The only thing that touched him was a splash from Toto's little barrel. With water, sand turns solid. Someone pulls Luffy out before he is buried: Miss All Sunday, Crocodile's own partner. She does not say why.",
+      "translations": {
+        "pt": {
+          "title": "Água no Deserto",
+          "description": "O gancho de Crocodile pega Vivi durante a fuga. Luffy troca de lugar com ela e fica para trás, nas dunas, para enfrentá-lo sozinho. Os socos atravessam um homem feito de areia. Crocodile seca o braço de Luffy, o atravessa com o gancho e o deixa para a areia movediça. A única coisa que o atingiu foi a água do barrilzinho de Toto: molhada, a areia fica sólida. Alguém tira Luffy de lá antes que ele seja enterrado. É Miss All Sunday, a parceira de Crocodile. Ela não diz por quê."
+        }
+      }
+    },
+    {
+      "id": 39, "arcIslandId": 8, "order": 1, "type": "Lore",
+      "title": "One Girl against Two Million",
+      "description": "The crew crosses the Sandora and rides for the capital on giant ducks, all in the same cloak, so that the assassins cannot tell which one is Vivi. She waits alone with Karoo at the southern stairs. Two million rebels are coming. She opens her arms and shouts for them to stop. Then someone in the king's army fires a cannon. He was a spy. In the dust, nobody hears her anymore.",
+      "translations": {
+        "pt": {
+          "title": "Uma Garota contra Dois Milhões",
+          "description": "A tripulação atravessa o Sandora e corre para a capital montada em patos gigantes, todos com a mesma capa, para que os assassinos não saibam qual deles é Vivi. Ela espera sozinha com Karoo diante da escadaria do sul. Dois milhões de rebeldes se aproximam. Vivi abre os braços e grita para que parem. Então alguém do exército do rei dispara um canhão. Era um espião. No meio da poeira, ninguém mais a escuta."
+        }
+      }
+    },
+    {
+      "id": 40, "arcIslandId": 8, "order": 2, "type": "Combat",
+      "title": "Four Duels in the Streets",
+      "description": "While the armies clash, the crew faces the killers of Baroque Works, one street at a time. Usopp and Chopper beat Mr. 4 and his partner with a bluff and a giant hammer. Sanji and Mr. 2 trade kicks until only one of them can stand. Nami learns in the middle of the fight how to make weather with the staff that Usopp built. And Zoro, covered in blood, finally hears the breath of steel and cuts through Mr. 1, a man whose whole body is a blade.",
+      "translations": {
+        "pt": {
+          "title": "Quatro Duelos nas Ruas",
+          "description": "Enquanto os exércitos se chocam, a tripulação enfrenta os assassinos da Baroque Works, uma rua de cada vez. Usopp e Chopper vencem Mr. 4 e a parceira dele com um blefe e um martelo gigante. Sanji e Mr. 2 trocam chutes até só um deles conseguir ficar de pé. Nami aprende no meio da luta a fazer o tempo mudar com o bastão que Usopp construiu. E Zoro, coberto de sangue, enfim ouve a respiração do aço e corta Mr. 1, um homem cujo corpo inteiro é uma lâmina."
+        }
+      }
+    },
+    {
+      "id": 41, "arcIslandId": 8, "order": 3, "type": "Lore",
+      "title": "The Stone under the Palace",
+      "description": "What Crocodile really wants is buried in the royal tomb: a stone that tells where to find Pluton, a weapon able to destroy islands. Miss All Sunday is the only person who can read it. Her name is Nico Robin, and the world has hunted her for that since she was a child. She reads it aloud, and there is nothing about a weapon, only old kings and old wars. Crocodile has no more use for her and runs her through with his hook. She had lied to him.",
+      "translations": {
+        "pt": {
+          "title": "A Pedra debaixo do Palácio",
+          "description": "O que Crocodile quer de verdade está enterrado no túmulo real: uma pedra que diz onde encontrar Pluton, uma arma capaz de destruir ilhas. Miss All Sunday é a única pessoa que sabe lê-la. Seu nome é Nico Robin, e o mundo a persegue por isso desde criança. Ela lê em voz alta, e não há nada sobre arma nenhuma, só reis e guerras antigas. Crocodile não precisa mais dela e a atravessa com o gancho. Ela tinha mentido para ele."
+        }
+      }
+    },
+    {
+      "id": 42, "arcIslandId": 8, "order": 4, "type": "Lore",
+      "title": "The Bomb in the Clock",
+      "description": "Crocodile left a cannon aimed at the square where the armies are fighting. Vivi works out where it is: in the clock tower, where she used to hide as a child. The crew throws her up there, from one friend to the next, and she puts out the fuse in the last second. But the shell itself has a timer. Pell, the falcon who guards the royal family, picks it up and flies as high as he can. The sky explodes, and the city is still standing.",
+      "translations": {
+        "pt": {
+          "title": "A Bomba no Relógio",
+          "description": "Crocodile deixou um canhão apontado para a praça em que os exércitos lutam. Vivi descobre onde ele está: na torre do relógio, onde se escondia quando criança. A tripulação a lança lá para cima, de amigo em amigo, e ela apaga o pavio no último segundo. Mas a própria bala tem um relógio. Pell, o falcão que protege a família real, agarra a bomba e voa o mais alto que consegue. O céu explode, e a cidade continua de pé."
+        }
+      }
+    },
+    {
+      "id": 43, "arcIslandId": 8, "order": 5, "type": "Combat",
+      "title": "The Rain",
+      "description": "Luffy comes back with a barrel of water on his back, and loses again. The third time, under the ground, with poison in his body and no water left, he uses his own blood. He tells Crocodile that he will surpass him, and hits him so hard that the man flies through the rock and into the sky over the capital. Vivi is still shouting for the war to end. Something falls on the soldiers' faces. It is raining. For the first time, they hear her.",
+      "translations": {
+        "pt": {
+          "title": "A Chuva",
+          "description": "Luffy volta com um barril de água nas costas e perde de novo. Na terceira vez, debaixo da terra, com veneno no corpo e sem água, usa o próprio sangue. Diz a Crocodile que vai superá-lo e o acerta com tanta força que o homem atravessa a rocha e sai voando no céu da capital. Vivi continua gritando para que a guerra acabe. Alguma coisa cai no rosto dos soldados. É chuva. Pela primeira vez, eles a escutam."
+        }
+      }
+    },
+    {
+      "id": 44, "arcIslandId": 8, "order": 6, "type": "Lore",
+      "title": "Someone Else's Medal",
+      "description": "The truth comes out: the king never burned Nanohana. Cobra does not punish the rebels. He asks them all to rebuild the country together. Tashigi arrests Crocodile, and the World Government decides that the Marines defeated him. Smoker and Tashigi know who did it, and they are ordered to accept the honor. For the pirates, the government has two posters: one hundred million for Luffy, and sixty million for Zoro.",
+      "translations": {
+        "pt": {
+          "title": "A Medalha dos Outros",
+          "description": "A verdade aparece: o rei nunca queimou Nanohana. Cobra não castiga os rebeldes. Pede que todos reconstruam o país juntos. Tashigi prende Crocodile, e o Governo Mundial decide que foi a Marinha quem o derrotou. Smoker e Tashigi sabem quem foi, e recebem a ordem de aceitar a homenagem. Para os piratas, o governo reserva dois cartazes: cem milhões por Luffy e sessenta milhões por Zoro."
+        }
+      }
+    },
+    {
+      "id": 45, "arcIslandId": 8, "order": 7, "type": "Lore",
+      "title": "The Same Mark",
+      "description": "The crew gives Vivi half a day to decide whether she wants to be a pirate. Mr. 2 dresses his men up as the Straw Hats and draws the Marine fleet away. From the eastern shore, with a voice that reaches the whole country, Vivi says goodbye: she loves the sea, but she loves her kingdom more. Then she asks if they will still call her a friend. They cannot answer, because the Marines would hear. They turn their backs and raise their left arms, with the mark uncovered. Later, a new passenger comes out of the cabin. Robin has nowhere to go, and Luffy says she can stay.",
+      "translations": {
+        "pt": {
+          "title": "A Mesma Marca",
+          "description": "A tripulação dá meio dia para Vivi decidir se quer ser pirata. Mr. 2 veste os seus homens de Chapéus de Palha e leva embora a frota da Marinha. Da costa leste, com uma voz que chega ao país inteiro, Vivi se despede: ama o mar, mas ama mais o seu reino. Depois pergunta se ainda vão chamá-la de amiga. Eles não podem responder, porque a Marinha ouviria. Viram de costas e erguem o braço esquerdo, com a marca à mostra. Mais tarde, uma passageira nova sai da cabine. Robin não tem para onde ir, e Luffy diz que ela pode ficar."
+        }
+      }
     }
   ],
   "eventParticipants": [
@@ -262,6 +1344,232 @@
     { "eventId": 8, "characterVersionId": 3 },
     { "eventId": 8, "characterVersionId": 4 },
     { "eventId": 8, "characterVersionId": 1 },
-    { "eventId": 8, "characterVersionId": 2 }
+    { "eventId": 8, "characterVersionId": 2 },
+    { "eventId": 9, "characterVersionId": 18 },
+    { "eventId": 9, "characterVersionId": 19 },
+    { "eventId": 9, "characterVersionId": 20 },
+    { "eventId": 9, "characterVersionId": 8 },
+    { "eventId": 9, "characterVersionId": 9 },
+    { "eventId": 9, "characterVersionId": 10 },
+    { "eventId": 9, "characterVersionId": 11 },
+    { "eventId": 10, "characterVersionId": 19 },
+    { "eventId": 10, "characterVersionId": 10 },
+    { "eventId": 10, "characterVersionId": 11 },
+    { "eventId": 10, "characterVersionId": 12 },
+    { "eventId": 10, "characterVersionId": 13 },
+    { "eventId": 11, "characterVersionId": 15 },
+    { "eventId": 11, "characterVersionId": 16 },
+    { "eventId": 11, "characterVersionId": 10 },
+    { "eventId": 11, "characterVersionId": 13 },
+    { "eventId": 11, "characterVersionId": 12 },
+    { "eventId": 11, "characterVersionId": 11 },
+    { "eventId": 11, "characterVersionId": 14 },
+    { "eventId": 12, "characterVersionId": 18 },
+    { "eventId": 12, "characterVersionId": 19 },
+    { "eventId": 12, "characterVersionId": 20 },
+    { "eventId": 12, "characterVersionId": 15 },
+    { "eventId": 12, "characterVersionId": 16 },
+    { "eventId": 12, "characterVersionId": 13 },
+    { "eventId": 13, "characterVersionId": 13 },
+    { "eventId": 13, "characterVersionId": 18 },
+    { "eventId": 13, "characterVersionId": 20 },
+    { "eventId": 13, "characterVersionId": 19 },
+    { "eventId": 13, "characterVersionId": 10 },
+    { "eventId": 14, "characterVersionId": 10 },
+    { "eventId": 14, "characterVersionId": 13 },
+    { "eventId": 14, "characterVersionId": 18 },
+    { "eventId": 14, "characterVersionId": 19 },
+    { "eventId": 14, "characterVersionId": 20 },
+    { "eventId": 14, "characterVersionId": 8 },
+    { "eventId": 14, "characterVersionId": 9 },
+    { "eventId": 14, "characterVersionId": 17 },
+    { "eventId": 14, "characterVersionId": 14 },
+    { "eventId": 15, "characterVersionId": 18 },
+    { "eventId": 15, "characterVersionId": 13 },
+    { "eventId": 15, "characterVersionId": 14 },
+    { "eventId": 15, "characterVersionId": 19 },
+    { "eventId": 15, "characterVersionId": 27 },
+    { "eventId": 15, "characterVersionId": 26 },
+    { "eventId": 15, "characterVersionId": 25 },
+    { "eventId": 15, "characterVersionId": 22 },
+    { "eventId": 16, "characterVersionId": 21 },
+    { "eventId": 16, "characterVersionId": 22 },
+    { "eventId": 16, "characterVersionId": 18 },
+    { "eventId": 16, "characterVersionId": 13 },
+    { "eventId": 16, "characterVersionId": 26 },
+    { "eventId": 16, "characterVersionId": 25 },
+    { "eventId": 17, "characterVersionId": 21 },
+    { "eventId": 17, "characterVersionId": 22 },
+    { "eventId": 17, "characterVersionId": 18 },
+    { "eventId": 17, "characterVersionId": 23 },
+    { "eventId": 17, "characterVersionId": 15 },
+    { "eventId": 17, "characterVersionId": 16 },
+    { "eventId": 18, "characterVersionId": 23 },
+    { "eventId": 18, "characterVersionId": 24 },
+    { "eventId": 18, "characterVersionId": 15 },
+    { "eventId": 18, "characterVersionId": 16 },
+    { "eventId": 18, "characterVersionId": 22 },
+    { "eventId": 18, "characterVersionId": 19 },
+    { "eventId": 18, "characterVersionId": 26 },
+    { "eventId": 18, "characterVersionId": 13 },
+    { "eventId": 18, "characterVersionId": 18 },
+    { "eventId": 18, "characterVersionId": 25 },
+    { "eventId": 18, "characterVersionId": 14 },
+    { "eventId": 19, "characterVersionId": 27 },
+    { "eventId": 19, "characterVersionId": 23 },
+    { "eventId": 20, "characterVersionId": 21 },
+    { "eventId": 20, "characterVersionId": 22 },
+    { "eventId": 20, "characterVersionId": 18 },
+    { "eventId": 20, "characterVersionId": 25 },
+    { "eventId": 20, "characterVersionId": 26 },
+    { "eventId": 20, "characterVersionId": 13 },
+    { "eventId": 21, "characterVersionId": 34 },
+    { "eventId": 21, "characterVersionId": 35 },
+    { "eventId": 21, "characterVersionId": 33 },
+    { "eventId": 21, "characterVersionId": 27 },
+    { "eventId": 21, "characterVersionId": 19 },
+    { "eventId": 21, "characterVersionId": 25 },
+    { "eventId": 21, "characterVersionId": 31 },
+    { "eventId": 22, "characterVersionId": 33 },
+    { "eventId": 22, "characterVersionId": 34 },
+    { "eventId": 22, "characterVersionId": 27 },
+    { "eventId": 22, "characterVersionId": 29 },
+    { "eventId": 23, "characterVersionId": 32 },
+    { "eventId": 23, "characterVersionId": 31 },
+    { "eventId": 23, "characterVersionId": 35 },
+    { "eventId": 23, "characterVersionId": 25 },
+    { "eventId": 24, "characterVersionId": 28 },
+    { "eventId": 24, "characterVersionId": 30 },
+    { "eventId": 25, "characterVersionId": 30 },
+    { "eventId": 25, "characterVersionId": 28 },
+    { "eventId": 25, "characterVersionId": 29 },
+    { "eventId": 25, "characterVersionId": 31 },
+    { "eventId": 25, "characterVersionId": 32 },
+    { "eventId": 26, "characterVersionId": 33 },
+    { "eventId": 26, "characterVersionId": 28 },
+    { "eventId": 26, "characterVersionId": 32 },
+    { "eventId": 26, "characterVersionId": 29 },
+    { "eventId": 26, "characterVersionId": 31 },
+    { "eventId": 26, "characterVersionId": 19 },
+    { "eventId": 27, "characterVersionId": 28 },
+    { "eventId": 27, "characterVersionId": 33 },
+    { "eventId": 27, "characterVersionId": 29 },
+    { "eventId": 27, "characterVersionId": 30 },
+    { "eventId": 27, "characterVersionId": 34 },
+    { "eventId": 27, "characterVersionId": 19 },
+    { "eventId": 27, "characterVersionId": 25 },
+    { "eventId": 27, "characterVersionId": 27 },
+    { "eventId": 27, "characterVersionId": 35 },
+    { "eventId": 28, "characterVersionId": 29 },
+    { "eventId": 28, "characterVersionId": 31 },
+    { "eventId": 28, "characterVersionId": 33 },
+    { "eventId": 29, "characterVersionId": 46 },
+    { "eventId": 29, "characterVersionId": 52 },
+    { "eventId": 29, "characterVersionId": 39 },
+    { "eventId": 29, "characterVersionId": 51 },
+    { "eventId": 29, "characterVersionId": 54 },
+    { "eventId": 29, "characterVersionId": 56 },
+    { "eventId": 29, "characterVersionId": 53 },
+    { "eventId": 29, "characterVersionId": 55 },
+    { "eventId": 30, "characterVersionId": 38 },
+    { "eventId": 30, "characterVersionId": 51 },
+    { "eventId": 30, "characterVersionId": 49 },
+    { "eventId": 30, "characterVersionId": 50 },
+    { "eventId": 31, "characterVersionId": 38 },
+    { "eventId": 31, "characterVersionId": 51 },
+    { "eventId": 32, "characterVersionId": 46 },
+    { "eventId": 32, "characterVersionId": 40 },
+    { "eventId": 32, "characterVersionId": 47 },
+    { "eventId": 32, "characterVersionId": 48 },
+    { "eventId": 33, "characterVersionId": 39 },
+    { "eventId": 33, "characterVersionId": 51 },
+    { "eventId": 33, "characterVersionId": 52 },
+    { "eventId": 33, "characterVersionId": 53 },
+    { "eventId": 33, "characterVersionId": 54 },
+    { "eventId": 33, "characterVersionId": 55 },
+    { "eventId": 33, "characterVersionId": 56 },
+    { "eventId": 34, "characterVersionId": 42 },
+    { "eventId": 34, "characterVersionId": 39 },
+    { "eventId": 34, "characterVersionId": 51 },
+    { "eventId": 35, "characterVersionId": 51 },
+    { "eventId": 35, "characterVersionId": 39 },
+    { "eventId": 35, "characterVersionId": 52 },
+    { "eventId": 35, "characterVersionId": 53 },
+    { "eventId": 35, "characterVersionId": 54 },
+    { "eventId": 35, "characterVersionId": 55 },
+    { "eventId": 35, "characterVersionId": 56 },
+    { "eventId": 36, "characterVersionId": 51 },
+    { "eventId": 36, "characterVersionId": 52 },
+    { "eventId": 36, "characterVersionId": 53 },
+    { "eventId": 36, "characterVersionId": 54 },
+    { "eventId": 36, "characterVersionId": 49 },
+    { "eventId": 36, "characterVersionId": 36 },
+    { "eventId": 36, "characterVersionId": 39 },
+    { "eventId": 36, "characterVersionId": 37 },
+    { "eventId": 37, "characterVersionId": 55 },
+    { "eventId": 37, "characterVersionId": 36 },
+    { "eventId": 37, "characterVersionId": 52 },
+    { "eventId": 37, "characterVersionId": 49 },
+    { "eventId": 37, "characterVersionId": 51 },
+    { "eventId": 37, "characterVersionId": 56 },
+    { "eventId": 37, "characterVersionId": 39 },
+    { "eventId": 37, "characterVersionId": 53 },
+    { "eventId": 37, "characterVersionId": 54 },
+    { "eventId": 37, "characterVersionId": 50 },
+    { "eventId": 38, "characterVersionId": 51 },
+    { "eventId": 38, "characterVersionId": 36 },
+    { "eventId": 38, "characterVersionId": 37 },
+    { "eventId": 38, "characterVersionId": 43 },
+    { "eventId": 38, "characterVersionId": 39 },
+    { "eventId": 39, "characterVersionId": 39 },
+    { "eventId": 39, "characterVersionId": 45 },
+    { "eventId": 39, "characterVersionId": 40 },
+    { "eventId": 39, "characterVersionId": 52 },
+    { "eventId": 39, "characterVersionId": 53 },
+    { "eventId": 39, "characterVersionId": 55 },
+    { "eventId": 39, "characterVersionId": 54 },
+    { "eventId": 39, "characterVersionId": 56 },
+    { "eventId": 40, "characterVersionId": 54 },
+    { "eventId": 40, "characterVersionId": 56 },
+    { "eventId": 40, "characterVersionId": 55 },
+    { "eventId": 40, "characterVersionId": 46 },
+    { "eventId": 40, "characterVersionId": 53 },
+    { "eventId": 40, "characterVersionId": 48 },
+    { "eventId": 40, "characterVersionId": 52 },
+    { "eventId": 40, "characterVersionId": 47 },
+    { "eventId": 41, "characterVersionId": 37 },
+    { "eventId": 41, "characterVersionId": 36 },
+    { "eventId": 41, "characterVersionId": 41 },
+    { "eventId": 42, "characterVersionId": 39 },
+    { "eventId": 42, "characterVersionId": 43 },
+    { "eventId": 42, "characterVersionId": 53 },
+    { "eventId": 42, "characterVersionId": 54 },
+    { "eventId": 42, "characterVersionId": 56 },
+    { "eventId": 42, "characterVersionId": 55 },
+    { "eventId": 42, "characterVersionId": 52 },
+    { "eventId": 43, "characterVersionId": 51 },
+    { "eventId": 43, "characterVersionId": 36 },
+    { "eventId": 43, "characterVersionId": 39 },
+    { "eventId": 43, "characterVersionId": 41 },
+    { "eventId": 43, "characterVersionId": 40 },
+    { "eventId": 44, "characterVersionId": 41 },
+    { "eventId": 44, "characterVersionId": 40 },
+    { "eventId": 44, "characterVersionId": 50 },
+    { "eventId": 44, "characterVersionId": 49 },
+    { "eventId": 44, "characterVersionId": 36 },
+    { "eventId": 44, "characterVersionId": 51 },
+    { "eventId": 44, "characterVersionId": 52 },
+    { "eventId": 44, "characterVersionId": 44 },
+    { "eventId": 45, "characterVersionId": 39 },
+    { "eventId": 45, "characterVersionId": 45 },
+    { "eventId": 45, "characterVersionId": 51 },
+    { "eventId": 45, "characterVersionId": 52 },
+    { "eventId": 45, "characterVersionId": 53 },
+    { "eventId": 45, "characterVersionId": 54 },
+    { "eventId": 45, "characterVersionId": 55 },
+    { "eventId": 45, "characterVersionId": 56 },
+    { "eventId": 45, "characterVersionId": 46 },
+    { "eventId": 45, "characterVersionId": 37 },
+    { "eventId": 45, "characterVersionId": 44 }
   ]
 }

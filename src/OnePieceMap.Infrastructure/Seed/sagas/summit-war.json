@@ -22,7 +22,9 @@
           "name": "Pós-Guerra"
         }
       }
-    }
+    },
+    { "id": 2, "name": "Sabaody Archipelago", "slug": "sabaody-archipelago", "order": 1, "globalOrder": 19,
+      "translations": { "pt": { "name": "Arquipélago Sabaody" } } }
   ],
   "islands": [
     {
@@ -64,6 +66,20 @@
           "description": "Uma cidade murada que se orgulha de ser impecável. Anéis de pedra separam as pessoas pelo berço: a realeza e os nobres na Cidade Alta (High Town), no ponto mais alto; o comércio e os moradores comuns no centro; os pobres na Periferia (Edge Town), junto à muralha externa. O que a cidade não quer ver sai pelo Grande Portão rumo ao Terminal Cinza (Gray Terminal), um lixão sempre em brasa onde os excluídos vivem do que os outros jogam fora. Quando um Nobre Mundial anunciou uma visita, o rei mandou queimá-lo com as pessoas ainda lá dentro — e Sabo, filho de nobres que havia fugido de tudo aquilo, não conseguiu impedir o incêndio."
         }
       }
+    },
+    {
+      "id": 3, "name": "Sabaody Archipelago", "slug": "sabaody",
+      "description": "A forest that grows straight out of the sea, with towns at the foot of the trees. There are seventy-nine giant mangroves, numbered so that people don't get lost, and soap-like bubbles rise from the roots all day long. There's a park with a Ferris wheel, shipyards, hotels, and a side where no law reaches. It's the last stop before the New World.",
+      "coordinateX": 7239.8, "coordinateY": 0, "coordinateZ": 1882.9,
+      "rotationY": 0, "scale": 8.112,
+      "modelUrl": "/models/sabaody.glb", "thumbnailUrl": "/thumbs/sabaody.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Arquipélago Sabaody",
+          "description": "Uma floresta que nasce direto do mar, com vilas ao pé das árvores. São setenta e nove mangues gigantes, numerados para ninguém se perder, e das raízes sobem bolhas como as de sabão o dia inteiro. Há um parque com roda-gigante, estaleiros, hotéis e um lado aonde nenhuma lei chega. É a última parada antes do Novo Mundo."
+        }
+      }
     }
   ],
   "arcIslands": [
@@ -78,9 +94,581 @@
       "arcId": 1,
       "islandId": 2,
       "order": 2
+    },
+    { "id": 3, "arcId": 2, "islandId": 3, "order": 1 }
+  ],
+  "characterVersions": [
+    {
+      "id": 1, "characterId": 124, "arcId": 2,
+      "alias": "Camie", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/camie-1.png",
+      "description": "A mermaid who trusts everyone, and that's why she gets eaten, robbed and kidnapped with some frequency. She works at Hatchan's stand and studies to be a designer. She had only one wish on land: to ride the Ferris wheel.",
+      "translations": {
+        "pt": {
+          "alias": "Camie", "epithet": "",
+          "description": "Uma sereia que confia em todo mundo e, por isso, é engolida, roubada e sequestrada com certa frequência. Trabalha na barraca de Hatchan e estuda para ser estilista. Só tinha um desejo em terra firme: andar na roda-gigante."
+        }
+      }
+    },
+    {
+      "id": 2, "characterId": 125, "arcId": 2,
+      "alias": "Pappag", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/pappag-1.png",
+      "description": "A starfish who sings, plays guitar and draws clothes. He learned to talk before he found out that he was a starfish, and then it was too late to stop. Camie is his student, and he'd give everything he owns for her.",
+      "translations": {
+        "pt": {
+          "alias": "Pappag", "epithet": "",
+          "description": "Uma estrela-do-mar que canta, toca violão e desenha roupas. Aprendeu a falar antes de descobrir que era uma estrela-do-mar, e aí era tarde para parar. Camie é sua aluna, e por ela ele daria tudo o que tem."
+        }
+      }
+    },
+    {
+      "id": 3, "characterId": 34, "arcId": 2,
+      "alias": "Hatchan", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/hatchan-2.png",
+      "description": "He left Arlong's crew behind and now makes octopus dumplings, his childhood dream. He hides his six arms so as not to scare people. He doesn't ask Nami to forgive him. He only wants to be useful to her once.",
+      "translations": {
+        "pt": {
+          "alias": "Hatchan", "epithet": "",
+          "description": "Deixou o bando de Arlong para trás e agora faz bolinho de polvo, o sonho de criança. Esconde os seis braços para não assustar as pessoas. Não pede que Nami o perdoe. Só queria lhe ser útil uma vez."
+        }
+      }
+    },
+    {
+      "id": 4, "characterId": 126, "arcId": 2,
+      "alias": "Duval", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 30, "imageUrl": "/portraits/duval-1.png",
+      "description": "He lived quietly until the day when a poster with his face came out and another man's name on it. He came for revenge and got a new face. He winks badly, with both eyes, and calls Sanji Young Master.",
+      "translations": {
+        "pt": {
+          "alias": "Duval", "epithet": "",
+          "description": "Vivia sossegado até o dia em que saiu um cartaz com o seu rosto e o nome de outro. Veio se vingar e ganhou uma cara nova. Pisca mal, com os dois olhos, e chama Sanji de Jovem Mestre."
+        }
+      }
+    },
+    {
+      "id": 5, "characterId": 127, "arcId": 2,
+      "alias": "Shakky", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/shakky-1.png",
+      "description": "Owner of a bar where there is almost never a customer. She was a pirate forty years ago, until she retired. She smokes, listens, knows the price of everyone's head, and likes those who punch above their weight.",
+      "translations": {
+        "pt": {
+          "alias": "Shakky", "epithet": "",
+          "description": "Dona de um bar onde quase nunca há clientes. Foi pirata há quarenta anos, até se aposentar. Fuma, escuta, sabe o preço da cabeça de todo mundo e gosta de quem compra briga maior que ele."
+        }
+      }
+    },
+    {
+      "id": 6, "characterId": 128, "arcId": 2,
+      "alias": "Silvers Rayleigh", "epithet": "Dark King", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/rayleigh-1.png",
+      "description": "He was the first man to follow Roger and stayed until the end. Today he coats ships, gambles away what he earns and disappears for months. The Marines know where he lives and prefer not to bother him.",
+      "translations": {
+        "pt": {
+          "alias": "Silvers Rayleigh", "epithet": "Rei das Trevas (Dark King)",
+          "description": "Foi o primeiro homem a seguir Roger e ficou até o fim. Hoje reveste navios, perde no jogo o que ganha e some por meses. A Marinha sabe onde ele mora e prefere não incomodar."
+        }
+      }
+    },
+    {
+      "id": 7, "characterId": 129, "arcId": 2,
+      "alias": "Saint Charlos", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 31, "imageUrl": "/portraits/charlos-1.png",
+      "description": "A World Noble. He rides on people's backs, buys wives and shoots whoever is in front. It never crossed his mind that anyone could hit him back.",
+      "translations": {
+        "pt": {
+          "alias": "São Charlos (Saint Charlos)", "epithet": "",
+          "description": "Um Nobre Mundial. Anda montado em gente, compra esposas e atira em quem estiver na frente. Nunca passou pela sua cabeça que alguém pudesse revidar."
+        }
+      }
+    },
+    {
+      "id": 8, "characterId": 130, "arcId": 2,
+      "alias": "Eustass Kid", "epithet": "Captain", "bounty": 315000000, "status": "Alive",
+      "factionId": 32, "imageUrl": "/portraits/kid-1.png",
+      "description": "The highest bounty of the eleven, because of what he did to ordinary people along the way. He attracts metal and makes giant arms with it. Whoever laughs at his dream of being king doesn't laugh a second time.",
+      "translations": {
+        "pt": {
+          "alias": "Eustass Kid", "epithet": "Capitão",
+          "description": "A recompensa mais alta dos onze, por causa do que fez com gente comum pelo caminho. Atrai metal e faz com ele braços gigantes. Quem ri do seu sonho de ser rei não ri uma segunda vez."
+        }
+      }
+    },
+    {
+      "id": 9, "characterId": 131, "arcId": 2,
+      "alias": "Trafalgar Law", "epithet": "Surgeon of Death", "bounty": 200000000, "status": "Alive",
+      "factionId": 33, "imageUrl": "/portraits/law-1.png",
+      "description": "A doctor and a captain. Inside the sphere that he opens, he cuts and puts everything back as he pleases, and nobody dies until he wants. He came to the auction to watch and ended up liking the show.",
+      "translations": {
+        "pt": {
+          "alias": "Trafalgar Law", "epithet": "Cirurgião da Morte",
+          "description": "Médico e capitão. Dentro da esfera que abre, corta e remonta tudo como quer, e ninguém morre até ele decidir. Foi ao leilão só para olhar e acabou gostando do espetáculo."
+        }
+      }
+    },
+    {
+      "id": 10, "characterId": 132, "arcId": 2,
+      "alias": "Basil Hawkins", "epithet": "Magician", "bounty": 249000000, "status": "Alive",
+      "factionId": 34, "imageUrl": "/portraits/hawkins-1.png",
+      "description": "He consults the cards before getting up from the table. If they say that today isn't the day to die, he faces even an admiral without blinking. He's never in a hurry, not even when he should be.",
+      "translations": {
+        "pt": {
+          "alias": "Basil Hawkins", "epithet": "Mago",
+          "description": "Consulta as cartas antes de se levantar da mesa. Se elas dizem que hoje não é dia de morrer, encara até um almirante sem piscar. Nunca tem pressa, nem quando devia."
+        }
+      }
+    },
+    {
+      "id": 11, "characterId": 133, "arcId": 2,
+      "alias": "X Drake", "epithet": "Red Flag", "bounty": 222000000, "status": "Alive",
+      "factionId": 35, "imageUrl": "/portraits/drake-1.png",
+      "description": "He was a rear admiral of the Marines before he raised a black flag, and he doesn't explain why. He speaks little, breaks up other people's fights and turns into a dinosaur when talking doesn't help.",
+      "translations": {
+        "pt": {
+          "alias": "X Drake", "epithet": "Bandeira Vermelha",
+          "description": "Era contra-almirante da Marinha antes de levantar a bandeira preta, e não explica por quê. Fala pouco, aparta a briga dos outros e vira dinossauro quando a conversa não resolve."
+        }
+      }
+    },
+    {
+      "id": 12, "characterId": 134, "arcId": 2,
+      "alias": "Scratchmen Apoo", "epithet": "Roar of the Sea", "bounty": 198000000, "status": "Alive",
+      "factionId": 36, "imageUrl": "/portraits/apoo-1.png",
+      "description": "He plays his own teeth like a piano and his chest like a drum. Whoever listens gets cut or blows up. He starts fights, dances in the middle of them and leaves before the bill arrives.",
+      "translations": {
+        "pt": {
+          "alias": "Scratchmen Apoo", "epithet": "Rugido do Mar (Roar of the Sea)",
+          "description": "Toca os próprios dentes como piano e o peito como tambor. Quem escuta é cortado ou explode. Começa brigas, dança no meio delas e vai embora antes de a conta chegar."
+        }
+      }
+    },
+    {
+      "id": 13, "characterId": 135, "arcId": 2,
+      "alias": "Capone Bege", "epithet": "Gang", "bounty": 138000000, "status": "Alive",
+      "factionId": 37, "imageUrl": "/portraits/bege-1.png",
+      "description": "A gangster from the West Blue who discovered that at sea there is more to steal. His body is a fortress: inside it he carries soldiers, horses and cannons, all in miniature.",
+      "translations": {
+        "pt": {
+          "alias": "Capone Bege", "epithet": "Gângster (Gang)",
+          "description": "Um mafioso do West Blue que descobriu que no mar há mais o que roubar. O corpo é uma fortaleza: dentro dele leva soldados, cavalos e canhões, tudo em miniatura."
+        }
+      }
+    },
+    {
+      "id": 14, "characterId": 136, "arcId": 2,
+      "alias": "Jewelry Bonney", "epithet": "Big Eater", "bounty": 140000000, "status": "Alive",
+      "factionId": 38, "imageUrl": "/portraits/bonney-1.png",
+      "description": "She eats enough for ten and puts her feet on the table. She changes anyone's age, starting with her own. She saved Zoro with a tomato, not out of kindness: an admiral here would ruin her plans.",
+      "translations": {
+        "pt": {
+          "alias": "Jewelry Bonney", "epithet": "Comilona (Big Eater)",
+          "description": "Come por dez e põe os pés na mesa. Muda a idade de qualquer um, a começar pela própria. Salvou Zoro com um tomate, e não foi por bondade: um almirante aqui estragaria os seus planos."
+        }
+      }
+    },
+    {
+      "id": 15, "characterId": 137, "arcId": 2,
+      "alias": "Killer", "epithet": "Massacre Soldier", "bounty": 162000000, "status": "Alive",
+      "factionId": 32, "imageUrl": "/portraits/killer-1.png",
+      "description": "Kid's right hand, and the only one who can tell him to calm down. He never takes off his mask. The blades on his arms spin so fast that you hear them before you see them.",
+      "translations": {
+        "pt": {
+          "alias": "Killer", "epithet": "Soldado do Massacre",
+          "description": "O braço direito de Kid, e o único que pode mandá-lo se acalmar. Nunca tira a máscara. As lâminas nos braços giram tão rápido que se ouvem antes de se ver."
+        }
+      }
+    },
+    {
+      "id": 16, "characterId": 138, "arcId": 2,
+      "alias": "Urouge", "epithet": "Mad Monk", "bounty": 108000000, "status": "Alive",
+      "factionId": 39, "imageUrl": "/portraits/urouge-1.png",
+      "description": "A monk from the sky who prays, smiles and hits. The more he's beaten, the bigger he gets. On his way through the island he lost a fight and didn't lose the smile.",
+      "translations": {
+        "pt": {
+          "alias": "Urouge", "epithet": "Monge Louco",
+          "description": "Um monge do céu que reza, sorri e bate. Quanto mais apanha, maior fica. Na passagem pela ilha perdeu a luta e não perdeu o sorriso."
+        }
+      }
+    },
+    {
+      "id": 17, "characterId": 139, "arcId": 2,
+      "alias": "Kizaru", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "/portraits/borsalino-1.png",
+      "description": "One of the three admirals. He is light, and he moves and kicks at its speed. He speaks slowly, looks distracted and asks people whether they've ever been kicked at the speed of light.",
+      "translations": {
+        "pt": {
+          "alias": "Kizaru", "epithet": "",
+          "description": "Um dos três almirantes. É luz, e se move e chuta na velocidade dela. Fala devagar, parece distraído e pergunta às pessoas se já levaram um chute na velocidade da luz."
+        }
+      }
+    },
+    {
+      "id": 18, "characterId": 140, "arcId": 2,
+      "alias": "Sentomaru", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "/portraits/sentomaru-1.png",
+      "description": "Bodyguard of the scientist Vegapunk and the one in charge of the Pacifistas. He says that nobody makes him talk, and then he tells everything. He throws Luffy far away with an open hand, without any fruit.",
+      "translations": {
+        "pt": {
+          "alias": "Sentomaru", "epithet": "",
+          "description": "Guarda-costas do cientista Vegapunk e quem comanda os Pacifistas. Diz que ninguém o faz falar e, em seguida, conta tudo. Atira Luffy longe com a mão aberta, sem fruta nenhuma."
+        }
+      }
+    },
+    {
+      "id": 19, "characterId": 123, "arcId": 2,
+      "alias": "Bartholomew Kuma", "epithet": "Tyrant", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/kuma-2.png",
+      "description": "The original of the machines that carry his face. In a few minutes he undoes what Luffy took a whole sea to put together. He does it one by one, without anger, and nobody knows where he sent them.",
+      "translations": {
+        "pt": {
+          "alias": "Bartholomew Kuma", "epithet": "Tirano",
+          "description": "O original das máquinas que levam o seu rosto. Em poucos minutos desfaz o que Luffy levou um mar inteiro para juntar. Faz isso um por um, sem raiva, e ninguém sabe para onde os mandou."
+        }
+      }
+    },
+    {
+      "id": 20, "characterId": 1, "arcId": 2,
+      "alias": "Luffy", "epithet": "Straw Hat", "bounty": 300000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/luffy-14.png",
+      "description": "He was told not to touch the World Nobles, no matter what. He saw a friend on the floor and didn't have to think. He won all the battles up to here. Today he learns what it is not to be able to do anything.",
+      "translations": {
+        "pt": {
+          "alias": "Luffy", "epithet": "Chapéu de Palha",
+          "description": "Disseram-lhe que não tocasse nos Nobres Mundiais, acontecesse o que acontecesse. Viu um amigo no chão e não precisou pensar. Até aqui venceu todas as batalhas. Hoje aprende o que é não poder fazer nada."
+        }
+      }
+    },
+    {
+      "id": 21, "characterId": 4, "arcId": 2,
+      "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": 120000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/zoro-13.png",
+      "description": "He carries Luffy's pain in his body and tells everyone that he's fine. He is one of the eleven rookies, but he can barely hold his swords. He is the first to vanish.",
+      "translations": {
+        "pt": {
+          "alias": "Roronoa Zoro", "epithet": "Caçador de Piratas",
+          "description": "Leva no corpo a dor que era de Luffy e diz a todos que está bem. É um dos onze novatos, mas mal consegue segurar as espadas. É o primeiro a sumir."
+        }
+      }
+    },
+    {
+      "id": 22, "characterId": 10, "arcId": 2,
+      "alias": "Nami", "epithet": "Cat Burglar", "bounty": 16000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/nami-15.png",
+      "description": "She had good reason to hate Hatchan. She lets him carry her shopping, tells him that she hasn't forgiven him and, right after, that the dumplings are good. It's her way of giving him a chance.",
+      "translations": {
+        "pt": {
+          "alias": "Nami", "epithet": "Gata Ladra (Cat Burglar)",
+          "description": "Tinha bons motivos para odiar Hatchan. Deixa que ele carregue suas compras, diz que não o perdoou e, logo depois, que o bolinho está bom. É o jeito dela de lhe dar uma chance."
+        }
+      }
+    },
+    {
+      "id": 23, "characterId": 17, "arcId": 2,
+      "alias": "Usopp", "epithet": "Sogeking", "bounty": 30000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/usopp-12.png",
+      "description": "He fell on top of a World Noble without meaning to. He almost asked Rayleigh the one question that couldn't be asked. When Zoro can't walk, he's the one who carries him and doesn't let go.",
+      "translations": {
+        "pt": {
+          "alias": "Usopp", "epithet": "Sogeking",
+          "description": "Caiu em cima de um Nobre Mundial sem querer. Quase fez a Rayleigh a única pergunta que não se podia fazer. Quando Zoro não consegue andar, é ele quem o carrega e não larga."
+        }
+      }
+    },
+    {
+      "id": 24, "characterId": 22, "arcId": 2,
+      "alias": "Sanji", "epithet": "Black Leg", "bounty": 77000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/sanji-12.png",
+      "description": "He finally met the man from his poster. He tries to buy Camie, then to save her, then to give the others time to run. He kicks a machine until his own leg gives out.",
+      "translations": {
+        "pt": {
+          "alias": "Sanji", "epithet": "Perna Preta (Black Leg)",
+          "description": "Enfim conheceu o homem do seu cartaz. Tenta comprar Camie, depois salvá-la, depois dar tempo para os outros correrem. Chuta uma máquina até a própria perna ceder."
+        }
+      }
+    },
+    {
+      "id": 25, "characterId": 60, "arcId": 2,
+      "alias": "Tony Tony Chopper", "epithet": "Cotton Candy Lover", "bounty": 50, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/chopper-10.png",
+      "description": "He stopped Hatchan's bleeding in the middle of a war. In despair, he took too many of his own pills and became a monster that doesn't recognize friends. That was how Kuma found him.",
+      "translations": {
+        "pt": {
+          "alias": "Tony Tony Chopper", "epithet": "Amante de Algodão-Doce (Cotton Candy Lover)",
+          "description": "Estancou o sangue de Hatchan no meio de uma guerra. No desespero, tomou pílulas demais e virou um monstro que não reconhece os amigos. Foi assim que Kuma o encontrou."
+        }
+      }
+    },
+    {
+      "id": 26, "characterId": 55, "arcId": 2,
+      "alias": "Nico Robin", "epithet": "Devil Child", "bounty": 80000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/miss-all-sunday-10.png",
+      "description": "Someone offered her the answer that she has been looking for since she was eight. She said no: she wants to read it with her own eyes, traveling with them. She was the last one to vanish before Luffy.",
+      "translations": {
+        "pt": {
+          "alias": "Nico Robin", "epithet": "Criança Demônio (Devil Child)",
+          "description": "Alguém lhe ofereceu a resposta que ela procura desde os oito anos. Disse que não: quer lê-la com os próprios olhos, viajando com eles. Foi a última a sumir antes de Luffy."
+        }
+      }
+    },
+    {
+      "id": 27, "characterId": 99, "arcId": 2,
+      "alias": "Franky", "epithet": "Cyborg", "bounty": 44000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/franky-5.png",
+      "description": "He understands more about machines than anyone here, and he's the one who notices that the Pacifista is made like him. He spends his cola to the last drop. It isn't enough.",
+      "translations": {
+        "pt": {
+          "alias": "Franky", "epithet": "Ciborgue",
+          "description": "Entende de máquinas mais do que qualquer um aqui e percebe que o Pacifista é feito como ele. Gasta a cola até a última gota. Não basta."
+        }
+      }
+    },
+    {
+      "id": 28, "characterId": 114, "arcId": 2,
+      "alias": "Brook", "epithet": "Humming Swordsman", "bounty": 33000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/brook-2.png",
+      "description": "He learns from Rayleigh that Crocus once went to sea to look for him and his friends. He stands in front of the light to protect Zoro: he's already dead, he says, so he can do it. He is the second to vanish.",
+      "translations": {
+        "pt": {
+          "alias": "Brook", "epithet": "Espadachim Cantarolante (Humming Swordsman)",
+          "description": "Descobre por Rayleigh que Crocus um dia foi ao mar procurar por ele e pelos amigos. Põe-se na frente da luz para proteger Zoro: já está morto, diz, então pode. É o segundo a sumir."
+        }
+      }
     }
   ],
-  "characterVersions": [],
-  "events": [],
-  "eventParticipants": []
+  "events": [
+    {
+      "id": 1, "arcIslandId": 3, "order": 1, "type": "Lore",
+      "title": "The Mermaid in the Monster's Mouth",
+      "description": "The Red Line closes the way, and the only passage is under the sea. Nobody knows how to get to Fish-Man Island until Luffy punches a sea monster and a mermaid falls out of its mouth. Camie gets eaten often and doesn't make a fuss about it. She travels with Pappag, a starfish who is her boss and her idol. Their friend from the octopus dumpling stand has been kidnapped, and they need help. The friend is Hatchan, from Arlong's crew. Nami thinks about it for a long time. Then she says that they'll get him out.",
+      "translations": {
+        "pt": {
+          "title": "A Sereia na Boca do Monstro",
+          "description": "A Red Line fecha o caminho, e a única passagem é por baixo do mar. Ninguém sabe chegar à Ilha dos Homens-Peixe até Luffy dar um soco num monstro marinho, e uma sereia cair da boca dele. Camie é engolida com frequência e não faz drama. Viaja com Pappag, uma estrela-do-mar que é seu patrão e seu ídolo. O amigo deles da barraca de bolinho de polvo foi sequestrado, e os dois precisam de ajuda. O amigo é Hatchan, do bando de Arlong. Nami pensa por um bom tempo. Depois diz que vão tirá-lo de lá."
+        }
+      }
+    },
+    {
+      "id": 2, "arcIslandId": 3, "order": 2, "type": "Lore",
+      "title": "The Face on the Poster",
+      "description": "The leader of the kidnappers wears an iron mask and wants to kill Sanji. Sanji has never seen him. When the mask falls, everyone understands: Duval's face is identical to the horrible drawing on Sanji's poster. Because of it, the Marines and bounty hunters have been chasing the wrong man, and his quiet life ended. Sanji could apologize. He kicks him in the face, so many times and so well that the bones settle in other places. Duval looks in the mirror, finds himself handsome and becomes the crew's most grateful friend.",
+      "translations": {
+        "pt": {
+          "title": "O Rosto do Cartaz",
+          "description": "O chefe dos sequestradores usa uma máscara de ferro e quer matar Sanji. Sanji nunca o viu. Quando a máscara cai, todos entendem: o rosto de Duval é idêntico ao desenho horrível do cartaz de Sanji. Por causa dele, a Marinha e os caçadores perseguem o homem errado, e a sua vida tranquila acabou. Sanji podia pedir desculpa. Em vez disso o chuta no rosto, tantas vezes e tão bem que os ossos se ajeitam em outro lugar. Duval se olha no espelho, acha-se bonito e vira o amigo mais agradecido do bando."
+        }
+      }
+    },
+    {
+      "id": 3, "arcIslandId": 3, "order": 3, "type": "Lore",
+      "title": "Seventy-Nine Trees",
+      "description": "What looks like an island is a forest standing in the sea. There are seventy-nine trees, each one with a number and its own piece of town, and a Log Pose doesn't point to any of them. The roots breathe out a resin that rises in bubbles, and people here ride in them, carry their shopping in them and sleep in them. One coat of that resin around a ship lets it go down to the bottom of the sea. Hatchan knows who can do the job. In exchange, he asks for one thing: whatever they see, don't touch the World Nobles.",
+      "translations": {
+        "pt": {
+          "title": "Setenta e Nove Árvores",
+          "description": "O que parece uma ilha é uma floresta de pé no mar. São setenta e nove árvores, cada uma com um número e o seu pedaço de cidade, e o Log Pose não aponta para nenhuma. As raízes soltam uma resina que sobe em bolhas, e aqui se anda dentro delas, se carregam compras nelas e se dorme nelas. Uma camada dessa resina em volta do navio permite descer ao fundo do mar. Hatchan conhece quem faz o serviço. Em troca pede uma coisa só: vejam o que virem, não toquem nos Nobres Mundiais."
+        }
+      }
+    },
+    {
+      "id": 4, "arcIslandId": 3, "order": 4, "type": "Lore",
+      "title": "Eleven Names",
+      "description": "Shakky runs a bar in the lawless part, where she robs only those who don't know how to drink. She knows all the news. Seven routes leave Reverse Mountain, she explains, and all of them end here. For the first time in many years, eleven rookies worth more than a hundred million have arrived at once. Two of them are sitting at her counter: Luffy and Zoro. The other nine are out there, eating, fighting and measuring each other in the street. Every one of them thinks that he's the one who will be king.",
+      "translations": {
+        "pt": {
+          "title": "Onze Nomes",
+          "description": "Shakky tem um bar na parte sem lei, onde só rouba quem não sabe beber. Está a par de todas as notícias. Sete rotas saem da Reverse Mountain, explica, e todas acabam aqui. Pela primeira vez em muitos anos, chegaram de uma vez onze novatos que valem mais de cem milhões. Dois deles estão sentados no balcão: Luffy e Zoro. Os outros nove andam por aí, comendo, brigando e se medindo na rua. Cada um deles acha que quem vai ser o rei é ele."
+        }
+      }
+    },
+    {
+      "id": 5, "arcIslandId": 3, "order": 5, "type": "Lore",
+      "title": "Nobody Touches a Noble",
+      "description": "When a World Noble walks by, everyone kneels, pirates included. They say that they descend from the ones who founded the World Government, and they breathe inside a bubble so as not to share the air with other people. If anyone hurts them, an admiral comes. Zoro got lost, as usual, and walks across the street without kneeling. Charlos shoots at him. Zoro dodges and draws his sword, and a girl throws herself on top of him and covers him with tomato juice. It's Bonney, another rookie. The Noble thinks that he killed him, and the island keeps its peace for one more hour.",
+      "translations": {
+        "pt": {
+          "title": "Ninguém Toca num Nobre",
+          "description": "Quando um Nobre Mundial passa, todos se ajoelham, até os piratas. Dizem descender dos fundadores do Governo Mundial e respiram dentro de uma bolha para não dividir o ar com os outros. Se alguém os fere, vem um almirante. Zoro se perdeu, como sempre, e atravessa a rua sem se ajoelhar. Charlos atira nele. Zoro desvia e saca a espada, e uma menina se joga em cima dele e o cobre de suco de tomate. É Bonney, outra novata. O Nobre pensa que o matou, e a ilha continua em paz por mais uma hora."
+        }
+      }
+    },
+    {
+      "id": 6, "arcIslandId": 3, "order": 6, "type": "Lore",
+      "title": "Five Hundred Million for a Mermaid",
+      "description": "Camie had dreamed of the Ferris wheel since she was little. She rides it, and it's the best day of her life. Then she disappears. In Grove 1 there is an elegant building, with a stage and numbered seats, where people are sold. The law pretends not to see it. The crew can't get her out by force, because of the collar that explodes, so they decide to buy her with all the gold that they have, two hundred million. Charlos raises his hand before anyone else: five hundred. He wants to see her swim away from his piranhas.",
+      "translations": {
+        "pt": {
+          "title": "Quinhentos Milhões por uma Sereia",
+          "description": "Camie sonhava com a roda-gigante desde pequena. Anda nela, e é o melhor dia da sua vida. Depois ela some. No Mangue 1 há um prédio elegante, com palco e lugares numerados, onde se vendem pessoas. A lei finge que não vê. O bando não pode tirá-la à força, por causa da coleira que explode, e decide comprá-la com todo o ouro que tem, duzentos milhões. Charlos levanta a mão antes de todos: quinhentos. Quer vê-la nadar fugindo das suas piranhas."
+        }
+      }
+    },
+    {
+      "id": 7, "arcIslandId": 3, "order": 7, "type": "Lore",
+      "title": "The Punch",
+      "description": "Luffy comes in through the wall, on top of a flying fish, and runs to the stage. Hatchan holds him back with all six arms, and his disguise falls off. The audience is disgusted to see a fish-man. Charlos shoots him and dances with joy, because it came for free. On the floor, Hatchan asks Luffy not to do anything. He only wanted to make up to Nami for what he had done, he says, and he ruined everything again. Luffy walks up the steps, slowly. The pistol goes off and misses. Nobody had ever seen anyone hit a World Noble. Luffy hits with all his strength.",
+      "translations": {
+        "pt": {
+          "title": "O Soco",
+          "description": "Luffy entra pela parede, em cima de um peixe-voador, e corre para o palco. Hatchan o segura com os seis braços, e o disfarce cai. A plateia tem nojo de ver um homem-peixe. Charlos atira nele e dança de alegria, porque saiu de graça. No chão, Hatchan pede a Luffy que não faça nada. Só queria compensar Nami pelo que tinha feito, diz, e estragou tudo de novo. Luffy sobe os degraus, devagar. A pistola dispara e erra. Ninguém nunca tinha visto alguém bater num Nobre Mundial. Luffy bate com toda a força."
+        }
+      }
+    },
+    {
+      "id": 8, "arcIslandId": 3, "order": 8, "type": "Lore",
+      "title": "The Old Man in the Cell",
+      "description": "Among the people to be sold there was an old man with a flask. He had lost his money gambling and let himself be caught, to rob whoever bought him. In the middle of the confusion he comes out through the back wall, looks at the audience, and they all fall unconscious, guards included. Only the pirates stay on their feet. He takes off Camie's collar with his hand and throws it away before it explodes. Hatchan calls him Rayleigh, and Kid and Law go pale. The island's coating man was at Gold Roger's side.",
+      "translations": {
+        "pt": {
+          "title": "O Velho da Cela",
+          "description": "Entre as pessoas à venda havia um velho com um cantil. Tinha perdido o dinheiro no jogo e se deixou prender, para roubar quem o comprasse. No meio da confusão, ele sai pela parede dos fundos, olha para a plateia, e todos caem desmaiados, guardas incluídos. Só os piratas continuam de pé. Tira a coleira de Camie com a mão e a joga longe antes que exploda. Hatchan o chama de Rayleigh, e Kid e Law empalidecem. O homem que reveste navios na ilha esteve ao lado de Gold Roger."
+        }
+      }
+    },
+    {
+      "id": 9, "arcIslandId": 3, "order": 9, "type": "Lore",
+      "title": "Three Captains at the Door",
+      "description": "The Marines surround the auction house and ask the criminals to come out. Kid says that he'll go alone, and that the other two can hide. It's the worst thing that he could say. Luffy, Law and Kid go out together, each one trying to be ahead of the others. One swells up and returns the cannonballs. One stops them in the air. One changes the soldiers' heads around. It doesn't take long. They say goodbye without shaking hands, because in the New World they'll be enemies. An admiral is already on the way.",
+      "translations": {
+        "pt": {
+          "title": "Três Capitães na Porta",
+          "description": "A Marinha cerca a casa de leilões e pede que os criminosos saiam. Kid diz que vai sozinho e que os outros dois podem se esconder. É a pior coisa que podia dizer. Luffy, Law e Kid saem juntos, cada um tentando ir na frente dos outros. Um incha e devolve as balas de canhão. Um as para no ar. Um troca as cabeças dos soldados de lugar. Não demora muito. Despedem-se sem apertar as mãos, porque no Novo Mundo vão ser inimigos. Um almirante já está a caminho."
+        }
+      }
+    },
+    {
+      "id": 10, "arcIslandId": 3, "order": 10, "type": "Lore",
+      "title": "The Right Hand of the King",
+      "description": "In Shakky's bar, Rayleigh tells what the newspapers never said. Roger wasn't captured. He was sick, he had already gone all the way around, and he handed himself in to choose how to end. Robin asks what happened in the century that nobody writes about. He knows the answer and tells her to find it with her own eyes. Usopp starts to ask if the treasure really exists, and Luffy shouts. If anyone tells him where it is, he'll stop being a pirate on the spot. He doesn't want an easy adventure. Rayleigh laughs, and asks for three days to prepare the ship.",
+      "translations": {
+        "pt": {
+          "title": "O Braço Direito do Rei",
+          "description": "No bar de Shakky, Rayleigh conta o que os jornais nunca disseram. Roger não foi capturado. Estava doente, já tinha dado a volta inteira, e se entregou para escolher como terminar. Robin pergunta o que aconteceu no século de que ninguém escreve. Ele sabe a resposta e lhe diz que a encontre com os próprios olhos. Usopp começa a perguntar se o tesouro existe mesmo, e Luffy grita. Se alguém contar onde está, ele larga a pirataria na mesma hora. Não quer uma aventura fácil. Rayleigh ri e pede três dias para preparar o navio."
+        }
+      }
+    },
+    {
+      "id": 11, "arcIslandId": 3, "order": 11, "type": "Lore",
+      "title": "An Admiral on a Cannonball",
+      "description": "Kizaru lands in Grove 27 on top of a cannonball and asks around politely for a friend whom he can't find. A pirate shoots him, and the bullet goes through: he's made of light. The rookies who came to prove themselves in the New World try their luck. Hawkins has a straw doll to take each blow for him. Apoo makes music with his own body and thinks that he won. Drake turns into a dinosaur. Urouge is already wounded. In a few minutes, all four are on the ground, and nobody else wants to try.",
+      "translations": {
+        "pt": {
+          "title": "Um Almirante numa Bala de Canhão",
+          "description": "Kizaru desce no Mangue 27 em cima de uma bala de canhão e pergunta com educação por um amigo que não encontra. Um pirata atira nele, e a bala atravessa: ele é feito de luz. Os novatos que vieram se provar para o Novo Mundo tentam a sorte. Hawkins tem um boneco de palha para levar cada golpe por ele. Apoo faz música com o próprio corpo e acha que venceu. Drake vira um dinossauro. Urouge já está ferido. Em poucos minutos, os quatro estão no chão, e ninguém mais quer tentar."
+        }
+      }
+    },
+    {
+      "id": 12, "arcIslandId": 3, "order": 12, "type": "Lore",
+      "title": "The Machine with Kuma's Face",
+      "description": "The crew thinks that it's Kuma and prepares to die. But this one doesn't speak, shoots light from its mouth and bleeds oil. It's a Pacifista, a weapon that the government copied from him. It takes all nine of them, one after the other, to knock it down. They're on the floor, breathless, when another one appears, and with it Sentomaru, and then the admiral. For the first time, Luffy doesn't order anyone to fight. He orders them to run. Zoro can't get up, and Kizaru raises his foot. The one who stops the kick is Rayleigh.",
+      "translations": {
+        "pt": {
+          "title": "A Máquina com o Rosto de Kuma",
+          "description": "O bando pensa que é Kuma e se prepara para morrer. Mas este não fala, atira luz pela boca e sangra óleo. É um Pacifista, uma arma que o governo copiou dele. São precisos os nove, um depois do outro, para derrubá-lo. Estão no chão, sem fôlego, quando aparece mais um, e com ele Sentomaru, e depois o almirante. Pela primeira vez, Luffy não manda ninguém lutar. Manda correr. Zoro não consegue se levantar, e Kizaru ergue o pé. Quem para o chute é Rayleigh."
+        }
+      }
+    },
+    {
+      "id": 13, "arcIslandId": 3, "order": 13, "type": "Lore",
+      "title": "The Captain Who Couldn't Save Anyone",
+      "description": "The real Kuma arrives, and touches Zoro. Zoro disappears. Then Brook, who had stood in front to protect the others. Then Usopp, then Sanji. Kuma whispers something in Rayleigh's ear and goes on. Franky. Nami, who reaches out her hand. Chopper. Robin, with Luffy's fingers almost on hers. In a few minutes there is nobody left to call. Luffy beats the ground and cries, because he couldn't save even one of his friends. Kuma says that they won't meet again. On this day, in this place, the Straw Hats cease to exist.",
+      "translations": {
+        "pt": {
+          "title": "O Capitão que Não Salvou Ninguém",
+          "description": "O Kuma verdadeiro chega e toca em Zoro. Zoro some. Depois Brook, que tinha se posto na frente para proteger os outros. Depois Usopp, depois Sanji. Kuma cochicha algo no ouvido de Rayleigh e continua. Franky. Nami, que estende a mão. Chopper. Robin, com os dedos de Luffy quase nos dela. Em poucos minutos não resta ninguém a quem chamar. Luffy bate no chão e chora, porque não conseguiu salvar nem um dos amigos. Kuma diz que não vão se ver mais. Neste dia, neste lugar, o bando do Chapéu de Palha deixa de existir."
+        }
+      }
+    }
+  ],
+  "eventParticipants": [
+    { "eventId": 1, "characterVersionId": 20 },
+    { "eventId": 1, "characterVersionId": 1 },
+    { "eventId": 1, "characterVersionId": 2 },
+    { "eventId": 1, "characterVersionId": 3 },
+    { "eventId": 1, "characterVersionId": 22 },
+    { "eventId": 2, "characterVersionId": 24 },
+    { "eventId": 2, "characterVersionId": 4 },
+    { "eventId": 2, "characterVersionId": 3 },
+    { "eventId": 2, "characterVersionId": 21 },
+    { "eventId": 2, "characterVersionId": 20 },
+    { "eventId": 2, "characterVersionId": 28 },
+    { "eventId": 3, "characterVersionId": 20 },
+    { "eventId": 3, "characterVersionId": 3 },
+    { "eventId": 3, "characterVersionId": 1 },
+    { "eventId": 3, "characterVersionId": 22 },
+    { "eventId": 3, "characterVersionId": 23 },
+    { "eventId": 3, "characterVersionId": 25 },
+    { "eventId": 3, "characterVersionId": 28 },
+    { "eventId": 4, "characterVersionId": 5 },
+    { "eventId": 4, "characterVersionId": 20 },
+    { "eventId": 4, "characterVersionId": 21 },
+    { "eventId": 4, "characterVersionId": 8 },
+    { "eventId": 4, "characterVersionId": 9 },
+    { "eventId": 4, "characterVersionId": 10 },
+    { "eventId": 4, "characterVersionId": 11 },
+    { "eventId": 4, "characterVersionId": 12 },
+    { "eventId": 4, "characterVersionId": 13 },
+    { "eventId": 4, "characterVersionId": 14 },
+    { "eventId": 4, "characterVersionId": 15 },
+    { "eventId": 4, "characterVersionId": 16 },
+    { "eventId": 5, "characterVersionId": 21 },
+    { "eventId": 5, "characterVersionId": 7 },
+    { "eventId": 5, "characterVersionId": 14 },
+    { "eventId": 6, "characterVersionId": 1 },
+    { "eventId": 6, "characterVersionId": 2 },
+    { "eventId": 6, "characterVersionId": 3 },
+    { "eventId": 6, "characterVersionId": 22 },
+    { "eventId": 6, "characterVersionId": 7 },
+    { "eventId": 6, "characterVersionId": 24 },
+    { "eventId": 6, "characterVersionId": 27 },
+    { "eventId": 7, "characterVersionId": 20 },
+    { "eventId": 7, "characterVersionId": 3 },
+    { "eventId": 7, "characterVersionId": 7 },
+    { "eventId": 7, "characterVersionId": 21 },
+    { "eventId": 7, "characterVersionId": 23 },
+    { "eventId": 8, "characterVersionId": 6 },
+    { "eventId": 8, "characterVersionId": 1 },
+    { "eventId": 8, "characterVersionId": 20 },
+    { "eventId": 8, "characterVersionId": 3 },
+    { "eventId": 8, "characterVersionId": 8 },
+    { "eventId": 8, "characterVersionId": 9 },
+    { "eventId": 9, "characterVersionId": 8 },
+    { "eventId": 9, "characterVersionId": 9 },
+    { "eventId": 9, "characterVersionId": 20 },
+    { "eventId": 9, "characterVersionId": 15 },
+    { "eventId": 10, "characterVersionId": 6 },
+    { "eventId": 10, "characterVersionId": 20 },
+    { "eventId": 10, "characterVersionId": 23 },
+    { "eventId": 10, "characterVersionId": 26 },
+    { "eventId": 10, "characterVersionId": 28 },
+    { "eventId": 10, "characterVersionId": 5 },
+    { "eventId": 11, "characterVersionId": 17 },
+    { "eventId": 11, "characterVersionId": 11 },
+    { "eventId": 11, "characterVersionId": 12 },
+    { "eventId": 11, "characterVersionId": 10 },
+    { "eventId": 11, "characterVersionId": 16 },
+    { "eventId": 12, "characterVersionId": 20 },
+    { "eventId": 12, "characterVersionId": 21 },
+    { "eventId": 12, "characterVersionId": 22 },
+    { "eventId": 12, "characterVersionId": 23 },
+    { "eventId": 12, "characterVersionId": 24 },
+    { "eventId": 12, "characterVersionId": 25 },
+    { "eventId": 12, "characterVersionId": 26 },
+    { "eventId": 12, "characterVersionId": 27 },
+    { "eventId": 12, "characterVersionId": 28 },
+    { "eventId": 12, "characterVersionId": 18 },
+    { "eventId": 12, "characterVersionId": 17 },
+    { "eventId": 12, "characterVersionId": 6 },
+    { "eventId": 13, "characterVersionId": 19 },
+    { "eventId": 13, "characterVersionId": 20 },
+    { "eventId": 13, "characterVersionId": 21 },
+    { "eventId": 13, "characterVersionId": 28 },
+    { "eventId": 13, "characterVersionId": 23 },
+    { "eventId": 13, "characterVersionId": 24 },
+    { "eventId": 13, "characterVersionId": 27 },
+    { "eventId": 13, "characterVersionId": 22 },
+    { "eventId": 13, "characterVersionId": 25 },
+    { "eventId": 13, "characterVersionId": 26 },
+    { "eventId": 13, "characterVersionId": 6 }
+  ]
 }

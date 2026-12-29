@@ -1,0 +1,1460 @@
+{
+  "saga": {"id": 1, "name": "Water 7", "slug": "water-7", "order": 4, "translations": {"pt": {"name": "Water 7"}}},
+  "arcs": [
+    { "id": 1, "name": "Long Ring Long Land", "slug": "long-ring-long-land", "order": 1, "globalOrder": 14,
+      "translations": { "pt": { "name": "Long Ring Long Land" } } },
+    { "id": 2, "name": "Water 7", "slug": "water-7", "order": 2, "globalOrder": 15,
+      "translations": { "pt": { "name": "Water 7" } } },
+    { "id": 3, "name": "Enies Lobby", "slug": "enies-lobby", "order": 3, "globalOrder": 16,
+      "translations": { "pt": { "name": "Enies Lobby" } } },
+    { "id": 4, "name": "Post-Enies Lobby", "slug": "post-enies-lobby", "order": 4, "globalOrder": 17,
+      "translations": { "pt": { "name": "Depois de Enies Lobby (Post-Enies Lobby)" } } }
+  ],
+  "islands": [
+    {
+      "id": 1, "name": "Long Ring Long Land", "slug": "long-ring-long-land",
+      "description": "Ten small islands in a circle, all grass and wind. In fact they are the hilltops of a single one: once a year the sea goes down, and for a few hours you can walk from one to the next. There is so much room here that everything grows long, the trees, the bamboo, the horses, the dogs.",
+      "coordinateX": 4228.1, "coordinateY": 0, "coordinateZ": 2218,
+      "rotationY": 0, "scale": 6.451,
+      "modelUrl": "/models/long-ring-long-land.glb", "thumbnailUrl": "/thumbs/long-ring-long-land.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Long Ring Long Land",
+          "description": "Dez ilhotas em círculo, só capim e vento. Na verdade, são os topos de uma ilha só: uma vez por ano o mar baixa e, por algumas horas, dá para ir de uma a outra a pé. Há tanto espaço aqui que tudo cresce comprido: as árvores, o bambu, os cavalos, os cachorros."
+        }
+      }
+    },
+    {
+      "id": 2, "name": "Water 7", "slug": "water-7",
+      "description": "The city of water. Canals instead of streets, seven shipyards in a ring, houses climbing the hill and an enormous fountain at the top. The best ships in the world are built here. The city is sinking a little every year, so people build new houses on top of the old ones.",
+      "coordinateX": 5599.4, "coordinateY": 0, "coordinateZ": 2219.2,
+      "rotationY": 0, "scale": 5.803,
+      "modelUrl": "/models/water-7.glb", "thumbnailUrl": "/thumbs/water-7.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Water 7",
+          "description": "A cidade da água. Canais no lugar de ruas, sete estaleiros em roda, casas subindo o morro e uma fonte enorme lá no alto. Aqui se constroem os melhores navios do mundo. A cidade afunda um pouco a cada ano, e por isso o povo ergue casas novas em cima das antigas."
+        }
+      }
+    },
+    {
+      "id": 3, "name": "Enies Lobby", "slug": "enies-lobby",
+      "description": "An island where it never gets dark, hanging over a hole in the middle of the sea. The water falls all around it, and no one knows where it goes. This is where the World Government holds its trials. In eight hundred years, nobody has ever been found innocent.",
+      "coordinateX": 6556.9, "coordinateY": 0, "coordinateZ": 2388.4,
+      "rotationY": 0, "scale": 8.142,
+      "modelUrl": "/models/enies-lobby.glb", "thumbnailUrl": "/thumbs/enies-lobby.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Enies Lobby",
+          "description": "Uma ilha onde nunca anoitece, suspensa sobre um buraco no meio do mar. A água cai em toda a volta, e ninguém sabe para onde vai. É aqui que o Governo Mundial faz os seus julgamentos. Em oitocentos anos, ninguém jamais foi declarado inocente."
+        }
+      }
+    }
+  ],
+  "arcIslands": [
+    { "id": 1, "arcId": 1, "islandId": 1, "order": 1 },
+    { "id": 2, "arcId": 2, "islandId": 2, "order": 1 },
+    { "id": 3, "arcId": 3, "islandId": 3, "order": 1 },
+    { "id": 4, "arcId": 4, "islandId": 2, "order": 1 }
+  ],
+  "characterVersions": [
+    {
+      "id": 1, "characterId": 92, "arcId": 1,
+      "alias": "Foxy", "epithet": "Silver Fox", "bounty": 24000000, "status": "Alive",
+      "factionId": 24, "imageUrl": "/portraits/foxy-1.png",
+      "description": "A swindler with hundreds of sailors, almost all of them won in his games. The Slow-Slow Fruit lets him slow anything down for thirty seconds. He cheats without shame and has never lost. But if someone says that his hair looks split in two, he falls to his knees and can't go on.",
+      "translations": {
+        "pt": {
+          "alias": "Foxy", "epithet": "Raposa Prateada (Silver Fox)",
+          "description": "Um trapaceiro com centenas de marinheiros, quase todos ganhos nos seus jogos. A Fruta da Lentidão (Slow-Slow Fruit) deixa qualquer coisa lenta por trinta segundos. Trapaceia sem vergonha e nunca perdeu. Mas, se alguém diz que o cabelo dele parece rachado ao meio, cai de joelhos e não consegue continuar."
+        }
+      }
+    },
+    {
+      "id": 2, "characterId": 93, "arcId": 1,
+      "alias": "Porche", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 24, "imageUrl": "/portraits/porche-1.png",
+      "description": "The star of Foxy's crew. She drives the fastest boat, spins a baton that isn't a toy, and the whole crew cheers when she smiles. When Chopper is taken away from her, she suffers as if she had raised him.",
+      "translations": {
+        "pt": {
+          "alias": "Porche", "epithet": "",
+          "description": "A estrela do bando de Foxy. Pilota o barco mais rápido, gira um bastão que não é brinquedo, e a tripulação inteira aplaude quando ela sorri. Quando levam Chopper embora, sofre como se o tivesse criado."
+        }
+      }
+    },
+    {
+      "id": 3, "characterId": 94, "arcId": 1,
+      "alias": "Hamburg", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 24, "imageUrl": "/portraits/hamburg-1.png",
+      "description": "He is huge, runs on all fours and laughs at everything, even his own captain. He carries Foxy on his back everywhere and hides iron in his gloves when he plays ball.",
+      "translations": {
+        "pt": {
+          "alias": "Hamburg", "epithet": "",
+          "description": "É enorme, corre de quatro e ri de tudo, até do próprio capitão. Leva Foxy nas costas para todo lado e esconde ferro nas luvas quando joga bola."
+        }
+      }
+    },
+    {
+      "id": 4, "characterId": 95, "arcId": 1,
+      "alias": "Tonjit", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/tonjit-1.png",
+      "description": "A nomad from Long Ring Long Land, small and in no hurry. Ten years alone in the air didn't make him bitter. The first thing he does back on the ground is offer milk to his guests, without noticing that it has been turning into cheese for ten years.",
+      "translations": {
+        "pt": {
+          "alias": "Tonjit", "epithet": "",
+          "description": "Um nômade de Long Ring Long Land, pequeno e sem pressa. Dez anos sozinho no ar não o deixaram amargo. A primeira coisa que faz ao voltar ao chão é oferecer leite às visitas, sem perceber que ele está virando queijo há dez anos."
+        }
+      }
+    },
+    {
+      "id": 5, "characterId": 96, "arcId": 1,
+      "alias": "Aokiji", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "/portraits/kuzan-1.png",
+      "description": "One of the three admirals of the Marines, and the one least interested in working. He crosses the ocean by bicycle, freezing the water under the wheels. He is ice, and he has known Robin since she was a child. He came to see what kind of people she is traveling with.",
+      "translations": {
+        "pt": {
+          "alias": "Aokiji", "epithet": "",
+          "description": "Um dos três almirantes da Marinha e o que menos gosta de trabalhar. Atravessa o oceano de bicicleta, congelando a água debaixo das rodas. Ele é o próprio gelo e conhece Robin desde que ela era criança. Veio ver com que tipo de gente ela anda agora."
+        }
+      }
+    },
+    {
+      "id": 6, "characterId": 1, "arcId": 1,
+      "alias": "Luffy", "epithet": "Straw Hat", "bounty": 100000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/luffy-9.png",
+      "description": "He bets his friends without thinking twice, and he fights for each of them as if he had thought of nothing else. Against the admiral, for the first time, being stubborn is no use. He asks the others not to step in, even if he loses.",
+      "translations": {
+        "pt": {
+          "alias": "Luffy", "epithet": "Chapéu de Palha",
+          "description": "Aposta os amigos sem pensar duas vezes e luta por cada um como se não tivesse pensado em outra coisa. Contra o almirante, pela primeira vez, teimosia não serve para nada. Pede aos outros que não se metam, mesmo que ele perca."
+        }
+      }
+    },
+    {
+      "id": 7, "characterId": 4, "arcId": 1,
+      "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": 60000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/zoro-8.png",
+      "description": "He plays without his swords, because those are the rules, and wins anyway. When Chopper cries, he is hard on him, and that is exactly what Chopper needed to hear.",
+      "translations": {
+        "pt": {
+          "alias": "Roronoa Zoro", "epithet": "Caçador de Piratas",
+          "description": "Joga sem as espadas, porque é a regra, e ganha mesmo assim. Quando Chopper chora, é duro com ele, e era exatamente o que Chopper precisava ouvir."
+        }
+      }
+    },
+    {
+      "id": 8, "characterId": 10, "arcId": 1,
+      "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/nami-10.png",
+      "description": "She knows the sea well enough to win a race in a barrel. She is also the only one who asks what happens if they lose, and no one wants to answer her.",
+      "translations": {
+        "pt": {
+          "alias": "Nami", "epithet": "",
+          "description": "Conhece o mar o bastante para ganhar uma corrida dentro de um barril. É também a única que pergunta o que acontece se perderem, e ninguém quer responder."
+        }
+      }
+    },
+    {
+      "id": 9, "characterId": 17, "arcId": 1,
+      "alias": "Usopp", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/usopp-7.png",
+      "description": "In the race he uses a shell from the sky to make the boat leap. In the duel he is Luffy's coach, throws the wig that changes everything and shouts until he has no voice.",
+      "translations": {
+        "pt": {
+          "alias": "Usopp", "epithet": "",
+          "description": "Na corrida, usa uma concha do céu para fazer o barco saltar. No duelo, é o treinador de Luffy, lhe entrega a peruca que muda tudo e grita até ficar sem voz."
+        }
+      }
+    },
+    {
+      "id": 10, "characterId": 22, "arcId": 1,
+      "alias": "Sanji", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/sanji-7.png",
+      "description": "He agrees to be the ball and regrets it at once. He and Zoro insult each other during the whole match. Neither of them will ever admit how well that last play went.",
+      "translations": {
+        "pt": {
+          "alias": "Sanji", "epithet": "",
+          "description": "Aceita ser a bola e se arrepende na mesma hora. Ele e Zoro se xingam a partida inteira. Nenhum dos dois vai admitir, nunca, como aquela última jogada deu certo."
+        }
+      }
+    },
+    {
+      "id": 11, "characterId": 60, "arcId": 1,
+      "alias": "Tony Tony Chopper", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/chopper-5.png",
+      "description": "For a few hours he belongs to another crew, sitting on a throne with a mask over his nose. He holds back his tears because Zoro asked him to. When it's over, he is the one who treats Shelly's leg.",
+      "translations": {
+        "pt": {
+          "alias": "Tony Tony Chopper", "epithet": "",
+          "description": "Por algumas horas, pertence a outra tripulação, sentado num trono, com uma máscara no focinho. Segura o choro porque Zoro pediu. Quando tudo acaba, é ele quem cuida da perna de Shelly."
+        }
+      }
+    },
+    {
+      "id": 12, "characterId": 55, "arcId": 1,
+      "alias": "Nico Robin", "epithet": "", "bounty": 79000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/miss-all-sunday-5.png",
+      "description": "She had almost started to laugh with them. Then she sees the admiral, and she is eight years old again. He says in front of everyone what she has never dared to tell them.",
+      "translations": {
+        "pt": {
+          "alias": "Nico Robin", "epithet": "",
+          "description": "Já quase começava a rir com eles. Então vê o almirante e volta a ter oito anos. Ele diz na frente de todos o que ela nunca teve coragem de contar."
+        }
+      }
+    },
+    {
+      "id": 13, "characterId": 97, "arcId": 2,
+      "alias": "Iceburg", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 25, "imageUrl": "/portraits/iceburg-1.png",
+      "description": "The mayor of Water 7 and the owner of its seven docks, which he brought together under a single company. He goes around with a mouse in his pocket and cancels appointments when he doesn't feel like going. Behind that ease there is a secret that he promised to keep until he dies.",
+      "translations": {
+        "pt": {
+          "alias": "Iceburg", "epithet": "",
+          "description": "O prefeito de Water 7 e dono dos sete diques, que ele juntou numa empresa só. Anda com um rato no bolso e desmarca compromissos quando não está com vontade. Por trás dessa calma há um segredo que ele prometeu guardar até morrer."
+        }
+      }
+    },
+    {
+      "id": 14, "characterId": 98, "arcId": 2,
+      "alias": "Paulie", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 25, "imageUrl": "/portraits/paulie-1.png",
+      "description": "A foreman at Dock 1, who fights with ropes, loses everything on bets and covers his eyes when he sees a short skirt. He would give his life for Iceburg. What he finds out that night hurts more than the wounds.",
+      "translations": {
+        "pt": {
+          "alias": "Paulie", "epithet": "",
+          "description": "Mestre do dique 1, luta com cordas, perde tudo em apostas e tapa os olhos quando vê uma saia curta. Daria a vida por Iceburg. O que descobre naquela noite dói mais do que os ferimentos."
+        }
+      }
+    },
+    {
+      "id": 15, "characterId": 99, "arcId": 2,
+      "alias": "Franky", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 26, "imageUrl": "/portraits/franky-1.png",
+      "description": "The boss of a gang that breaks up ships and hunts pirates. He wears swimming trunks in any weather, runs on cola and cries at any sad song. Half of his body is iron, and he put it together himself. He hates the train that the whole city loves.",
+      "translations": {
+        "pt": {
+          "alias": "Franky", "epithet": "",
+          "description": "Chefe de um bando que desmancha navios e caça piratas. Usa sunga em qualquer tempo, é movido a refrigerante e chora com qualquer música triste. Metade do corpo dele é de ferro, e foi ele mesmo quem montou. Odeia o trem que a cidade inteira ama."
+        }
+      }
+    },
+    {
+      "id": 16, "characterId": 100, "arcId": 2,
+      "alias": "Kokoro", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/kokoro-1.png",
+      "description": "The keeper of the little station in the middle of the sea, almost always with a bottle in her hand and a loud laugh. She worked with Tom and drove the first train. She knows everyone's story and tells it only when it's needed.",
+      "translations": {
+        "pt": {
+          "alias": "Kokoro", "epithet": "",
+          "description": "Cuida da pequena estação no meio do mar, quase sempre com uma garrafa na mão e uma gargalhada solta. Trabalhou com Tom e dirigiu o primeiro trem. Conhece a história de todos e só conta quando é preciso."
+        }
+      }
+    },
+    {
+      "id": 17, "characterId": 101, "arcId": 2,
+      "alias": "Tom", "epithet": "", "bounty": null, "status": "Deceased",
+      "factionId": 5, "imageUrl": "/portraits/tom-1.png",
+      "description": "A big fish-man who solved everything with a laugh and lots of effort. He built the pirate king's ship and the train that saved the city. He taught two boys that whoever makes a ship has to be proud of it, good or bad. They took him away for that pride.",
+      "translations": {
+        "pt": {
+          "alias": "Tom", "epithet": "",
+          "description": "Um homem-peixe enorme, que resolvia tudo com uma risada e muito esforço. Fez o navio do rei dos piratas e o trem que salvou a cidade. Ensinou a dois garotos que quem faz um navio tem de se orgulhar dele, seja bom ou ruim. Foi por esse orgulho que o levaram."
+        }
+      }
+    },
+    {
+      "id": 18, "characterId": 102, "arcId": 2,
+      "alias": "Rob Lucci", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 27, "imageUrl": "/portraits/lucci-1.png",
+      "description": "The best shipwright at Dock 1, who never speaks: the pigeon on his shoulder talks for him. In truth he has a voice, a mission and no regrets at all. He is the strongest agent CP9 has ever had, and with his Devil Fruit he becomes a leopard.",
+      "translations": {
+        "pt": {
+          "alias": "Rob Lucci", "epithet": "",
+          "description": "O melhor carpinteiro do dique 1, que nunca fala: quem fala por ele é o pombo no ombro. Na verdade, tem voz, uma missão e nenhum remorso. É o agente mais forte que a CP9 já teve e, com a sua Fruta do Diabo, vira um leopardo."
+        }
+      }
+    },
+    {
+      "id": 19, "characterId": 103, "arcId": 2,
+      "alias": "Kaku", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 27, "imageUrl": "/portraits/kaku-1.png",
+      "description": "A young shipwright who talks like an old man and jumps from roof to roof above the whole city. He was the one who examined the Merry, and on that he didn't lie. On everything else, he had been lying for five years.",
+      "translations": {
+        "pt": {
+          "alias": "Kaku", "epithet": "",
+          "description": "Um carpinteiro jovem que fala como um velho e salta de telhado em telhado por cima da cidade. Foi ele quem examinou o Merry, e nisso não mentiu. Em todo o resto, mentia havia cinco anos."
+        }
+      }
+    },
+    {
+      "id": 20, "characterId": 104, "arcId": 2,
+      "alias": "Kalifa", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 27, "imageUrl": "/portraits/kalifa-1.png",
+      "description": "Iceburg's secretary, efficient to the point of being frightening. She knows his schedule, his habits and, after five years, almost everything about him. The mission needed someone very close to the mayor, and it was her.",
+      "translations": {
+        "pt": {
+          "alias": "Kalifa", "epithet": "",
+          "description": "A secretária de Iceburg, eficiente a ponto de assustar. Conhece a agenda dele, os hábitos e, depois de cinco anos, quase tudo a seu respeito. A missão precisava de alguém bem perto do prefeito, e era ela."
+        }
+      }
+    },
+    {
+      "id": 21, "characterId": 105, "arcId": 2,
+      "alias": "Blueno", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 27, "imageUrl": "/portraits/blueno-1.png",
+      "description": "He runs a quiet bar in the back streets and listens to what the customers say. His Devil Fruit opens doors in anything: a wall, a person, the air itself. No lock in the city was ever a problem for him.",
+      "translations": {
+        "pt": {
+          "alias": "Blueno", "epithet": "",
+          "description": "Tem um bar tranquilo nas ruas de trás e escuta o que os fregueses dizem. A Fruta do Diabo dele abre portas em qualquer coisa: numa parede, numa pessoa, no próprio ar. Nenhuma tranca da cidade jamais foi problema para ele."
+        }
+      }
+    },
+    {
+      "id": 22, "characterId": 106, "arcId": 2,
+      "alias": "Spandam", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 27, "imageUrl": "/portraits/spandam-1.png",
+      "description": "The man in charge of CP9, who got there through his father and through lies. He is weak, clumsy and cruel, and he wants the plans of Pluton to feel important. The leather mask holds together a face that Franky broke.",
+      "translations": {
+        "pt": {
+          "alias": "Spandam", "epithet": "",
+          "description": "O homem que comanda a CP9 e chegou lá pelo pai e pela mentira. É fraco, desajeitado e cruel, e quer as plantas de Pluton para se sentir importante. A máscara de couro segura um rosto que Franky quebrou."
+        }
+      }
+    },
+    {
+      "id": 23, "characterId": 1, "arcId": 2,
+      "alias": "Luffy", "epithet": "Straw Hat", "bounty": 100000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/luffy-10.png",
+      "description": "In a single day he loses his ship, a friend and Robin. He cries only once, where nobody can see him. He doesn't understand politics or ancient weapons. He understands that Robin left without saying why, and that this isn't enough.",
+      "translations": {
+        "pt": {
+          "alias": "Luffy", "epithet": "Chapéu de Palha",
+          "description": "Num único dia, perde o navio, um amigo e Robin. Chora uma vez só, onde ninguém vê. Não entende de política nem de armas antigas. Entende que Robin foi embora sem dizer por quê, e que isso não basta."
+        }
+      }
+    },
+    {
+      "id": 24, "characterId": 4, "arcId": 2,
+      "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": 60000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/zoro-9.png",
+      "description": "When everyone wants to run after Usopp, he is the one who stops them. A crew can't go on if its captain can't be trusted, he thinks, and someone has to say it out loud. Afterwards he gets stuck upside down in a chimney.",
+      "translations": {
+        "pt": {
+          "alias": "Roronoa Zoro", "epithet": "Caçador de Piratas",
+          "description": "Quando todos querem correr atrás de Usopp, é ele quem segura. Um bando não vai para a frente se não puder confiar no capitão, pensa, e alguém tem de dizer isso em voz alta. Depois, fica entalado de cabeça para baixo numa chaminé."
+        }
+      }
+    },
+    {
+      "id": 25, "characterId": 10, "arcId": 2,
+      "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/nami-11.png",
+      "description": "She begs Luffy and Usopp to stop, and neither of them listens. She is the first to know what Robin really did, and she runs through the storm to tell the others. The bad news made her cry. This one makes her want to fight.",
+      "translations": {
+        "pt": {
+          "alias": "Nami", "epithet": "",
+          "description": "Implora que Luffy e Usopp parem, e nenhum dos dois escuta. É a primeira a saber o que Robin fez de verdade e corre pela tempestade para avisar os outros. A má notícia a fez chorar. Esta lhe dá vontade de lutar."
+        }
+      }
+    },
+    {
+      "id": 26, "characterId": 17, "arcId": 2,
+      "alias": "Usopp", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/usopp-8.png",
+      "description": "He has always been afraid of being the weak one, the one that is left behind. When the ship is condemned, he sees himself in it. He fights his best friend knowing that he will lose. And when Robin needs him, he comes back with a mask, because without it he doesn't have the courage.",
+      "translations": {
+        "pt": {
+          "alias": "Usopp", "epithet": "",
+          "description": "Sempre teve medo de ser o fraco, o que fica para trás. Quando condenam o navio, vê a si mesmo nele. Luta contra o melhor amigo sabendo que vai perder. E, quando Robin precisa, volta de máscara, porque sem ela não tem coragem."
+        }
+      }
+    },
+    {
+      "id": 27, "characterId": 22, "arcId": 2,
+      "alias": "Sanji", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/sanji-8.png",
+      "description": "He sees through Robin's lie and jumps into the canal after her. While the others are still looking for each other, he gets on the train alone, with a cigarette and no plan. He only leaves a letter saying which way he went.",
+      "translations": {
+        "pt": {
+          "alias": "Sanji", "epithet": "",
+          "description": "Percebe a mentira de Robin e pula no canal atrás dela. Enquanto os outros ainda se procuram, sobe sozinho no trem, com um cigarro e nenhum plano. Deixa só uma carta dizendo para onde foi."
+        }
+      }
+    },
+    {
+      "id": 28, "characterId": 60, "arcId": 2,
+      "alias": "Tony Tony Chopper", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/chopper-6.png",
+      "description": "He goes to treat Usopp in secret, and Usopp throws him out. It's one of the hardest days of his life: he can heal wounds, but not a friendship. When it's time to go and get Robin, he doesn't ask if it's dangerous.",
+      "translations": {
+        "pt": {
+          "alias": "Tony Tony Chopper", "epithet": "",
+          "description": "Vai tratar Usopp escondido, e Usopp o manda embora. É um dos dias mais difíceis da vida dele: sabe curar feridas, mas não uma amizade. Na hora de ir buscar Robin, não pergunta se é perigoso."
+        }
+      }
+    },
+    {
+      "id": 29, "characterId": 55, "arcId": 2,
+      "alias": "Nico Robin", "epithet": "", "bounty": 79000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/miss-all-sunday-6.png",
+      "description": "She has spent twenty years betraying people before they could betray her. Now, for the first time, she does the opposite: she lets six people hate her so that they can live. She thinks that they won't come after her.",
+      "translations": {
+        "pt": {
+          "alias": "Nico Robin", "epithet": "",
+          "description": "Passou vinte anos traindo os outros antes que a traíssem. Agora, pela primeira vez, faz o contrário: deixa que seis pessoas a odeiem para que possam viver. Acha que eles não virão atrás dela."
+        }
+      }
+    },
+    {
+      "id": 30, "characterId": 107, "arcId": 3,
+      "alias": "Jabra", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 27, "imageUrl": "/portraits/jabra-1.png",
+      "description": "The wolf of CP9: long hair, bad temper and lies on top of lies. In a fight he will invent a sister, a sickness or a change of heart. He and Lucci have never got along. He tells everyone that he is the stronger of the two.",
+      "translations": {
+        "pt": {
+          "alias": "Jabra", "epithet": "",
+          "description": "O lobo da CP9: cabelo comprido, mau humor e mentira em cima de mentira. No meio da briga, inventa uma irmã, uma doença, um arrependimento. Ele e Lucci nunca se deram bem. Diz a todo mundo que é o mais forte dos dois."
+        }
+      }
+    },
+    {
+      "id": 31, "characterId": 108, "arcId": 3,
+      "alias": "Kumadori", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 27, "imageUrl": "/portraits/kumadori-1.png",
+      "description": "He talks as if he were on a stage, calls on his dead mother and offers to die for any small mistake. Nobody lets him. He controls every hair on his body, and his pink mane can hold a person like a hand.",
+      "translations": {
+        "pt": {
+          "alias": "Kumadori", "epithet": "",
+          "description": "Fala como se estivesse num palco, chama pela mãe morta e se oferece para morrer por qualquer errinho. Ninguém deixa. Controla cada fio de cabelo do corpo, e a juba rosa segura uma pessoa como se fosse uma mão."
+        }
+      }
+    },
+    {
+      "id": 32, "characterId": 109, "arcId": 3,
+      "alias": "Fukurou", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 27, "imageUrl": "/portraits/fukurou-1.png",
+      "description": "Round, silent when he walks and incapable of keeping a secret. He has a zipper on his mouth, and it doesn't help. It's from him that the Straw Hats find out about the keys.",
+      "translations": {
+        "pt": {
+          "alias": "Fukurou", "epithet": "",
+          "description": "Redondo, silencioso ao andar e incapaz de guardar um segredo. Tem um zíper na boca, e não adianta. É por ele que o bando do Chapéu de Palha descobre a história das chaves."
+        }
+      }
+    },
+    {
+      "id": 33, "characterId": 110, "arcId": 3,
+      "alias": "Nico Olvia", "epithet": "", "bounty": null, "status": "Deceased",
+      "factionId": 5, "imageUrl": "/portraits/olvia-1.png",
+      "description": "Robin's mother. She left to look for forbidden history when her daughter was two, and she came back only to warn the island. She pretended not to know the girl, to protect her. She stayed in the library until the end, saving books for someone to read one day.",
+      "translations": {
+        "pt": {
+          "alias": "Nico Olvia", "epithet": "",
+          "description": "A mãe de Robin. Partiu atrás da história proibida quando a filha tinha dois anos e só voltou para avisar a ilha. Fingiu não conhecer a menina, para protegê-la. Ficou na biblioteca até o fim, salvando livros para que alguém os lesse um dia."
+        }
+      }
+    },
+    {
+      "id": 34, "characterId": 111, "arcId": 3,
+      "alias": "Professor Clover", "epithet": "", "bounty": null, "status": "Deceased",
+      "factionId": 5, "imageUrl": "/portraits/clover-1.png",
+      "description": "The head of the scholars of Ohara and the closest thing to a grandfather that Robin had. Before he died, he told the most powerful men in the world what he had discovered about them. He was one word away from the most important part.",
+      "translations": {
+        "pt": {
+          "alias": "Professor Clover", "epithet": "",
+          "description": "O chefe dos estudiosos de Ohara e o mais perto de um avô que Robin teve. Antes de morrer, disse aos homens mais poderosos do mundo o que tinha descoberto sobre eles. Faltou uma palavra para a parte mais importante."
+        }
+      }
+    },
+    {
+      "id": 35, "characterId": 112, "arcId": 3,
+      "alias": "Jaguar D. Saul", "epithet": "", "bounty": null, "status": "Unknown",
+      "factionId": 5, "imageUrl": "/portraits/saul-1.png",
+      "description": "A giant and a vice admiral, who left the Marines because he refused to kill innocent people. He washed up on Robin's beach and taught her to laugh, even when it hurts. He was still laughing when the ice covered him.",
+      "translations": {
+        "pt": {
+          "alias": "Jaguar D. Saul", "epithet": "",
+          "description": "Um gigante e vice-almirante, que largou a Marinha porque se recusou a matar inocentes. Foi parar na praia de Robin e a ensinou a rir, mesmo quando dói. Ainda ria quando o gelo o cobriu."
+        }
+      }
+    },
+    {
+      "id": 36, "characterId": 96, "arcId": 3,
+      "alias": "Aokiji", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "/portraits/kuzan-2.png",
+      "description": "Twenty years ago he took part in the attack on Ohara, and he stopped his own friend, Saul. Then he let a little girl escape, without knowing if he was right. He was the one who gave permission for the ten ships. He wanted to see what she would become.",
+      "translations": {
+        "pt": {
+          "alias": "Aokiji", "epithet": "",
+          "description": "Há vinte anos, participou do ataque a Ohara e deteve o próprio amigo, Saul. Depois deixou uma menina fugir, sem saber se fazia bem. Foi ele quem deu a permissão para os dez navios. Queria ver o que seria feito dela."
+        }
+      }
+    },
+    {
+      "id": 37, "characterId": 106, "arcId": 3,
+      "alias": "Spandam", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 27, "imageUrl": "/portraits/spandam-2.png",
+      "description": "On his own island, surrounded by the strongest killers in the world, he is still afraid. He hits only those who are tied up. He dreams of being a hero and, with a single finger, he becomes the man who destroyed Enies Lobby.",
+      "translations": {
+        "pt": {
+          "alias": "Spandam", "epithet": "",
+          "description": "Na própria ilha, cercado pelos assassinos mais fortes do mundo, continua com medo. Só bate em quem está amarrado. Sonha em ser herói e, com um dedo só, se torna o homem que destruiu Enies Lobby."
+        }
+      }
+    },
+    {
+      "id": 38, "characterId": 102, "arcId": 3,
+      "alias": "Rob Lucci", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 27, "imageUrl": "/portraits/lucci-2.png",
+      "description": "For him, justice is an excuse: what he likes is blood, and the government lets him have it. No one had ever made him go down. He fights Luffy with something close to joy.",
+      "translations": {
+        "pt": {
+          "alias": "Rob Lucci", "epithet": "",
+          "description": "Para ele, a justiça é uma desculpa: gosta é de sangue, e o governo permite. Ninguém jamais o tinha derrubado. Luta contra Luffy com algo parecido com alegria."
+        }
+      }
+    },
+    {
+      "id": 39, "characterId": 103, "arcId": 3,
+      "alias": "Kaku", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 27, "imageUrl": "/portraits/kaku-2.png",
+      "description": "He eats a Devil Fruit hours before the fight and becomes a giraffe. The others laugh, and he defends giraffes with all his heart. He cuts the top off the tower with one kick. When he loses, he does it with a smile.",
+      "translations": {
+        "pt": {
+          "alias": "Kaku", "epithet": "",
+          "description": "Come uma Fruta do Diabo horas antes da luta e vira uma girafa. Os outros riem, e ele defende as girafas de todo o coração. Corta o alto da torre com um chute. Quando perde, perde sorrindo."
+        }
+      }
+    },
+    {
+      "id": 40, "characterId": 104, "arcId": 3,
+      "alias": "Kalifa", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 27, "imageUrl": "/portraits/kalifa-2.png",
+      "description": "The new Devil Fruit gives her soap that takes the strength out of whoever it touches. She turns Sanji into a smooth doll without a hair out of place. She only forgot that Nami studies the weather, and that water washes soap away.",
+      "translations": {
+        "pt": {
+          "alias": "Kalifa", "epithet": "",
+          "description": "A nova Fruta do Diabo lhe dá um sabão que tira a força de quem ela toca. Transforma Sanji num boneco liso e nem se despenteia. Só esqueceu que Nami estuda o clima, e que água tira sabão."
+        }
+      }
+    },
+    {
+      "id": 41, "characterId": 105, "arcId": 3,
+      "alias": "Blueno", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 27, "imageUrl": "/portraits/blueno-2.png",
+      "description": "The calmest of the agents. He goes to meet Luffy because he thinks that it's enough. He is the first to see the new speed, and the first to understand that Lucci will need to be careful.",
+      "translations": {
+        "pt": {
+          "alias": "Blueno", "epithet": "",
+          "description": "O mais calmo dos agentes. Vai receber Luffy porque acha que ele sozinho basta. É o primeiro a ver a nova velocidade e o primeiro a entender que Lucci vai precisar de cuidado."
+        }
+      }
+    },
+    {
+      "id": 42, "characterId": 99, "arcId": 3,
+      "alias": "Franky", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 26, "imageUrl": "/portraits/franky-2.png",
+      "description": "For years he kept the plans that killed Tom. When he sees what the Straw Hats do for Robin, he decides that the world doesn't need that weapon, and that he doesn't need to go on running. From then on, he fights beside them as if he had always been there.",
+      "translations": {
+        "pt": {
+          "alias": "Franky", "epithet": "",
+          "description": "Guardou por anos as plantas que mataram Tom. Quando vê o que o bando do Chapéu de Palha faz por Robin, decide que o mundo não precisa daquela arma, e que ele não precisa mais fugir. Dali em diante, luta ao lado deles como se sempre tivesse estado ali."
+        }
+      }
+    },
+    {
+      "id": 43, "characterId": 97, "arcId": 3,
+      "alias": "Iceburg", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 25, "imageUrl": "/portraits/iceburg-2.png",
+      "description": "He couldn't go to the island, wounded as he was. But in the middle of the night he found a little ship among the wrecks and heard it ask for one more chance to sail. He repaired what could be repaired. Then he followed it.",
+      "translations": {
+        "pt": {
+          "alias": "Iceburg", "epithet": "",
+          "description": "Ferido como estava, não pôde ir à ilha. Mas, no meio da noite, achou um pequeno navio entre os destroços e o ouviu pedir para navegar só mais uma vez. Consertou o que tinha conserto. Depois, foi atrás dele."
+        }
+      }
+    },
+    {
+      "id": 44, "characterId": 98, "arcId": 3,
+      "alias": "Paulie", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 25, "imageUrl": "/portraits/paulie-2.png",
+      "description": "He goes to Enies Lobby with one question for his old friends and gets the answer on the end of a fist. So he holds the gate, frees whoever he can with his ropes and sends them a message: they're fired.",
+      "translations": {
+        "pt": {
+          "alias": "Paulie", "epithet": "",
+          "description": "Vai a Enies Lobby com uma pergunta para os velhos amigos e recebe a resposta aos socos. Então segura o portão, solta com as cordas todos os que consegue e manda um recado a eles: estão demitidos."
+        }
+      }
+    },
+    {
+      "id": 45, "characterId": 100, "arcId": 3,
+      "alias": "Kokoro", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/kokoro-2.png",
+      "description": "She drives a train with no brakes, laughing, with her granddaughter on board. When the tunnel under the sea floods and everyone is about to drown, she reveals a fish tail. Sanji never quite gets over finding out that she is a mermaid.",
+      "translations": {
+        "pt": {
+          "alias": "Kokoro", "epithet": "",
+          "description": "Dirige às gargalhadas um trem sem freio, com a neta a bordo. Quando o túnel debaixo do mar se enche de água e todos estão para se afogar, revela uma cauda de peixe. Sanji nunca se recupera de todo ao descobrir que ela é uma sereia."
+        }
+      }
+    },
+    {
+      "id": 46, "characterId": 1, "arcId": 3,
+      "alias": "Luffy", "epithet": "Straw Hat", "bounty": 100000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/luffy-11.png",
+      "description": "He doesn't want to destroy the government or change the world. He wants his friend back. If the whole world is in the way, he will go through it. When everything ends he can't move a finger, and he is smiling.",
+      "translations": {
+        "pt": {
+          "alias": "Luffy", "epithet": "Chapéu de Palha",
+          "description": "Não quer destruir o governo nem mudar o mundo. Quer a amiga de volta. Se o mundo inteiro estiver na frente, passa por cima. Quando tudo acaba, não consegue mexer um dedo, e está sorrindo."
+        }
+      }
+    },
+    {
+      "id": 47, "characterId": 4, "arcId": 3,
+      "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": 60000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/zoro-10.png",
+      "description": "He spends part of the battle handcuffed to Usopp, and he uses him as a sword. Then he finds an opponent worthy of him and shows something that he can't explain himself: a demon with nine blades.",
+      "translations": {
+        "pt": {
+          "alias": "Roronoa Zoro", "epithet": "Caçador de Piratas",
+          "description": "Passa parte da batalha algemado a Usopp e o usa como espada. Depois encontra um adversário à altura e mostra algo que nem ele sabe explicar: um demônio de nove lâminas."
+        }
+      }
+    },
+    {
+      "id": 48, "characterId": 10, "arcId": 3,
+      "alias": "Nami", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/nami-12.png",
+      "description": "She steals a key from Kumadori without him noticing and beats Kalifa with the weapon that Usopp improved. She is the one who finds the way out: a storm, a current, a gap of a few meters between two warships.",
+      "translations": {
+        "pt": {
+          "alias": "Nami", "epithet": "",
+          "description": "Rouba uma chave de Kumadori sem que ele perceba e vence Kalifa com a arma que Usopp melhorou. É ela quem acha a saída: uma tempestade, uma corrente, um vão de poucos metros entre dois navios de guerra."
+        }
+      }
+    },
+    {
+      "id": 49, "characterId": 17, "arcId": 3,
+      "alias": "Sogeking", "epithet": "King of Snipers", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "/portraits/usopp-9.png",
+      "description": "He says that he comes from Sniper Island, that he is the king of the snipers and that he is a friend of Usopp's. Only Luffy and Chopper believe it. With the mask on, he burns a flag that no one in the world would dare to touch. Without it, he does something even harder.",
+      "translations": {
+        "pt": {
+          "alias": "Sogeking", "epithet": "Rei dos Atiradores (King of Snipers)",
+          "description": "Diz que vem da Ilha dos Atiradores, que é o rei dos atiradores e que é amigo de Usopp. Só Luffy e Chopper acreditam. De máscara, queima uma bandeira em que ninguém no mundo ousaria tocar. Sem ela, faz algo ainda mais difícil."
+        }
+      }
+    },
+    {
+      "id": 50, "characterId": 22, "arcId": 3,
+      "alias": "Sanji", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/sanji-9.png",
+      "description": "He would rather lose than kick a woman, and he does lose. Then he saves Usopp, beats Jabra with his leg on fire and disappears. No one knows where he is until the giant gates close by themselves, and the sea throws the warships into confusion. It was him.",
+      "translations": {
+        "pt": {
+          "alias": "Sanji", "epithet": "",
+          "description": "Prefere perder a chutar uma mulher, e perde mesmo. Depois salva Usopp, vence Jabra com a perna em chamas e some. Ninguém sabe onde ele está até que o portão gigante se fecha sozinho, e o mar embaralha os navios de guerra. Foi ele."
+        }
+      }
+    },
+    {
+      "id": 51, "characterId": 60, "arcId": 3,
+      "alias": "Tony Tony Chopper", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/chopper-7.png",
+      "description": "The third pill is forbidden, because it turns him into something that doesn't know friend from enemy. He takes it anyway. When he wakes up, he can't move, and he doesn't remember having won.",
+      "translations": {
+        "pt": {
+          "alias": "Tony Tony Chopper", "epithet": "",
+          "description": "A terceira pílula é proibida, porque o transforma em algo que não distingue amigo de inimigo. Ele toma assim mesmo. Quando acorda, não consegue se mexer e não se lembra de ter vencido."
+        }
+      }
+    },
+    {
+      "id": 52, "characterId": 55, "arcId": 3,
+      "alias": "Nico Robin", "epithet": "", "bounty": 79000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/miss-all-sunday-7.png",
+      "description": "Since she was eight, the world has told her that the simple fact of being alive is a crime. She came to this island to die. She leaves it with people who burned a flag for her, and with a debt that nobody is going to collect.",
+      "translations": {
+        "pt": {
+          "alias": "Nico Robin", "epithet": "",
+          "description": "Desde os oito anos, o mundo lhe diz que o simples fato de estar viva é um crime. Veio a esta ilha para morrer. Sai dela com gente que queimou uma bandeira por sua causa e com uma dívida que ninguém vai cobrar."
+        }
+      }
+    },
+    {
+      "id": 53, "characterId": 113, "arcId": 4,
+      "alias": "Garp", "epithet": "The Fist", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "/portraits/garp-1.png",
+      "description": "A legend of the Marines, who chased Roger for years. He is also Luffy's grandfather, he falls asleep in the middle of a conversation and he believes that love is shown with the fist. He raised the boy to be a Marine. It didn't work.",
+      "translations": {
+        "pt": {
+          "alias": "Garp", "epithet": "O Punho",
+          "description": "Uma lenda da Marinha, que perseguiu Roger durante anos. É também o avô de Luffy, dorme no meio da conversa e acha que amor se mostra com o punho. Criou o menino para ser da Marinha. Não deu certo."
+        }
+      }
+    },
+    {
+      "id": 54, "characterId": 2, "arcId": 4,
+      "alias": "Koby", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "/portraits/koby-2.png",
+      "description": "The boy who was afraid of everything trained with Garp and now moves so fast that it's hard to see him. He still loses to Luffy. He is embarrassed by his own dream, but he says it out loud: he is going to be an admiral.",
+      "translations": {
+        "pt": {
+          "alias": "Koby", "epithet": "",
+          "description": "O garoto que tinha medo de tudo treinou com Garp e agora se move tão rápido que mal dá para vê-lo. Ainda perde para Luffy. Tem vergonha do próprio sonho, mas o diz em voz alta: vai ser almirante."
+        }
+      }
+    },
+    {
+      "id": 55, "characterId": 5, "arcId": 4,
+      "alias": "Helmeppo", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "/portraits/helmeppo-2.png",
+      "description": "His father's spoiled son now has calluses on his hands, two curved blades and a friend. He trains beside Koby every day. He complains a lot, but he hasn't given up.",
+      "translations": {
+        "pt": {
+          "alias": "Helmeppo", "epithet": "",
+          "description": "O filhinho de papai agora tem calos nas mãos, duas lâminas curvas e um amigo. Treina ao lado de Koby todos os dias. Reclama muito, mas não desistiu."
+        }
+      }
+    },
+    {
+      "id": 56, "characterId": 96, "arcId": 4,
+      "alias": "Aokiji", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "/portraits/kuzan-3.png",
+      "description": "He came with Garp because he didn't want to pedal. He should have arrested everyone, and he sits down to talk with Robin instead. Saul was his friend. He wanted to know if letting that girl live had been a mistake.",
+      "translations": {
+        "pt": {
+          "alias": "Aokiji", "epithet": "",
+          "description": "Veio com Garp porque não queria pedalar. Devia prender todo mundo e, em vez disso, senta-se para conversar com Robin. Saul era amigo dele. Queria saber se deixar aquela menina viver tinha sido um erro."
+        }
+      }
+    },
+    {
+      "id": 57, "characterId": 99, "arcId": 4,
+      "alias": "Franky", "epithet": "Cyborg", "bounty": 44000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/franky-3.png",
+      "description": "The shipwright of the Straw Hats. He put into the new ship everything that he had learned from Tom, plus a few cannons and a refrigerator with a lock. He promised to go with it to the end of the sea, to see with his own eyes if it holds.",
+      "translations": {
+        "pt": {
+          "alias": "Franky", "epithet": "Ciborgue",
+          "description": "O carpinteiro do bando do Chapéu de Palha. Pôs no navio novo tudo o que aprendeu com Tom, mais uns canhões e uma geladeira com tranca. Prometeu ir com ele até o fim do mar, para ver com os próprios olhos se aguenta."
+        }
+      }
+    },
+    {
+      "id": 58, "characterId": 97, "arcId": 4,
+      "alias": "Iceburg", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 25, "imageUrl": "/portraits/iceburg-3.png",
+      "description": "He helps to build the ship and gives it its name. He says goodbye to Franky as brothers do, without saying much. Now he has a new plan: if the city is sinking, he'll turn the whole of Water 7 into a ship.",
+      "translations": {
+        "pt": {
+          "alias": "Iceburg", "epithet": "",
+          "description": "Ajuda a construir o navio e lhe dá o nome. Despede-se de Franky como fazem os irmãos, sem falar muito. Agora tem um plano novo: se a cidade está afundando, vai transformar Water 7 inteira num navio."
+        }
+      }
+    },
+    {
+      "id": 59, "characterId": 98, "arcId": 4,
+      "alias": "Paulie", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 25, "imageUrl": "/portraits/paulie-3.png",
+      "description": "He lost three friends who were never his friends, and there's a city to rebuild. He works from morning to night. When Franky needs hands for the ship, he puts down everything and goes.",
+      "translations": {
+        "pt": {
+          "alias": "Paulie", "epithet": "",
+          "description": "Perdeu três amigos que nunca foram seus amigos, e há uma cidade para reconstruir. Trabalha de manhã à noite. Quando Franky precisa de braços para o navio, larga tudo e vai."
+        }
+      }
+    },
+    {
+      "id": 60, "characterId": 1, "arcId": 4,
+      "alias": "Luffy", "epithet": "Straw Hat", "bounty": 300000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/luffy-12.png",
+      "description": "He sleeps and eats at the same time for two days. He has a new price, a new ship and a grandfather who throws cannonballs by hand. He knows exactly what he is missing: he won't leave until Usopp says it.",
+      "translations": {
+        "pt": {
+          "alias": "Luffy", "epithet": "Chapéu de Palha",
+          "description": "Dorme e come ao mesmo tempo por dois dias. Tem um preço novo, um navio novo e um avô que atira balas de canhão com a mão. Sabe muito bem o que falta: espera que Usopp diga."
+        }
+      }
+    },
+    {
+      "id": 61, "characterId": 4, "arcId": 4,
+      "alias": "Roronoa Zoro", "epithet": "Pirate Hunter", "bounty": 120000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/zoro-11.png",
+      "description": "He lost a sword on the bridge and doesn't talk about it. He threatens to leave the crew if Usopp comes back without apologizing. It isn't anger. He knows how much a captain's word weighs.",
+      "translations": {
+        "pt": {
+          "alias": "Roronoa Zoro", "epithet": "Caçador de Piratas",
+          "description": "Perdeu uma espada na ponte e não toca no assunto. Ameaça sair do bando se Usopp voltar sem pedir desculpa. Não é raiva. Sabe quanto pesa a palavra de um capitão."
+        }
+      }
+    },
+    {
+      "id": 62, "characterId": 10, "arcId": 4,
+      "alias": "Nami", "epithet": "Cat Burglar", "bounty": 16000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/nami-13.png",
+      "description": "She lets a photographer take her picture, sure that it's for a magazine. It's for the poster. She cries over the money that turned into a ship, and then she sees the ship.",
+      "translations": {
+        "pt": {
+          "alias": "Nami", "epithet": "Gata Ladra (Cat Burglar)",
+          "description": "Deixa um fotógrafo tirar fotos dela, certa de que são para uma revista. São para o cartaz. Chora pelo dinheiro que virou navio, e aí vê o navio."
+        }
+      }
+    },
+    {
+      "id": 63, "characterId": 17, "arcId": 4,
+      "alias": "Usopp", "epithet": "Sogeking", "bounty": 30000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/usopp-10.png",
+      "description": "It was easier to face the World Government than to say that he was wrong. When he finally says it, he discovers that they had been waiting for him the whole time. The reward is for the man in the mask, and he goes on swearing that it's someone else.",
+      "translations": {
+        "pt": {
+          "alias": "Usopp", "epithet": "Sogeking",
+          "description": "Foi mais fácil enfrentar o Governo Mundial do que dizer que errou. Quando enfim diz, descobre que estavam à espera dele o tempo todo. A recompensa é pelo homem da máscara, e ele continua jurando que é outra pessoa."
+        }
+      }
+    },
+    {
+      "id": 64, "characterId": 22, "arcId": 4,
+      "alias": "Sanji", "epithet": "Black Leg", "bounty": 77000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/sanji-10.png",
+      "description": "He waited years for his first poster. When it arrives, there is a horrible drawing in place of his face. He is worth seventy-seven million, and nobody will ever recognize him. He doesn't know whether that's luck.",
+      "translations": {
+        "pt": {
+          "alias": "Sanji", "epithet": "Perna Preta (Black Leg)",
+          "description": "Esperou anos pelo primeiro cartaz. Quando ele chega, há um desenho horrível no lugar do rosto. Vale setenta e sete milhões, e ninguém vai reconhecê-lo nunca. Não sabe se isso é sorte."
+        }
+      }
+    },
+    {
+      "id": 65, "characterId": 60, "arcId": 4,
+      "alias": "Tony Tony Chopper", "epithet": "Cotton Candy Lover", "bounty": 50, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/chopper-8.png",
+      "description": "He turned into a monster and knocked down half a tower. The government put him down as the crew's pet and offers fifty berries for him. He is the only one who gets angry because it's too little.",
+      "translations": {
+        "pt": {
+          "alias": "Tony Tony Chopper", "epithet": "Amante de Algodão-Doce (Cotton Candy Lover)",
+          "description": "Virou um monstro e derrubou meia torre. O governo o registrou como o bichinho de estimação do bando e oferece cinquenta berries por ele. É o único que fica bravo porque é pouco."
+        }
+      }
+    },
+    {
+      "id": 66, "characterId": 55, "arcId": 4,
+      "alias": "Nico Robin", "epithet": "Devil Child", "bounty": 80000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "/portraits/miss-all-sunday-8.png",
+      "description": "She laughs out loud, and the others pretend not to notice how new that is. The government still calls her a demon. For the first time in twenty years, she sleeps without checking where the door is.",
+      "translations": {
+        "pt": {
+          "alias": "Nico Robin", "epithet": "Criança Demônio (Devil Child)",
+          "description": "Ri alto, e os outros fingem não notar como isso é novo. O governo continua a chamá-la de demônio. Pela primeira vez em vinte anos, dorme sem conferir onde fica a porta."
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 1, "arcIslandId": 1, "order": 1, "type": "Lore",
+      "title": "Ten Years on Stilts",
+      "description": "Luffy knocks down two bamboo poles that seem to have no end, and an old man falls from the top. His name is Tonjit. He wanted to walk on the tallest stilts in the world, and then he was too scared to come down. That was ten years ago. His people left for the next island, and he missed them. Only his mare, Shelly, stayed to wait for him. They have just met again when someone shoots her in the leg.",
+      "translations": {
+        "pt": {
+          "title": "Dez Anos nas Pernas de Pau",
+          "description": "Luffy derruba dois bambus que parecem não ter fim, e um velho despenca lá de cima. Ele se chama Tonjit. Queria andar nas pernas de pau mais altas do mundo e depois teve medo de descer. Isso faz dez anos. O povo dele partiu para a ilhota seguinte, e ele ficou para trás. Só a égua, Shelly, continuou à espera. Os dois acabam de se reencontrar quando alguém atira na perna dela."
+        }
+      }
+    },
+    {
+      "id": 2, "arcIslandId": 1, "order": 2, "type": "Lore",
+      "title": "A Game with Friends as the Prize",
+      "description": "The shot came from Foxy, a pirate who doesn't steal gold. He steals crews. He plays the Davy Back Fight, a game of three rounds in which the winner of each one takes a sailor from the loser, or his flag. Nami begs Luffy not to accept. Luffy is looking at the wounded mare. Two pistols go off, and there is no way back.",
+      "translations": {
+        "pt": {
+          "title": "Um Jogo que Vale Amigos",
+          "description": "O tiro foi de Foxy, um pirata que não rouba ouro. Rouba tripulações. Ele joga o Davy Back Fight, uma disputa de três rodadas em que o vencedor de cada uma leva um marinheiro do outro, ou a bandeira dele. Nami implora que Luffy não aceite. Luffy está olhando para a égua ferida. Duas pistolas disparam, e já não há como voltar atrás."
+        }
+      }
+    },
+    {
+      "id": 3, "arcIslandId": 1, "order": 3, "type": "Combat",
+      "title": "Around the Island in a Barrel",
+      "description": "The first round is a race around the island in boats made of barrels. Nami reads the currents, Usopp makes the boat jump, Robin holds back the others, and they are winning. A few meters from the end, Foxy points his fingers at them. For thirty seconds, everything his beam touches moves as slowly as a snail. They lose, and he chooses Chopper. The little reindeer cries. Zoro tells him to stop: he went to sea because he wanted to, and a man keeps his word.",
+      "translations": {
+        "pt": {
+          "title": "A Volta à Ilha num Barril",
+          "description": "A primeira rodada é uma corrida em volta da ilha, em barcos feitos de barril. Nami lê as correntes, Usopp faz o barco saltar, Robin segura os outros, e eles estão ganhando. A poucos metros do fim, Foxy aponta os dedos para eles. Por trinta segundos, tudo o que o raio dele toca anda na velocidade de uma lesma. Eles perdem, e Foxy escolhe Chopper. A pequena rena chora. Zoro manda que pare: ele foi para o mar porque quis, e homem mantém a palavra."
+        }
+      }
+    },
+    {
+      "id": 4, "arcIslandId": 1, "order": 4, "type": "Combat",
+      "title": "The Ball Is a Head",
+      "description": "In the second round, the ball is one of the players, and you score by putting him through the other side's ring. Three giants with hidden weapons play for Foxy, and the referee looks the other way. For the Straw Hats there are only two left, Zoro and Sanji, who can't stop arguing. They argue until almost all hope is lost. Then, for a few seconds, they work together, and it's enough. Chopper comes home.",
+      "translations": {
+        "pt": {
+          "title": "A Bola É uma Cabeça",
+          "description": "Na segunda rodada, a bola é um dos jogadores, e marca ponto quem o passa pelo aro do outro time. Três gigantes com armas escondidas jogam por Foxy, e o juiz olha para o lado. Do bando do Chapéu de Palha só sobraram dois, Zoro e Sanji, que não param de discutir. Discutem até quase não haver mais esperança. Então, por alguns segundos, trabalham juntos, e é o bastante. Chopper volta para casa."
+        }
+      }
+    },
+    {
+      "id": 5, "arcIslandId": 1, "order": 5, "type": "Combat",
+      "title": "Thirty Seconds",
+      "description": "The last round is a duel, on Foxy's own ship, full of traps. Luffy shows up with boxing gloves and a huge afro, because Usopp says that it makes him stronger. He is slowed down, burned and beaten again and again, and he always gets up. In the end he finds a piece of mirror. The beam comes back, and for thirty seconds it is Foxy who can't move. It is his first defeat in nine hundred and twenty games. Luffy could choose any sailor he likes. He only takes the flag, and paints a worse one for them.",
+      "translations": {
+        "pt": {
+          "title": "Trinta Segundos",
+          "description": "A última rodada é um duelo, no navio do próprio Foxy, cheio de armadilhas. Luffy aparece de luvas de boxe e com um enorme cabelo black power, porque Usopp diz que assim ele fica mais forte. É desacelerado, queimado e espancado várias vezes, e sempre se levanta. No fim, encontra um pedaço de espelho. O raio volta, e por trinta segundos é Foxy quem não consegue se mexer. É a primeira derrota dele em novecentos e vinte jogos. Luffy poderia escolher qualquer marinheiro. Leva só a bandeira e pinta outra, pior, para eles."
+        }
+      }
+    },
+    {
+      "id": 6, "arcIslandId": 1, "order": 6, "type": "Lore",
+      "title": "The Man Who Sleeps Standing Up",
+      "description": "A very tall man is asleep on his feet beside Tonjit's hut. When she sees him, Robin falls to the ground. He is Aokiji, one of the three admirals of the Marines, and he says that he is only out for a walk. He listens to the old man's story, touches the water, and the sea freezes as far as the eye can see. It will hold for a week. Tonjit and Shelly set out over the ice to look for their people.",
+      "translations": {
+        "pt": {
+          "title": "O Homem que Dorme em Pé",
+          "description": "Um homem altíssimo dorme em pé ao lado da casa de Tonjit. Quando o vê, Robin cai no chão. É Aokiji, um dos três almirantes da Marinha, e diz que só saiu para passear. Ele ouve a história do velho, toca na água, e o mar congela até onde a vista alcança. O gelo vai durar uma semana. Tonjit e Shelly partem por cima dele, atrás do seu povo."
+        }
+      }
+    },
+    {
+      "id": 7, "arcIslandId": 1, "order": 7, "type": "Combat",
+      "title": "The Woman the World Wants",
+      "description": "Then Aokiji talks about Robin. Since she was eight, he says, every group that took her in has been destroyed, and she has always walked away alone. One day this crew will regret it too. He embraces her, and she turns into ice. Luffy sends everyone back to the ship with her and stays to fight the admiral alone. It lasts a moment. Aokiji leaves him frozen, but alive: he owed them for Crocodile, he says. On board, they spend the night bringing two friends back to life. No one had ever beaten them so easily.",
+      "translations": {
+        "pt": {
+          "title": "A Mulher que o Mundo Procura",
+          "description": "Então Aokiji fala de Robin. Desde os oito anos dela, diz, todo grupo que a acolheu foi destruído, e ela sempre saiu sozinha. Um dia esta tripulação também vai se arrepender. Ele a abraça, e ela vira gelo. Luffy manda todos de volta para o navio com ela e fica para enfrentar o almirante sozinho. Dura um instante. Aokiji o deixa congelado, mas vivo: devia isso a eles por causa de Crocodile, diz. A bordo, passam a noite trazendo dois amigos de volta à vida. Ninguém jamais os tinha vencido com tanta facilidade."
+        }
+      }
+    },
+    {
+      "id": 8, "arcIslandId": 2, "order": 1, "type": "Lore",
+      "title": "The Train That Runs on the Sea",
+      "description": "The crew finds a frog swimming the crawl, and right behind it a train, crossing the open sea on rails that float in the water. At a small station in the middle of nowhere, an old woman named Kokoro tells them that it links Water 7 to the islands around it, and she gives them a letter for the mayor. They have gold from the sky and a tired ship. They want two things: to have the Going Merry repaired and to find a carpenter for the crew.",
+      "translations": {
+        "pt": {
+          "title": "O Trem que Anda no Mar",
+          "description": "A tripulação encontra um sapo nadando crawl e, logo atrás, um trem, que atravessa o mar aberto em trilhos que boiam na água. Numa pequena estação no meio do nada, uma velha chamada Kokoro conta que ele liga Water 7 às ilhas vizinhas e lhes entrega uma carta para o prefeito. Eles têm ouro do céu e um navio cansado. Querem duas coisas: consertar o Going Merry e achar um carpinteiro para o bando."
+        }
+      }
+    },
+    {
+      "id": 9, "arcIslandId": 2, "order": 2, "type": "Lore",
+      "title": "Rich for One Afternoon",
+      "description": "In Water 7 you get around on the back of a bull that swims. Luffy, Nami and Usopp ride up the canals and sell the gold for three hundred million berries, after Nami explains to the buyer what happens to people who lie to her. Then they reach Dock 1, where the shipwrights throw troublesome pirates out by themselves. Iceburg, the mayor and owner of the seven docks, likes them. Meanwhile, down in the city, Robin passes a man in a mask. He whispers something to her, and she follows him.",
+      "translations": {
+        "pt": {
+          "title": "Ricos por uma Tarde",
+          "description": "Em Water 7, anda-se nas costas de um touro que nada. Luffy, Nami e Usopp sobem os canais e vendem o ouro por trezentos milhões de berries, depois que Nami explica ao comprador o que acontece com quem mente para ela. Chegam então ao dique 1, onde os próprios carpinteiros põem para correr os piratas que dão trabalho. Iceburg, o prefeito e dono dos sete diques, gosta deles. Enquanto isso, lá embaixo, Robin cruza com um homem mascarado. Ele sussurra alguma coisa, e ela vai atrás dele."
+        }
+      }
+    },
+    {
+      "id": 10, "arcIslandId": 2, "order": 3, "type": "Lore",
+      "title": "She Can't Be Repaired",
+      "description": "Kaku, a young shipwright, goes to look at the Going Merry and comes back with bad news. The keel is broken. No one can replace it, and she will never reach the next island. At that same hour, Franky's gang beats up Usopp and takes two hundred million from him. He goes to get the money back alone, and they leave him lying in the street. His friends knock down the gang's house, but Franky has already gone off with the money. That night Luffy says what nobody wants to hear: they are going to leave the Merry here.",
+      "translations": {
+        "pt": {
+          "title": "Não Tem Conserto",
+          "description": "Kaku, um carpinteiro jovem, vai ver o Going Merry e volta com a má notícia. A quilha está quebrada. Ninguém pode trocá-la, e o navio nunca chegará à próxima ilha. Na mesma hora, o bando de Franky dá uma surra em Usopp e leva duzentos milhões dele. Ele vai sozinho buscar o dinheiro, e o deixam caído na rua. Os amigos derrubam a casa do bando, mas Franky já foi embora com tudo. Naquela noite, Luffy diz o que ninguém quer ouvir: eles vão deixar o Merry aqui."
+        }
+      }
+    },
+    {
+      "id": 11, "arcIslandId": 2, "order": 4, "type": "Combat",
+      "title": "The Weight of Being Captain",
+      "description": "Usopp hears something else in those words: that whoever is no longer useful gets left behind. He says that he is quitting, and he challenges Luffy to a duel for the ship. They fight at ten at night, in front of the Merry. Usopp uses every trick he has ever invented, and for a moment it looks as if they might be enough. Luffy wins. He leaves the ship to his friend and walks away without looking back. Zoro reminds him that a captain can't waver. Nobody else manages to say a word.",
+      "translations": {
+        "pt": {
+          "title": "O Peso de Ser Capitão",
+          "description": "Usopp ouve outra coisa nessas palavras: que quem não serve mais fica para trás. Diz que está saindo do bando e desafia Luffy para um duelo pelo navio. Lutam às dez da noite, diante do Merry. Usopp usa todos os truques que já inventou, e por um instante parece que vão bastar. Luffy vence. Deixa o navio para o amigo e vai embora sem olhar para trás. Zoro lembra que um capitão não pode vacilar. Ninguém mais consegue dizer uma palavra."
+        }
+      }
+    },
+    {
+      "id": 12, "arcIslandId": 2, "order": 5, "type": "Combat",
+      "title": "The Whole City Against Them",
+      "description": "In the morning, Water 7 wakes up to terrible news: someone shot Iceburg in his own bedroom. He survives, and he says that he saw Robin. Now every shipwright in the city is after the Straw Hats, and Franky, furious about his house, is after them too. Luffy doesn't believe any of it. On the other side of a canal, Sanji and Chopper finally see her. She says that it's true, that she has something to do that they know nothing about, and that she isn't coming back. She thanks them for being good to her.",
+      "translations": {
+        "pt": {
+          "title": "A Cidade Inteira Contra Eles",
+          "description": "De manhã, Water 7 acorda com uma notícia terrível: alguém atirou em Iceburg, no próprio quarto dele. Ele sobrevive e diz que viu Robin. Agora todos os carpinteiros da cidade estão atrás do bando do Chapéu de Palha, e Franky, furioso por causa da casa, também. Luffy não acredita em nada disso. Do outro lado de um canal, Sanji e Chopper enfim a encontram. Ela diz que é verdade, que tem algo a fazer de que eles nada sabem, e que não vai voltar. Agradece por terem sido bons com ela."
+        }
+      }
+    },
+    {
+      "id": 13, "arcIslandId": 2, "order": 6, "type": "Combat",
+      "title": "The Men Behind the Masks",
+      "description": "That night, masked killers attack Iceburg's house, with Robin among them. They want the plans of Pluton, an ancient warship that could destroy the world. When the masks come off, Paulie recognizes his friends from work: Lucci and Kaku from Dock 1, the secretary Kalifa, and Blueno, who runs the bar. They are CP9, a secret unit of the World Government, and they had been pretending for five years. Lucci turns into a leopard. Luffy and Zoro are beaten and thrown far away, the house burns, and Robin walks out of the window without explaining anything.",
+      "translations": {
+        "pt": {
+          "title": "Os Homens Atrás das Máscaras",
+          "description": "Naquela noite, assassinos mascarados atacam a casa de Iceburg, e Robin está com eles. Querem as plantas de Pluton, um antigo navio de guerra capaz de destruir o mundo. Quando as máscaras caem, Paulie reconhece os colegas de trabalho: Lucci e Kaku, do dique 1, a secretária Kalifa e Blueno, o dono do bar. São a CP9, uma unidade secreta do Governo Mundial, e fingiam havia cinco anos. Lucci vira um leopardo. Luffy e Zoro são vencidos e atirados longe, a casa pega fogo, e Robin sai pela janela sem explicar nada."
+        }
+      }
+    },
+    {
+      "id": 14, "arcIslandId": 2, "order": 7, "type": "Lore",
+      "title": "The Man Who Built the Train",
+      "description": "Years ago, the city was dying, and a cheerful fish-man named Tom built ships with two apprentices, Iceburg and a boy called Franky. He had made the pirate king's ship, and for that he was sentenced to death. He asked for time to build a train that would cross the sea, and he saved the city with it. Then Spandam, a government man who wanted the plans of Pluton, used Franky's own armed boats to attack a judge's ship and blamed Tom. Tom had a pardon coming. He used it on that attack, to protect the boys, and went to his death saying that he was proud of Roger's ship. Franky stood in front of the train to stop it. It didn't stop.",
+      "translations": {
+        "pt": {
+          "title": "O Homem que Fez o Trem",
+          "description": "Anos atrás, a cidade estava morrendo, e um homem-peixe alegre chamado Tom fazia navios com dois aprendizes, Iceburg e um garoto chamado Franky. Tinha feito o navio do rei dos piratas e, por isso, foi condenado à morte. Pediu tempo para construir um trem que atravessasse o mar, e com ele salvou a cidade. Então Spandam, um homem do governo que queria as plantas de Pluton, usou os barcos armados do próprio Franky para atacar o navio de um juiz e pôs a culpa em Tom. Tom tinha direito a um perdão. Gastou-o nesse ataque, para proteger os garotos, e foi para a morte dizendo que tinha orgulho do navio de Roger. Franky ficou na frente do trem para pará-lo. O trem não parou."
+        }
+      }
+    },
+    {
+      "id": 15, "arcIslandId": 2, "order": 8, "type": "Lore",
+      "title": "What Robin Asked For",
+      "description": "Franky survived, rebuilt with scrap iron, and he is the one who has the plans. He has found Usopp trying to patch up the Merry, and he was just telling him the truth about her when CP9 comes in. They take both of them, and Kaku pushes the little ship into the rising sea. In the ruins of his house, Iceburg wakes up and tells Nami what he knows. The government threatened Robin with an attack by ten warships against the crew. She agreed to take the blame and give herself up. In exchange, she asked for only one thing: that the other six leave the city alive.",
+      "translations": {
+        "pt": {
+          "title": "O que Robin Pediu",
+          "description": "Franky sobreviveu, refeito com ferro-velho, e é ele quem tem as plantas. Encontrou Usopp tentando remendar o Merry e estava justamente lhe dizendo a verdade sobre o navio quando a CP9 entra. Levam os dois, e Kaku empurra o pequeno navio para o mar que sobe. Nas ruínas da casa, Iceburg acorda e conta a Nami o que sabe. O governo ameaçou Robin com um ataque de dez navios de guerra contra o bando. Ela aceitou levar a culpa e se entregar. Em troca, pediu uma coisa só: que os outros seis saíssem vivos da cidade."
+        }
+      }
+    },
+    {
+      "id": 16, "arcIslandId": 2, "order": 9, "type": "Lore",
+      "title": "Straight at the Wave",
+      "description": "Once a year, a giant tide called Aqua Laguna falls on Water 7, and this one is the biggest anyone has ever seen. The train to Enies Lobby leaves early, with Robin on board, and no ship can go out in that sea. But in a warehouse Kokoro has another train, a failed one that never learned to go slowly. Luffy, the shipwrights and Franky's gang, who had been hitting each other the day before, get on it together. The wave rises in front of the rails like a wall. Luffy and Zoro open a hole in it, and they go through.",
+      "translations": {
+        "pt": {
+          "title": "Direto contra a Onda",
+          "description": "Uma vez por ano, uma maré gigante chamada Aqua Laguna cai sobre Water 7, e esta é a maior que já se viu. O trem para Enies Lobby parte mais cedo, com Robin a bordo, e nenhum navio pode sair naquele mar. Mas Kokoro guarda num galpão outro trem, um fracasso que nunca aprendeu a andar devagar. Luffy, os carpinteiros e o bando de Franky, que no dia anterior se batiam uns nos outros, sobem nele juntos. A onda se ergue diante dos trilhos como um muro. Luffy e Zoro abrem um buraco nela, e eles passam."
+        }
+      }
+    },
+    {
+      "id": 17, "arcIslandId": 2, "order": 10, "type": "Combat",
+      "title": "Three in the Storm",
+      "description": "Sanji got on the first train alone. He frees Franky and Usopp, who puts on a mask and says that his name is Sogeking, a hero who has nothing to do with Usopp. Car by car, the three fight their way forward: Sanji beats a cook who fights with noodles, and Franky beats CP9's newest agent. Sogeking reaches Robin and tells her that they are all coming. She already knows what the government does to those who protect her. She turns against them, so that they will leave her there. Ahead of them the night ends, and a place where it is always day appears.",
+      "translations": {
+        "pt": {
+          "title": "Três na Tempestade",
+          "description": "Sanji subiu sozinho no primeiro trem. Solta Franky e Usopp, que põe uma máscara e diz se chamar Sogeking, um herói que não tem nada a ver com Usopp. De vagão em vagão, os três avançam lutando: Sanji vence um cozinheiro que luta com macarrão, e Franky vence o novato da CP9. Sogeking chega até Robin e avisa que todos estão vindo. Ela já sabe o que o governo faz com quem a protege. Volta-se contra eles, para que a deixem ali. Lá na frente a noite acaba, e surge um lugar onde é sempre dia."
+        }
+      }
+    },
+    {
+      "id": 18, "arcIslandId": 3, "order": 1, "type": "Combat",
+      "title": "One against Ten Thousand",
+      "description": "The island has ten thousand guards. The plan is simple: everyone waits five minutes, and then they go in together. Luffy doesn't hear the part about waiting. He jumps over the gate alone and starts running. By the time the others break in, with a train that flies over the wall, the soldiers have given up counting the wounded. The shipwrights and Franky's gang stay behind to hold the gate, so that the pirates can go on.",
+      "translations": {
+        "pt": {
+          "title": "Um contra Dez Mil",
+          "description": "A ilha tem dez mil guardas. O plano é simples: todos esperam cinco minutos e então entram juntos. Luffy não ouve a parte de esperar. Pula o portão sozinho e sai correndo. Quando os outros entram, num trem que voa por cima do muro, os soldados já desistiram de contar os feridos. Os carpinteiros e o bando de Franky ficam para trás segurando o portão, para que os piratas sigam em frente."
+        }
+      }
+    },
+    {
+      "id": 19, "arcIslandId": 3, "order": 2, "type": "Lore",
+      "title": "Fifty Years at the Gate",
+      "description": "Two giants guard the gate, Oimo and Kashii. Fifty years ago, the government told them that it had arrested their captains, Dorry and Brogy, and that it would free them after a hundred years of work. Usopp had met those captains. They were never arrested: they are on Little Garden, free, still fighting their duel. When he tells them, the giants cry with joy and with rage. Then they turn around and start tearing down the place they were guarding.",
+      "translations": {
+        "pt": {
+          "title": "Cinquenta Anos no Portão",
+          "description": "Dois gigantes guardam o portão, Oimo e Kashii. Há cinquenta anos, o governo lhes disse que tinha prendido os seus capitães, Dorry e Brogy, e que os soltaria depois de cem anos de trabalho. Usopp conheceu esses capitães. Nunca foram presos: estão em Little Garden, livres, ainda no meio do duelo. Quando ele conta, os gigantes choram de alegria e de raiva. Depois dão meia-volta e começam a derrubar o lugar que vigiavam."
+        }
+      }
+    },
+    {
+      "id": 20, "arcIslandId": 3, "order": 3, "type": "Combat",
+      "title": "Second Gear",
+      "description": "Blueno waits for Luffy on the roof of the courthouse, sure that he will win. But since the day Aokiji froze him, Luffy has been thinking. If enemies like that are going to appear, he can't lose anyone else. He makes his blood run faster and faster, until smoke comes out of his skin. He calls it Gear Second. Blueno can no longer see him move. He falls standing up, and the whole island hears Luffy call Robin's name.",
+      "translations": {
+        "pt": {
+          "title": "Segunda Marcha",
+          "description": "Blueno espera por Luffy no telhado do tribunal, certo de que vai ganhar. Mas, desde o dia em que Aokiji o congelou, Luffy anda pensando. Se inimigos assim vão aparecer, ele não pode perder mais ninguém. Faz o sangue correr cada vez mais rápido, até sair fumaça da pele. Chama isso de Segunda Marcha (Gear Second). Blueno já não consegue ver os movimentos dele. Perde os sentidos ainda de pé, e a ilha inteira ouve Luffy gritar o nome de Robin."
+        }
+      }
+    },
+    {
+      "id": 21, "arcIslandId": 3, "order": 4, "type": "Lore",
+      "title": "The Girl from Ohara",
+      "description": "Twenty years earlier, Robin was a lonely girl on an island of scholars. She learned to read the stones that tell the forbidden part of history, a hundred years that the government erased. That was a crime, and the punishment was to wipe the island off the map. On that day she met her mother, Olvia, and lost her. Her only friend, a giant named Saul, carried her through the cannon fire until Aokiji caught up with him. Aokiji let the girl go, alone, on a road of ice. She was eight. Saul had told her that the sea is very big, and that somewhere in it there are friends waiting for her.",
+      "translations": {
+        "pt": {
+          "title": "A Menina de Ohara",
+          "description": "Vinte anos antes, Robin era uma menina sozinha numa ilha de estudiosos. Aprendeu a ler as pedras que contam a parte proibida da história, cem anos que o governo apagou. Isso era crime, e o castigo foi varrer a ilha do mapa. Naquele dia ela conheceu a mãe, Olvia, e a perdeu. O único amigo que tinha, um gigante chamado Saul, a carregou no meio dos tiros de canhão até que Aokiji o alcançou. Aokiji deixou a menina partir, sozinha, por uma estrada de gelo. Ela tinha oito anos. Saul lhe dissera que o mar é muito grande, e que em algum lugar dele há amigos à espera dela."
+        }
+      }
+    },
+    {
+      "id": 22, "arcIslandId": 3, "order": 5, "type": "Lore",
+      "title": "Say That You Want to Live",
+      "description": "Robin is on the balcony of the tower, and her friends are on the roof in front of it, with an abyss in between. She shouts at them to leave: she wants to die, and one day they too will get tired of carrying the whole world as an enemy. Luffy looks at the flag of the World Government and gives an order. Usopp, behind his mask, sets it on fire with a single shot. They have just declared war on the world, for her. Luffy only wants to hear one thing. Robin, in tears, says it as loudly as she can: she wants to live, and she wants them to take her back to the sea.",
+      "translations": {
+        "pt": {
+          "title": "Diga que Quer Viver",
+          "description": "Robin está na sacada da torre, e os amigos, no telhado em frente, com um abismo no meio. Ela grita que vão embora: quer morrer, e um dia eles também vão se cansar de ter o mundo inteiro como inimigo. Luffy olha para a bandeira do Governo Mundial e dá uma ordem. Usopp, atrás da máscara, põe fogo nela com um tiro só. Acabam de declarar guerra ao mundo, por ela. Luffy só quer ouvir uma coisa. Robin, em lágrimas, diz com toda a força: quer viver, e quer que a levem de volta para o mar."
+        }
+      }
+    },
+    {
+      "id": 23, "arcIslandId": 3, "order": 6, "type": "Combat",
+      "title": "Five Keys",
+      "description": "Franky burns the plans of Pluton in front of Spandam, so that no one can ever build it. Now only Robin matters to the government. Her handcuffs can't be broken, and each of the five agents in the tower has a key: only one of them opens the cuffs. Franky knocks out Fukurou as they both fall. Chopper takes one pill too many, becomes a monster that recognizes no one, and Kumadori goes flying out of the tower. Sanji refuses to kick a woman and loses to Kalifa. Nami takes his place and beats her with a storm.",
+      "translations": {
+        "pt": {
+          "title": "Cinco Chaves",
+          "description": "Franky queima as plantas de Pluton na frente de Spandam, para que ninguém jamais possa construí-lo. Agora, para o governo, só Robin importa. As algemas dela não se quebram, e cada um dos cinco agentes da torre tem uma chave: só uma serve. Franky derruba Fukurou no meio de uma queda. Chopper toma uma pílula a mais, vira um monstro que não reconhece ninguém, e Kumadori sai voando da torre. Sanji se recusa a chutar uma mulher e perde para Kalifa. Nami toma o lugar dele e a vence com uma tempestade."
+        }
+      }
+    },
+    {
+      "id": 24, "arcIslandId": 3, "order": 7, "type": "Combat",
+      "title": "The Hunter and the Giraffe",
+      "description": "Jabra, a wolf who lies as he breathes, is about to finish Usopp when Sanji appears. There are things only Usopp can do and things only he can do, Sanji says, so each of them should do his own. His leg catches fire, and the wolf goes down. Above them, Kaku has become a giraffe, which looks funny until he cuts the tower in two. Zoro stops laughing. For an instant he seems to have three heads and nine swords. At the end, he gives Kaku the message from Paulie: you're fired. Kaku laughs and hands over the key.",
+      "translations": {
+        "pt": {
+          "title": "O Caçador e a Girafa",
+          "description": "Jabra, um lobo que mente como respira, está para acabar com Usopp quando Sanji aparece. Há coisas que só Usopp pode fazer e coisas que só ele pode, diz Sanji, então que cada um faça a sua. A perna dele pega fogo, e o lobo cai. Mais acima, Kaku virou uma girafa, o que tem graça até ele cortar a torre ao meio. Zoro para de rir. Por um instante, parece ter três cabeças e nove espadas. No fim, entrega a Kaku o recado de Paulie: você está demitido. Kaku ri e entrega a chave."
+        }
+      }
+    },
+    {
+      "id": 25, "arcIslandId": 3, "order": 8, "type": "Combat",
+      "title": "The Wrong Button",
+      "description": "Spandam drags Robin toward the Gates of Justice: whoever goes through them never comes back. He tries to make a call and presses the wrong button. Without meaning to, he orders ten warships to destroy the island, with thousands of his own people on it. And he boasts about it. A few steps from the gate, bullets start to hit him, coming from nowhere. They come from the top of the tower, so far away that no one can see the shooter: it's Usopp. Franky arrives with the keys. The handcuffs open, and Robin's first free act is to make Spandam pay.",
+      "translations": {
+        "pt": {
+          "title": "O Botão Errado",
+          "description": "Spandam arrasta Robin para o Portão da Justiça (Gates of Justice): quem passa por ele nunca volta. Vai fazer uma ligação e aperta o botão errado. Sem querer, manda dez navios de guerra destruírem a ilha, com milhares da sua própria gente nela. E ainda se gaba. A poucos passos do portão, tiros começam a acertá-lo, vindos de lugar nenhum. Vêm do alto da torre, tão longe que ninguém consegue ver o atirador: é Usopp. Franky chega com as chaves. As algemas se abrem, e a primeira coisa que Robin faz, livre, é acertar as contas com Spandam."
+        }
+      }
+    },
+    {
+      "id": 26, "arcIslandId": 3, "order": 9, "type": "Combat",
+      "title": "The Strongest in Eight Hundred Years",
+      "description": "Under the tower, Luffy holds Lucci back so that the others can reach Robin. He uses everything he has, even a fist as big as a giant's, and Lucci always gets up. The ships fire, the island burns, and Luffy's body stops obeying him. He is lying on the ground when Usopp takes off the mask and shouts at him: this isn't hell here, his friends are right there, so why is he the one who looks as if he were about to die? Luffy stands up. A rain of blows too fast to count, and Lucci falls. They can all go home.",
+      "translations": {
+        "pt": {
+          "title": "O Mais Forte em Oitocentos Anos",
+          "description": "Embaixo da torre, Luffy segura Lucci para que os outros alcancem Robin. Usa tudo o que tem, até um punho do tamanho do de um gigante, e Lucci sempre se levanta. Os navios atiram, a ilha queima, e o corpo de Luffy para de obedecer. Está caído quando Usopp tira a máscara e grita com ele: aqui não é o inferno, os amigos estão logo ali, então por que é ele quem parece que vai morrer? Luffy fica de pé. Uma chuva de socos, rápida demais para contar, e Lucci cai. Todos podem ir para casa."
+        }
+      }
+    },
+    {
+      "id": 27, "arcIslandId": 3, "order": 10, "type": "Lore",
+      "title": "The Ship That Came Alone",
+      "description": "Nothing is left of the island except a bridge, and ten warships are aiming at it. Then they all hear a voice telling them to look down. The Going Merry is there, with nobody on board. They jump. She gets them out of the cannon fire, and in sight of Iceburg's ship she breaks in two. There is nothing more to be done. Luffy sets the fire himself. While it snows, he apologizes to her for so many blows, and they hear the voice again: she would have liked to carry them a little farther, but she was happy.",
+      "translations": {
+        "pt": {
+          "title": "O Navio que Veio Sozinho",
+          "description": "Da ilha só resta uma ponte, e dez navios de guerra miram nela. Então todos ouvem uma voz que manda olhar para baixo. O Going Merry está ali, sem ninguém a bordo. Eles pulam. O navio os tira do meio dos canhões e, já à vista do navio de Iceburg, se parte em dois. Não há mais o que fazer. É Luffy quem acende o fogo. Enquanto neva, pede desculpas por tantas pancadas, e eles ouvem a voz outra vez: queria tê-los levado um pouco mais longe, mas foi feliz."
+        }
+      }
+    },
+    {
+      "id": 28, "arcIslandId": 4, "order": 1, "type": "Lore",
+      "title": "Grandpa's Fist",
+      "description": "The crew is resting in Water 7 when a wall comes down. An old man from the Marines walks in and punches Luffy awake. It's Garp, his grandfather. As if it were nothing, he lets out that Luffy's father is Dragon, the most wanted man in the world. Everyone is shocked, except Luffy, who didn't even know that he had a father. Garp brought two recruits with him: Koby and Helmeppo, no longer the boys from Shells Town. And outside, Aokiji tells Robin that she has finally found where she belongs.",
+      "translations": {
+        "pt": {
+          "title": "O Punho do Avô",
+          "description": "A tripulação descansa em Water 7 quando uma parede vem abaixo. Um velho da Marinha entra e acorda Luffy com um soco. É Garp, o avô dele. Como se não fosse nada, deixa escapar que o pai de Luffy é Dragon, o homem mais procurado do mundo. Todos ficam em choque, menos Luffy, que nem sabia que tinha pai. Garp trouxe dois recrutas: Koby e Helmeppo, que já não são os garotos da Cidade das Conchas (Shells Town). E, do lado de fora, Aokiji diz a Robin que ela enfim encontrou o seu lugar."
+        }
+      }
+    },
+    {
+      "id": 29, "arcIslandId": 4, "order": 2, "type": "Lore",
+      "title": "Two Hundred Million's Worth of Wood",
+      "description": "Franky confesses where the stolen money went. There is a tree so strong that it stays standing when everything around it falls, and very little of its wood is ever sold. Roger's ship was made of it. Franky had always wanted to build a ship that could go around the world, and he bought the wood with the crew's gold. Now he wants to give them the ship. Iceburg, Paulie and the others come to help, and in five days without sleep it's ready.",
+      "translations": {
+        "pt": {
+          "title": "Duzentos Milhões em Madeira",
+          "description": "Franky confessa onde foi parar o dinheiro roubado. Existe uma árvore tão forte que continua de pé quando tudo em volta cai, e quase nunca há madeira dela à venda. Era dela o navio de Roger. Franky sempre quis fazer um navio capaz de dar a volta ao mundo e comprou a madeira com o ouro do bando. Agora quer lhes dar o navio. Iceburg, Paulie e os outros vêm ajudar, e em cinco dias sem dormir ele fica pronto."
+        }
+      }
+    },
+    {
+      "id": 30, "arcIslandId": 4, "order": 3, "type": "Lore",
+      "title": "Eight Posters",
+      "description": "The government doesn't forgive a burned flag. New posters arrive, and now everyone on the crew has a price on their head: three hundred million for Luffy, one hundred and twenty for Zoro. Sanji's photo didn't come out, and they used a drawing. It's so ugly that he falls to his knees. Chopper is worth fifty berries, because the government thinks that he is the ship's pet. Franky has a poster too, and he won't be able to go on living in Water 7.",
+      "translations": {
+        "pt": {
+          "title": "Oito Cartazes",
+          "description": "O governo não perdoa uma bandeira queimada. Chegam cartazes novos, e agora todos do bando têm a cabeça a prêmio: trezentos milhões por Luffy, cento e vinte por Zoro. A foto de Sanji não saiu, e usaram um desenho. É tão feio que ele cai de joelhos. Chopper vale cinquenta berries, porque o governo acha que ele é o bichinho de estimação do navio. Franky também ganhou um cartaz, e já não vai poder viver em Water 7."
+        }
+      }
+    },
+    {
+      "id": 31, "arcIslandId": 4, "order": 4, "type": "Lore",
+      "title": "The Man in No Pants",
+      "description": "Everyone knows that Franky wants to go with the Straw Hats, except Franky. So his own gang steals his swimming trunks and runs. He chases them through the whole city, naked, and at the end of the chase he finds Luffy holding them. If he wants them back, he'll have to join the crew. Iceburg says what was missing: Tom forgave him a long time ago, so it's time to go after his dream. Franky cries, says that he isn't crying and accepts.",
+      "translations": {
+        "pt": {
+          "title": "O Homem sem Sunga",
+          "description": "Todo mundo sabe que Franky quer ir com o bando do Chapéu de Palha, menos Franky. Então o próprio bando dele rouba a sua sunga e sai correndo. Ele os persegue pela cidade inteira, pelado, e no fim da corrida encontra Luffy com ela na mão. Se quiser de volta, vai ter de entrar para a tripulação. Iceburg diz o que faltava: Tom já o perdoou há muito tempo, e está na hora de ir atrás do próprio sonho. Franky chora, diz que não está chorando e aceita."
+        }
+      }
+    },
+    {
+      "id": 32, "arcIslandId": 4, "order": 5, "type": "Lore",
+      "title": "Two Words",
+      "description": "Usopp has rehearsed a thousand ways of coming back as if nothing had happened. Zoro is firm: whoever left has to apologize, or the captain's word is worth nothing. The ship sets sail with Garp firing cannonballs at it, and Usopp is on the shore shouting excuses. No one answers. Then he breaks down, says that he is sorry and asks to go with them. Luffy, in tears, was only waiting for that. His arm stretches all the way to the beach.",
+      "translations": {
+        "pt": {
+          "title": "Uma Palavra",
+          "description": "Usopp ensaiou mil jeitos de voltar como se nada tivesse acontecido. Zoro é firme: quem saiu tem de pedir desculpa, ou a palavra do capitão não vale nada. O navio parte com Garp atirando balas de canhão, e Usopp está na praia, gritando pretextos. Ninguém responde. Então ele desaba, pede desculpa e implora para ir junto. Luffy, em lágrimas, só esperava por isso. O braço dele se estica até a praia."
+        }
+      }
+    },
+    {
+      "id": 33, "arcIslandId": 4, "order": 6, "type": "Lore",
+      "title": "A Thousand Seas, One Sun",
+      "description": "The new ship has a lion on the bow, a lawn on the deck and a name that Iceburg suggested: Thousand Sunny, the ship that will cross a thousand seas like the sun. Garp throws the biggest cannonball that anyone has ever seen. Franky asks everybody to say goodbye and pulls a lever, and the ship leaves the water and flies. Behind them is the city that took a ship from them and gave them another, with a shipwright included. The compass points to the bottom of the sea, to Fish-Man Island.",
+      "translations": {
+        "pt": {
+          "title": "Mil Mares, um Sol",
+          "description": "O navio novo tem um leão na proa, um gramado no convés e um nome sugerido por Iceburg: Thousand Sunny, o navio que vai atravessar mil mares como o sol. Garp arremessa a maior bala de canhão que alguém já viu. Franky pede que todos se despeçam e puxa uma alavanca, e o navio sai da água e voa. Para trás fica a cidade que lhes tirou um navio e lhes deu outro, com um carpinteiro junto. A bússola aponta para o fundo do mar, para a Ilha dos Homens-Peixe."
+        }
+      }
+    }
+  ],
+  "eventParticipants": [
+    { "eventId": 1, "characterVersionId": 4 },
+    { "eventId": 1, "characterVersionId": 6 },
+    { "eventId": 1, "characterVersionId": 9 },
+    { "eventId": 1, "characterVersionId": 11 },
+    { "eventId": 1, "characterVersionId": 1 },
+    { "eventId": 2, "characterVersionId": 1 },
+    { "eventId": 2, "characterVersionId": 2 },
+    { "eventId": 2, "characterVersionId": 3 },
+    { "eventId": 2, "characterVersionId": 6 },
+    { "eventId": 2, "characterVersionId": 8 },
+    { "eventId": 2, "characterVersionId": 7 },
+    { "eventId": 2, "characterVersionId": 10 },
+    { "eventId": 2, "characterVersionId": 9 },
+    { "eventId": 2, "characterVersionId": 11 },
+    { "eventId": 2, "characterVersionId": 12 },
+    { "eventId": 3, "characterVersionId": 8 },
+    { "eventId": 3, "characterVersionId": 9 },
+    { "eventId": 3, "characterVersionId": 12 },
+    { "eventId": 3, "characterVersionId": 2 },
+    { "eventId": 3, "characterVersionId": 1 },
+    { "eventId": 3, "characterVersionId": 3 },
+    { "eventId": 3, "characterVersionId": 11 },
+    { "eventId": 3, "characterVersionId": 7 },
+    { "eventId": 4, "characterVersionId": 7 },
+    { "eventId": 4, "characterVersionId": 10 },
+    { "eventId": 4, "characterVersionId": 3 },
+    { "eventId": 4, "characterVersionId": 1 },
+    { "eventId": 4, "characterVersionId": 11 },
+    { "eventId": 4, "characterVersionId": 8 },
+    { "eventId": 5, "characterVersionId": 6 },
+    { "eventId": 5, "characterVersionId": 1 },
+    { "eventId": 5, "characterVersionId": 9 },
+    { "eventId": 5, "characterVersionId": 2 },
+    { "eventId": 6, "characterVersionId": 5 },
+    { "eventId": 6, "characterVersionId": 4 },
+    { "eventId": 6, "characterVersionId": 6 },
+    { "eventId": 6, "characterVersionId": 7 },
+    { "eventId": 6, "characterVersionId": 8 },
+    { "eventId": 6, "characterVersionId": 9 },
+    { "eventId": 6, "characterVersionId": 10 },
+    { "eventId": 6, "characterVersionId": 11 },
+    { "eventId": 6, "characterVersionId": 12 },
+    { "eventId": 7, "characterVersionId": 5 },
+    { "eventId": 7, "characterVersionId": 6 },
+    { "eventId": 7, "characterVersionId": 7 },
+    { "eventId": 7, "characterVersionId": 8 },
+    { "eventId": 7, "characterVersionId": 9 },
+    { "eventId": 7, "characterVersionId": 10 },
+    { "eventId": 7, "characterVersionId": 11 },
+    { "eventId": 7, "characterVersionId": 12 },
+    { "eventId": 8, "characterVersionId": 23 },
+    { "eventId": 8, "characterVersionId": 24 },
+    { "eventId": 8, "characterVersionId": 25 },
+    { "eventId": 8, "characterVersionId": 26 },
+    { "eventId": 8, "characterVersionId": 27 },
+    { "eventId": 8, "characterVersionId": 28 },
+    { "eventId": 8, "characterVersionId": 29 },
+    { "eventId": 8, "characterVersionId": 16 },
+    { "eventId": 9, "characterVersionId": 23 },
+    { "eventId": 9, "characterVersionId": 25 },
+    { "eventId": 9, "characterVersionId": 26 },
+    { "eventId": 9, "characterVersionId": 24 },
+    { "eventId": 9, "characterVersionId": 29 },
+    { "eventId": 9, "characterVersionId": 13 },
+    { "eventId": 9, "characterVersionId": 14 },
+    { "eventId": 9, "characterVersionId": 18 },
+    { "eventId": 9, "characterVersionId": 19 },
+    { "eventId": 9, "characterVersionId": 20 },
+    { "eventId": 10, "characterVersionId": 23 },
+    { "eventId": 10, "characterVersionId": 24 },
+    { "eventId": 10, "characterVersionId": 25 },
+    { "eventId": 10, "characterVersionId": 26 },
+    { "eventId": 10, "characterVersionId": 27 },
+    { "eventId": 10, "characterVersionId": 28 },
+    { "eventId": 10, "characterVersionId": 19 },
+    { "eventId": 10, "characterVersionId": 14 },
+    { "eventId": 10, "characterVersionId": 13 },
+    { "eventId": 11, "characterVersionId": 23 },
+    { "eventId": 11, "characterVersionId": 24 },
+    { "eventId": 11, "characterVersionId": 25 },
+    { "eventId": 11, "characterVersionId": 26 },
+    { "eventId": 11, "characterVersionId": 27 },
+    { "eventId": 11, "characterVersionId": 28 },
+    { "eventId": 12, "characterVersionId": 13 },
+    { "eventId": 12, "characterVersionId": 23 },
+    { "eventId": 12, "characterVersionId": 25 },
+    { "eventId": 12, "characterVersionId": 15 },
+    { "eventId": 12, "characterVersionId": 14 },
+    { "eventId": 12, "characterVersionId": 18 },
+    { "eventId": 12, "characterVersionId": 27 },
+    { "eventId": 12, "characterVersionId": 28 },
+    { "eventId": 12, "characterVersionId": 24 },
+    { "eventId": 12, "characterVersionId": 29 },
+    { "eventId": 13, "characterVersionId": 18 },
+    { "eventId": 13, "characterVersionId": 19 },
+    { "eventId": 13, "characterVersionId": 20 },
+    { "eventId": 13, "characterVersionId": 21 },
+    { "eventId": 13, "characterVersionId": 29 },
+    { "eventId": 13, "characterVersionId": 13 },
+    { "eventId": 13, "characterVersionId": 14 },
+    { "eventId": 13, "characterVersionId": 23 },
+    { "eventId": 13, "characterVersionId": 24 },
+    { "eventId": 13, "characterVersionId": 25 },
+    { "eventId": 13, "characterVersionId": 28 },
+    { "eventId": 14, "characterVersionId": 17 },
+    { "eventId": 14, "characterVersionId": 13 },
+    { "eventId": 14, "characterVersionId": 15 },
+    { "eventId": 14, "characterVersionId": 16 },
+    { "eventId": 14, "characterVersionId": 22 },
+    { "eventId": 15, "characterVersionId": 15 },
+    { "eventId": 15, "characterVersionId": 26 },
+    { "eventId": 15, "characterVersionId": 29 },
+    { "eventId": 15, "characterVersionId": 13 },
+    { "eventId": 15, "characterVersionId": 25 },
+    { "eventId": 15, "characterVersionId": 18 },
+    { "eventId": 15, "characterVersionId": 19 },
+    { "eventId": 15, "characterVersionId": 20 },
+    { "eventId": 15, "characterVersionId": 21 },
+    { "eventId": 16, "characterVersionId": 23 },
+    { "eventId": 16, "characterVersionId": 24 },
+    { "eventId": 16, "characterVersionId": 25 },
+    { "eventId": 16, "characterVersionId": 28 },
+    { "eventId": 16, "characterVersionId": 14 },
+    { "eventId": 16, "characterVersionId": 16 },
+    { "eventId": 16, "characterVersionId": 13 },
+    { "eventId": 17, "characterVersionId": 27 },
+    { "eventId": 17, "characterVersionId": 15 },
+    { "eventId": 17, "characterVersionId": 26 },
+    { "eventId": 17, "characterVersionId": 29 },
+    { "eventId": 17, "characterVersionId": 18 },
+    { "eventId": 17, "characterVersionId": 19 },
+    { "eventId": 17, "characterVersionId": 20 },
+    { "eventId": 17, "characterVersionId": 21 },
+    { "eventId": 18, "characterVersionId": 46 },
+    { "eventId": 18, "characterVersionId": 47 },
+    { "eventId": 18, "characterVersionId": 48 },
+    { "eventId": 18, "characterVersionId": 50 },
+    { "eventId": 18, "characterVersionId": 51 },
+    { "eventId": 18, "characterVersionId": 49 },
+    { "eventId": 18, "characterVersionId": 44 },
+    { "eventId": 18, "characterVersionId": 45 },
+    { "eventId": 19, "characterVersionId": 49 },
+    { "eventId": 20, "characterVersionId": 46 },
+    { "eventId": 20, "characterVersionId": 41 },
+    { "eventId": 21, "characterVersionId": 52 },
+    { "eventId": 21, "characterVersionId": 33 },
+    { "eventId": 21, "characterVersionId": 34 },
+    { "eventId": 21, "characterVersionId": 35 },
+    { "eventId": 21, "characterVersionId": 36 },
+    { "eventId": 22, "characterVersionId": 46 },
+    { "eventId": 22, "characterVersionId": 47 },
+    { "eventId": 22, "characterVersionId": 48 },
+    { "eventId": 22, "characterVersionId": 49 },
+    { "eventId": 22, "characterVersionId": 50 },
+    { "eventId": 22, "characterVersionId": 51 },
+    { "eventId": 22, "characterVersionId": 52 },
+    { "eventId": 22, "characterVersionId": 42 },
+    { "eventId": 22, "characterVersionId": 37 },
+    { "eventId": 22, "characterVersionId": 38 },
+    { "eventId": 23, "characterVersionId": 42 },
+    { "eventId": 23, "characterVersionId": 51 },
+    { "eventId": 23, "characterVersionId": 48 },
+    { "eventId": 23, "characterVersionId": 50 },
+    { "eventId": 23, "characterVersionId": 47 },
+    { "eventId": 23, "characterVersionId": 49 },
+    { "eventId": 23, "characterVersionId": 32 },
+    { "eventId": 23, "characterVersionId": 31 },
+    { "eventId": 23, "characterVersionId": 40 },
+    { "eventId": 23, "characterVersionId": 30 },
+    { "eventId": 23, "characterVersionId": 39 },
+    { "eventId": 23, "characterVersionId": 37 },
+    { "eventId": 24, "characterVersionId": 50 },
+    { "eventId": 24, "characterVersionId": 47 },
+    { "eventId": 24, "characterVersionId": 49 },
+    { "eventId": 24, "characterVersionId": 30 },
+    { "eventId": 24, "characterVersionId": 39 },
+    { "eventId": 25, "characterVersionId": 37 },
+    { "eventId": 25, "characterVersionId": 52 },
+    { "eventId": 25, "characterVersionId": 49 },
+    { "eventId": 25, "characterVersionId": 42 },
+    { "eventId": 26, "characterVersionId": 46 },
+    { "eventId": 26, "characterVersionId": 38 },
+    { "eventId": 26, "characterVersionId": 49 },
+    { "eventId": 27, "characterVersionId": 46 },
+    { "eventId": 27, "characterVersionId": 47 },
+    { "eventId": 27, "characterVersionId": 48 },
+    { "eventId": 27, "characterVersionId": 49 },
+    { "eventId": 27, "characterVersionId": 50 },
+    { "eventId": 27, "characterVersionId": 51 },
+    { "eventId": 27, "characterVersionId": 52 },
+    { "eventId": 27, "characterVersionId": 42 },
+    { "eventId": 27, "characterVersionId": 43 },
+    { "eventId": 28, "characterVersionId": 60 },
+    { "eventId": 28, "characterVersionId": 53 },
+    { "eventId": 28, "characterVersionId": 54 },
+    { "eventId": 28, "characterVersionId": 55 },
+    { "eventId": 28, "characterVersionId": 61 },
+    { "eventId": 28, "characterVersionId": 66 },
+    { "eventId": 28, "characterVersionId": 56 },
+    { "eventId": 29, "characterVersionId": 57 },
+    { "eventId": 29, "characterVersionId": 58 },
+    { "eventId": 29, "characterVersionId": 59 },
+    { "eventId": 29, "characterVersionId": 60 },
+    { "eventId": 30, "characterVersionId": 60 },
+    { "eventId": 30, "characterVersionId": 61 },
+    { "eventId": 30, "characterVersionId": 62 },
+    { "eventId": 30, "characterVersionId": 63 },
+    { "eventId": 30, "characterVersionId": 64 },
+    { "eventId": 30, "characterVersionId": 65 },
+    { "eventId": 30, "characterVersionId": 66 },
+    { "eventId": 30, "characterVersionId": 57 },
+    { "eventId": 31, "characterVersionId": 57 },
+    { "eventId": 31, "characterVersionId": 60 },
+    { "eventId": 31, "characterVersionId": 58 },
+    { "eventId": 31, "characterVersionId": 66 },
+    { "eventId": 31, "characterVersionId": 61 },
+    { "eventId": 31, "characterVersionId": 64 },
+    { "eventId": 32, "characterVersionId": 60 },
+    { "eventId": 32, "characterVersionId": 61 },
+    { "eventId": 32, "characterVersionId": 62 },
+    { "eventId": 32, "characterVersionId": 63 },
+    { "eventId": 32, "characterVersionId": 64 },
+    { "eventId": 32, "characterVersionId": 65 },
+    { "eventId": 32, "characterVersionId": 66 },
+    { "eventId": 32, "characterVersionId": 57 },
+    { "eventId": 32, "characterVersionId": 53 },
+    { "eventId": 33, "characterVersionId": 60 },
+    { "eventId": 33, "characterVersionId": 61 },
+    { "eventId": 33, "characterVersionId": 62 },
+    { "eventId": 33, "characterVersionId": 63 },
+    { "eventId": 33, "characterVersionId": 64 },
+    { "eventId": 33, "characterVersionId": 65 },
+    { "eventId": 33, "characterVersionId": 66 },
+    { "eventId": 33, "characterVersionId": 57 },
+    { "eventId": 33, "characterVersionId": 58 },
+    { "eventId": 33, "characterVersionId": 53 }
+  ]
+}
