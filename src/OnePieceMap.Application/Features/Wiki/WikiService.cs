@@ -286,13 +286,4 @@ public class WikiService(AppDbContext context, CharacterVersionService character
 
         return new SagaDetailsDto(saga.Id, sagaName, saga.Slug, arcSummaries);
     }
-
-    private async Task EnsureArcExistsAsync(int arcId)
-    {
-        var exists = await context.Arcs.AnyAsync(a => a.Id == arcId);
-        if (!exists)
-        {
-            throw new NotFoundException($"Arc {arcId} not found.");
-        }
-    }
 }
