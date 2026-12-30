@@ -1,14 +1,15 @@
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+# Each digest is the tag's multi-platform index. Dependabot keeps them current (.github/dependabot.yml).
+FROM mcr.microsoft.com/dotnet/sdk:10.0@sha256:20ea3ff66cb468380b277c332b64cf816a385e44179a11f43fbd9385de4b0f60 AS build
 WORKDIR /src
 
 COPY OnePieceMap.slnx ./
-COPY src/OnePieceMap.Api.csproj src/OnePieceMap.Api.csproj
-RUN dotnet restore src/OnePieceMap.Api.csproj
+COPY src/OnePieceMap.Api.csproj src/packages.lock.json src/
+RUN dotnet restore src/OnePieceMap.Api.csproj --locked-mode
 
 COPY src/ src/
 RUN dotnet publish src/OnePieceMap.Api.csproj -c Release -o /app/publish --no-restore
 
-FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS final
+FROM mcr.microsoft.com/dotnet/aspnet:10.0@sha256:482bca7e7729e4a3231f67968b91a9ae167943e8d9f1c9b3e8f4ec0216c3afeb AS final
 
 # Npgsql probes for Kerberos/GSSAPI support at connection time; without this lib
 # it still connects fine, but logs a "Cannot load library" warning on every attempt.

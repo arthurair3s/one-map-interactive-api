@@ -7,14 +7,14 @@ using OnePieceMap.Application.Features.Wiki;
 
 namespace OnePieceMap.Tests.Integration;
 
-// The API has no login, so what's public only reads. Closed unless somebody opens it on purpose: a
-// deployment that says nothing about writes, like production, has to be safe by itself.
+// The API has no login, so what's public is the wiki, and only to read. Closed unless somebody opens it on
+// purpose: a deployment that says nothing about writes, like production, has to be safe by itself.
 [Collection("Api")]
 public class ReadOnlyApiTests(ApiFactoryFixture fixture)
 {
-    // Every route there is, not a list kept by hand: a write endpoint added later is covered too.
+    // Every route there is, not a list kept by hand: an endpoint added later is covered too.
     [Fact]
-    public void ByDefault_EveryApiRouteOnlyReads()
+    public void ByDefault_EveryApiRouteIsAWikiRead()
     {
         var routes = fixture.PublicApi.Services.GetRequiredService<EndpointDataSource>().Endpoints
             .OfType<RouteEndpoint>()
@@ -22,16 +22,32 @@ public class ReadOnlyApiTests(ApiFactoryFixture fixture)
             .ToList();
 
         Assert.NotEmpty(routes);
-        Assert.All(routes, route => Assert.Equal(["GET"], route.Metadata.GetMetadata<HttpMethodMetadata>()!.HttpMethods));
+        Assert.All(routes, route =>
+        {
+            Assert.StartsWith("api/v1/wiki/", route.RoutePattern.RawText);
+            Assert.Equal(["GET"], route.Metadata.GetMetadata<HttpMethodMetadata>()!.HttpMethods);
+        });
     }
 
     [Theory]
-    [InlineData("POST", "sagas", HttpStatusCode.MethodNotAllowed)]
-    [InlineData("PUT", "sagas/1", HttpStatusCode.MethodNotAllowed)]
-    [InlineData("DELETE", "events/1", HttpStatusCode.MethodNotAllowed)]
-    // Nothing to read at this address, so without the writes it doesn't exist.
-    [InlineData("DELETE", "character-versions/1", HttpStatusCode.NotFound)]
-    public async Task ByDefault_WritesAreRefused(string method, string path, HttpStatusCode expected)
+    [InlineData("wiki/sagas", HttpStatusCode.OK)]
+    [InlineData("wiki/map", HttpStatusCode.OK)]
+    [InlineData("sagas", HttpStatusCode.NotFound)]
+    [InlineData("islands", HttpStatusCode.NotFound)]
+    [InlineData("events", HttpStatusCode.NotFound)]
+    public async Task ByDefault_OnlyTheWikiCanBeRead(string path, HttpStatusCode expected)
+    {
+        var response = await fixture.PublicApi.CreateClient().GetAsync($"/api/v1/{path}");
+
+        Assert.Equal(expected, response.StatusCode);
+    }
+
+    [Theory]
+    [InlineData("POST", "sagas")]
+    [InlineData("PUT", "sagas/1")]
+    [InlineData("DELETE", "events/1")]
+    [InlineData("DELETE", "character-versions/1")]
+    public async Task ByDefault_WritesDoNotExist(string method, string path)
     {
         var client = fixture.PublicApi.CreateClient();
 
@@ -40,23 +56,28 @@ public class ReadOnlyApiTests(ApiFactoryFixture fixture)
             Content = JsonContent.Create(new { name = "Written by a stranger", slug = "stranger", order = 999 })
         });
 
-        Assert.Equal(expected, response.StatusCode);
+        Assert.Equal(HttpStatusCode.NotFound, response.StatusCode);
         var sagas = await client.GetFromJsonAsync<List<WikiSagaDto>>("/api/v1/wiki/sagas");
         Assert.NotEmpty(sagas!);
         Assert.DoesNotContain(sagas!, saga => saga.Slug == "stranger");
     }
 
-    // What Scalar shows to whoever opens it.
+    // What Scalar shows to whoever opens it, where it's turned on.
     [Fact]
-    public async Task ByDefault_TheReferenceOnlyListsReads()
+    public async Task ByDefault_TheReferenceOnlyListsWikiReads()
     {
-        var reference = await fixture.PublicApi.CreateClient().GetFromJsonAsync<JsonElement>("/openapi/v1.json");
+        await using var factory = fixture.CreateCustomFactory(new() { ["OpenApi:Enabled"] = "true" });
+        var reference = await factory.CreateClient().GetFromJsonAsync<JsonElement>("/openapi/v1.json");
 
-        var operations = reference.GetProperty("paths").EnumerateObject()
+        var paths = reference.GetProperty("paths").EnumerateObject()
             .Where(path => path.Name.StartsWith("/api/v1"))
-            .SelectMany(path => path.Value.EnumerateObject().Select(operation => operation.Name))
-            .Distinct();
+            .ToList();
 
-        Assert.Equal(["get"], operations);
+        Assert.NotEmpty(paths);
+        Assert.All(paths, path =>
+        {
+            Assert.StartsWith("/api/v1/wiki/", path.Name);
+            Assert.Equal(["get"], path.Value.EnumerateObject().Select(operation => operation.Name));
+        });
     }
 }

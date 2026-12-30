@@ -38,9 +38,9 @@ Once running:
 - Scalar API reference (interactive docs): `http://localhost:5000/scalar/v1`
 - Operational endpoints, outside `/api/v1`: `/health` (liveness), `/ready` (checks the database) and `/version`
 
-### Writes are off by default
+### CRUD is off by default
 
-There's no login yet, so the API only reads unless `Api__WritesEnabled=true` is set: without it the `POST`/`PUT`/`DELETE` routes don't exist (`405`, or `404` where there's nothing to read) and Scalar doesn't list them. `docker-compose.yml` and `launchSettings.json` turn it on for local use. Never turn it on in a public deployment.
+There's no login yet, so only the `GET`s of `/api/v1/wiki/*`, which are all the frontend uses, are exposed unless `Api__WritesEnabled=true` is set: without it the CRUD routes, reads included, don't exist (`404`) and Scalar doesn't list them. `/health`, `/ready` and `/version` are always there. `docker-compose.yml` and `launchSettings.json` turn it on for local use. Never turn it on in a public deployment.
 
 ## Production
 
@@ -54,7 +54,7 @@ Runs with `ASPNETCORE_ENVIRONMENT=Production`, plus:
 - `Database__MigrateAndSeedOnStartup=true` — every deploy/restart migrates and reseeds the database from `Seed/`, which currently doubles as the only content-update mechanism (no admin panel — see `project_overview.md` §10). The reload is one transaction: readers keep the old content until the new one is whole, and a broken file changes nothing. Without this setting, a deploy stops updating the content.
 - `OpenApi__Enabled=false` — `/openapi/v1.json` and Scalar are not served.
 
-`Api__WritesEnabled` isn't set there, so nobody can write and CORS only allows `GET` (see [Writes are off by default](#writes-are-off-by-default)). Revisit this once there's a real reason to (an admin panel, or write endpoints gaining auth).
+`Api__WritesEnabled` isn't set there, so only `/api/v1/wiki/*` is public and CORS only allows `GET` (see [CRUD is off by default](#crud-is-off-by-default)). Revisit this once there's a real reason to (an admin panel, or write endpoints gaining auth).
 
 These can be set by themselves, and when unset the first two follow the environment:
 
@@ -97,8 +97,8 @@ dotnet test tests/OnePieceMap.Tests
 
 `.github/workflows/tests.yml` runs on every push to `main` and on every pull request:
 
-- **API tests** — the command above.
-- **Production image** — builds the `Dockerfile`, starts it over an empty database and checks that the islands are there and that it only reads. It catches what the tests can't see, like a seed file left out of the image.
+- **API tests** — the command above, after a locked restore that fails on any package with a known vulnerability.
+- **Production image** — builds the `Dockerfile`, starts it over an empty database and checks that the islands are there and that only the wiki is public. It catches what the tests can't see, like a seed file left out of the image.
 
 Railway deploys every push to `main`, but only after these pass: **Wait for CI** is on in the service's settings ([docs](https://docs.railway.com/deployments/github-autodeploys)). A commit that fails is never deployed. That switch lives in Railway, not here: with it off, everything goes online at once.
 
@@ -123,6 +123,9 @@ one-map-interactive-api/
 ## Useful commands
 
 ```bash
+# After changing a package in the .csproj: updates src/packages.lock.json, which goes in the same commit
+dotnet restore src/OnePieceMap.Api.csproj
+
 # Add a new EF Core migration
 dotnet ef migrations add <MigrationName> --project src/OnePieceMap.Infrastructure --startup-project src/OnePieceMap.Api
 ```
