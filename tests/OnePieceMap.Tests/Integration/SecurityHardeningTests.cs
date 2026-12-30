@@ -133,6 +133,28 @@ public class SecurityHardeningTests(ApiFactoryFixture fixture)
         Assert.Equal("no-referrer", response.Headers.GetValues("Referrer-Policy").Single());
     }
 
+    [Theory]
+    [InlineData(false, "GET", true)]
+    [InlineData(false, "POST", false)]
+    [InlineData(false, "PUT", false)]
+    [InlineData(false, "DELETE", false)]
+    [InlineData(true, "POST", true)]
+    public async Task CorsPreflight_AllowsWriteMethodsOnlyWhenWritesAreEnabled(bool writesEnabled, string method, bool allowed)
+    {
+        await using var factory = fixture.CreateCustomFactory(new() { ["Api:WritesEnabled"] = writesEnabled.ToString() });
+        var client = factory.CreateClient();
+        using var request = new HttpRequestMessage(HttpMethod.Options, "/api/v1/sagas");
+        request.Headers.Add("Origin", "http://localhost:3000");
+        request.Headers.Add("Access-Control-Request-Method", method);
+
+        var response = await client.SendAsync(request);
+
+        Assert.Equal(HttpStatusCode.NoContent, response.StatusCode);
+        Assert.Equal("http://localhost:3000", response.Headers.GetValues("Access-Control-Allow-Origin").Single());
+        var methods = response.Headers.GetValues("Access-Control-Allow-Methods").SelectMany(value => value.Split(','));
+        Assert.Equal(allowed, methods.Contains(method));
+    }
+
     [Fact]
     public async Task OpenApi_CanBeTurnedOff()
     {

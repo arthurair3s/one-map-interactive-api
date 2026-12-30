@@ -47,20 +47,22 @@ There's no login yet, so the API only reads unless `Api__WritesEnabled=true` is 
 Deployed on [Railway](https://railway.app) (API + Postgres), auto-deploying from `main`:
 
 - API base URL: `https://api-production-15b3.up.railway.app/api/v1`
-- Scalar API reference: `https://api-production-15b3.up.railway.app/scalar/v1`
 - Consumed by the frontend at `https://one-map-interactive-web.vercel.app`
 
-Runs with `ASPNETCORE_ENVIRONMENT=Development` in production too — this is what triggers the automatic migrate-on-boot + reseed-from-`Seed/` behavior described above, which currently doubles as the only content-update mechanism (no admin panel — see `project_overview.md` §10). A side effect: the database is reloaded from the seed files on every deploy/restart, in one transaction (readers keep the old content until the new one is whole, and a broken file changes nothing), and Scalar stays publicly reachable, listing only reads: `Api__WritesEnabled` isn't set there, so nobody can write (see [Writes are off by default](#writes-are-off-by-default)). Revisit this once there's a real reason to (an admin panel, or write endpoints gaining auth).
+Runs with `ASPNETCORE_ENVIRONMENT=Production`, plus:
 
-The environment no longer has to be Development for that. These can be set by themselves, and when unset the first two follow the environment:
+- `Database__MigrateAndSeedOnStartup=true` — every deploy/restart migrates and reseeds the database from `Seed/`, which currently doubles as the only content-update mechanism (no admin panel — see `project_overview.md` §10). The reload is one transaction: readers keep the old content until the new one is whole, and a broken file changes nothing. Without this setting, a deploy stops updating the content.
+- `OpenApi__Enabled=false` — `/openapi/v1.json` and Scalar are not served.
+
+`Api__WritesEnabled` isn't set there, so nobody can write and CORS only allows `GET` (see [Writes are off by default](#writes-are-off-by-default)). Revisit this once there's a real reason to (an admin panel, or write endpoints gaining auth).
+
+These can be set by themselves, and when unset the first two follow the environment:
 
 | Variable | Effect |
 |---|---|
 | `Database__MigrateAndSeedOnStartup` | Migrates and re-seeds on startup |
 | `OpenApi__Enabled` | Serves `/openapi/v1.json` and Scalar (rate limited per IP) |
 | `Proxy__ClientIpHeader` | Header the rate limit reads the caller's address from, e.g. `X-Real-IP` on Railway. Only name one the proxy always overwrites. Unset: `X-Forwarded-For` |
-
-So production can move to `ASPNETCORE_ENVIRONMENT=Production` with `Database__MigrateAndSeedOnStartup=true` and `OpenApi__Enabled=false`. Without the first of the two, a deploy stops updating the content.
 
 Stop everything with:
 
