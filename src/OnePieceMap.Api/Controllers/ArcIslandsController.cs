@@ -16,7 +16,7 @@ public class ArcIslandsController(
     [ProducesResponseType(typeof(IEnumerable<ArcIslandDto>), StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status404NotFound)]
     public async Task<ActionResult<IEnumerable<ArcIslandDto>>> GetByArc(int arcId)
-        => Ok(await service.GetByArcAsync(arcId));
+        => Ok(await service.GetByArcAsync(arcId, HttpContext.RequestAborted));
 
     /// <summary>Links an island to an arc with a route order. The (arc, island) pair and the order must both be unique.</summary>
     [HttpPost]

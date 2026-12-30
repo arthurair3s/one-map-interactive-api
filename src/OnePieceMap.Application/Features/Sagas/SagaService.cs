@@ -8,24 +8,24 @@ namespace OnePieceMap.Application.Features.Sagas;
 
 public class SagaService(AppDbContext context)
 {
-    public async Task<PagedResult<SagaDto>> GetAllAsync(int page, int pageSize, string? locale = null)
+    public async Task<PagedResult<SagaDto>> GetAllAsync(int page, int pageSize, string? locale = null, CancellationToken ct = default)
     {
         var query = context.Sagas.OrderBy(s => s.Order);
 
-        var total = await query.CountAsync();
+        var total = await query.CountAsync(ct);
         var sagas = await query
             .Skip((page - 1) * pageSize)
             .Take(pageSize)
-            .ToListAsync();
+            .ToListAsync(ct);
 
         var items = sagas.Select(s => ToDto(s, locale));
 
         return new PagedResult<SagaDto> { Items = items, Total = total, Page = page, PageSize = pageSize };
     }
 
-    public async Task<SagaDto> GetByIdAsync(int id, string? locale = null)
+    public async Task<SagaDto> GetByIdAsync(int id, string? locale = null, CancellationToken ct = default)
     {
-        var saga = await context.Sagas.FindAsync(id)
+        var saga = await context.Sagas.FindAsync([id], ct)
             ?? throw new NotFoundException($"Saga {id} not found.");
 
         return ToDto(saga, locale);

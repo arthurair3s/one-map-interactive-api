@@ -1,4 +1,5 @@
 using System.Globalization;
+using System.Net;
 using System.Net.Sockets;
 using System.Threading.RateLimiting;
 using Microsoft.AspNetCore.HttpOverrides;
@@ -45,7 +46,7 @@ public static class ResilienceExtensions
             }
         });
 
-        // Query values the caller picks freely (?locale=, ?sagaId=) are part of the cache keys, so the
+        // Query values the caller picks freely (?sagaId=, ?arcId=) are part of the cache keys, so the
         // memory they can fill needs a ceiling. HybridCache reports each entry's size in bytes.
         services.AddMemoryCache();
         services.AddOptions<MemoryCacheOptions>().Configure<IOptions<CacheOptions>>((options, cache) =>
@@ -86,9 +87,10 @@ public static class ResilienceExtensions
         services.AddScoped<WikiCacheControlFilter>();
 
         services.AddRateLimiter(_ => { });
-        services.AddOptions<RateLimiterOptions>().Configure<IOptions<RateLimitingOptions>>((options, rateLimiting) =>
+        services.AddOptions<RateLimiterOptions>().Configure<IOptions<RateLimitingOptions>, IOptions<ProxyOptions>>((options, rateLimiting, proxy) =>
         {
             var rateLimitOptions = rateLimiting.Value;
+            var proxyOptions = proxy.Value;
 
             options.RejectionStatusCode = StatusCodes.Status429TooManyRequests;
 
@@ -136,10 +138,10 @@ public static class ResilienceExtensions
             });
 
             options.AddPolicy(ResiliencePolicies.WikiBoot, httpContext =>
-                CreateSlidingWindowPartition(httpContext, rateLimitOptions, rateLimitOptions.WikiBoot));
+                CreateSlidingWindowPartition(httpContext, proxyOptions, rateLimitOptions, rateLimitOptions.WikiBoot));
 
             options.AddPolicy(ResiliencePolicies.WikiDetails, httpContext =>
-                CreateSlidingWindowPartition(httpContext, rateLimitOptions, rateLimitOptions.WikiDetails));
+                CreateSlidingWindowPartition(httpContext, proxyOptions, rateLimitOptions, rateLimitOptions.WikiDetails));
         });
 
         return services;
@@ -195,8 +197,42 @@ public static class ResilienceExtensions
         return false;
     }
 
+    // Who the rate limit counts against.
+    public static string GetClientIp(HttpContext httpContext, ProxyOptions proxyOptions)
+    {
+        if (proxyOptions.TrustForwardedHeaders &&
+            !string.IsNullOrWhiteSpace(proxyOptions.ClientIpHeader) &&
+            httpContext.Request.Headers.TryGetValue(proxyOptions.ClientIpHeader, out var values) &&
+            values.Count == 1 &&
+            IPAddress.TryParse(values[0]?.Trim(), out var fromHeader))
+        {
+            return NormalizeIp(fromHeader);
+        }
+
+        return httpContext.Connection.RemoteIpAddress is { } remote ? NormalizeIp(remote) : "unknown";
+    }
+
+    // An IPv6 customer gets a whole /64 and can use a new address on every request, so the /64 counts as one caller.
+    private static string NormalizeIp(IPAddress address)
+    {
+        if (address.IsIPv4MappedToIPv6)
+        {
+            return address.MapToIPv4().ToString();
+        }
+
+        if (address.AddressFamily != AddressFamily.InterNetworkV6)
+        {
+            return address.ToString();
+        }
+
+        var bytes = address.GetAddressBytes();
+        Array.Clear(bytes, 8, 8);
+        return $"{new IPAddress(bytes)}/64";
+    }
+
     private static RateLimitPartition<string> CreateSlidingWindowPartition(
         HttpContext httpContext,
+        ProxyOptions proxyOptions,
         RateLimitingOptions rootOptions,
         SlidingWindowPolicyOptions policyOptions)
     {
@@ -205,8 +241,7 @@ public static class ResilienceExtensions
             return RateLimitPartition.GetNoLimiter("disabled");
         }
 
-        var clientIp = httpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
-        return RateLimitPartition.GetSlidingWindowLimiter(clientIp, _ => new SlidingWindowRateLimiterOptions
+        return RateLimitPartition.GetSlidingWindowLimiter(GetClientIp(httpContext, proxyOptions), _ => new SlidingWindowRateLimiterOptions
         {
             PermitLimit = policyOptions.PermitLimit,
             Window = TimeSpan.FromSeconds(policyOptions.WindowSeconds),

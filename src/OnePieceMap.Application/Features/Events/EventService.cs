@@ -9,23 +9,23 @@ namespace OnePieceMap.Application.Features.Events;
 
 public class EventService(AppDbContext context)
 {
-    public async Task<IEnumerable<EventDto>> GetAllAsync(int arcIslandId, string? locale = null)
+    public async Task<IEnumerable<EventDto>> GetAllAsync(int arcIslandId, string? locale = null, CancellationToken ct = default)
     {
-        await EnsureArcIslandExistsAsync(arcIslandId);
+        await EnsureArcIslandExistsAsync(arcIslandId, ct);
 
         var events = await context.Events
             .Where(e => e.ArcIslandId == arcIslandId)
             .OrderBy(e => e.Order)
-            .ToListAsync();
+            .ToListAsync(ct);
 
         return events.Select(e => ToDto(e, locale));
     }
 
-    public async Task<EventDetailDto> GetByIdAsync(int id, string? locale = null)
+    public async Task<EventDetailDto> GetByIdAsync(int id, string? locale = null, CancellationToken ct = default)
     {
         var ev = await context.Events
             .Include(e => e.Participants)
-            .FirstOrDefaultAsync(e => e.Id == id)
+            .FirstOrDefaultAsync(e => e.Id == id, ct)
             ?? throw new NotFoundException($"Event {id} not found.");
 
         return new EventDetailDto(
@@ -87,9 +87,9 @@ public class EventService(AppDbContext context)
         await context.SaveChangesAsync();
     }
 
-    private async Task EnsureArcIslandExistsAsync(int arcIslandId)
+    private async Task EnsureArcIslandExistsAsync(int arcIslandId, CancellationToken ct = default)
     {
-        var exists = await context.ArcIslands.AnyAsync(ai => ai.Id == arcIslandId);
+        var exists = await context.ArcIslands.AnyAsync(ai => ai.Id == arcIslandId, ct);
         if (!exists)
         {
             throw new NotFoundException($"ArcIsland {arcIslandId} not found.");

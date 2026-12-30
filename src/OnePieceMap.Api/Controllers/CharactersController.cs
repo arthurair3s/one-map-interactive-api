@@ -22,14 +22,14 @@ public class CharactersController(
         [FromQuery, Range(1, Paging.LastPage)] int page = 1,
         [FromQuery, Range(1, Paging.LargestSize)] int pageSize = 20,
         [FromQuery] string? locale = null)
-        => Ok(await service.GetAllAsync(page, pageSize, locale));
+        => Ok(await service.GetAllAsync(page, pageSize, locale, HttpContext.RequestAborted));
 
     /// <summary>Gets a single character's base data (name, slug) — not version-specific. Accepts <c>?locale=</c> (default <c>en</c>) — RN12.</summary>
     [HttpGet("{id:int}")]
     [ProducesResponseType(typeof(CharacterDto), StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status404NotFound)]
     public async Task<ActionResult<CharacterDto>> GetById(int id, [FromQuery] string? locale = null)
-        => Ok(await service.GetByIdAsync(id, locale));
+        => Ok(await service.GetByIdAsync(id, locale, HttpContext.RequestAborted));
 
     /// <summary>Creates a character. Slug must be unique.</summary>
     [HttpPost]

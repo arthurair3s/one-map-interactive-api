@@ -1,6 +1,8 @@
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
+using Microsoft.AspNetCore.TestHost;
 using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
 using Testcontainers.PostgreSql;
 
 namespace OnePieceMap.Tests.Integration;
@@ -44,6 +46,28 @@ public class ApiFactoryFixture : IAsyncLifetime
 
         await postgres.DisposeAsync();
     }
+
+    // An API of the test's own, for settings or services the shared ones don't have. Whoever asks disposes of it.
+    public WebApplicationFactory<Program> CreateCustomFactory(
+        Dictionary<string, string?> settings,
+        Action<IServiceCollection>? configureServices = null,
+        string environment = "Development") =>
+        new WebApplicationFactory<Program>().WithWebHostBuilder(builder =>
+        {
+            builder.UseEnvironment(environment);
+            builder.ConfigureAppConfiguration((_, config) =>
+            {
+                var merged = new Dictionary<string, string?>(settings);
+                merged.TryAdd("ConnectionStrings:DefaultConnection", ConnectionString);
+                merged.TryAdd("Cors:AllowedOrigins:0", "http://localhost:3000");
+                config.AddInMemoryCollection(merged);
+            });
+
+            if (configureServices is not null)
+            {
+                builder.ConfigureTestServices(configureServices);
+            }
+        });
 
     private WebApplicationFactory<Program> CreateFactory(Dictionary<string, string?> settings) =>
         new WebApplicationFactory<Program>().WithWebHostBuilder(builder =>

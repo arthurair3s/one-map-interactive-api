@@ -9,15 +9,15 @@ namespace OnePieceMap.Application.Features.CharacterVersions;
 
 public class CharacterVersionService(AppDbContext context)
 {
-    public async Task<IEnumerable<CharacterVersionDto>> GetByCharacterAsync(int characterId, string? locale = null)
+    public async Task<IEnumerable<CharacterVersionDto>> GetByCharacterAsync(int characterId, string? locale = null, CancellationToken ct = default)
     {
-        await EnsureCharacterExistsAsync(characterId);
+        await EnsureCharacterExistsAsync(characterId, ct);
 
         var versions = await context.CharacterVersions
             .Include(cv => cv.Faction)
             .Where(cv => cv.CharacterId == characterId)
             .OrderBy(cv => cv.Arc.GlobalOrder)
-            .ToListAsync();
+            .ToListAsync(ct);
 
         return versions.Select(v => ToDto(v, locale));
     }
@@ -82,13 +82,26 @@ public class CharacterVersionService(AppDbContext context)
         var activeArc = await context.Arcs.FindAsync([activeArcId], ct)
             ?? throw new NotFoundException($"Arc {activeArcId} not found.");
 
-        var version = await context.CharacterVersions
-            .Include(cv => cv.Faction)
-            .Where(cv => cv.CharacterId == characterId && cv.Arc.GlobalOrder <= activeArc.GlobalOrder)
-            .OrderByDescending(cv => cv.Arc.GlobalOrder)
-            .FirstOrDefaultAsync(ct);
+        var effective = await GetEffectiveVersionsAsync([characterId], activeArc.GlobalOrder, ct);
 
-        return version is null ? null : ToDto(version, locale);
+        return effective.TryGetValue(characterId, out var version) ? ToDto(version, locale) : null;
+    }
+
+    // RN05 for many characters in a single query, by character id, with Character, Arc and Faction loaded.
+    // Those not yet introduced are left out.
+    public async Task<IReadOnlyDictionary<int, CharacterVersion>> GetEffectiveVersionsAsync(
+        IReadOnlyCollection<int> characterIds, int activeGlobalOrder, CancellationToken ct = default)
+    {
+        var versions = await context.CharacterVersions
+            .Include(cv => cv.Character)
+            .Include(cv => cv.Arc)
+            .Include(cv => cv.Faction)
+            .Where(cv => characterIds.Contains(cv.CharacterId) && cv.Arc.GlobalOrder <= activeGlobalOrder)
+            .ToListAsync(ct);
+
+        return versions
+            .GroupBy(cv => cv.CharacterId)
+            .ToDictionary(own => own.Key, own => own.MaxBy(cv => cv.Arc.GlobalOrder)!);
     }
 
     public async Task DeleteAsync(int id)
@@ -107,9 +120,9 @@ public class CharacterVersionService(AppDbContext context)
         await context.SaveChangesAsync();
     }
 
-    private async Task EnsureCharacterExistsAsync(int characterId)
+    private async Task EnsureCharacterExistsAsync(int characterId, CancellationToken ct = default)
     {
-        var exists = await context.Characters.AnyAsync(c => c.Id == characterId);
+        var exists = await context.Characters.AnyAsync(c => c.Id == characterId, ct);
         if (!exists)
         {
             throw new NotFoundException($"Character {characterId} not found.");

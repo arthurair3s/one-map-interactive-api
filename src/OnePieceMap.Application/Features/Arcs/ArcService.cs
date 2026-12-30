@@ -8,7 +8,7 @@ namespace OnePieceMap.Application.Features.Arcs;
 
 public class ArcService(AppDbContext context)
 {
-    public async Task<IEnumerable<ArcDto>> GetAllAsync(int? sagaId, string? locale = null)
+    public async Task<IEnumerable<ArcDto>> GetAllAsync(int? sagaId, string? locale = null, CancellationToken ct = default)
     {
         var query = context.Arcs.AsQueryable();
 
@@ -17,14 +17,14 @@ public class ArcService(AppDbContext context)
             query = query.Where(a => a.SagaId == sagaId);
         }
 
-        var arcs = await query.OrderBy(a => a.GlobalOrder).ToListAsync();
+        var arcs = await query.OrderBy(a => a.GlobalOrder).ToListAsync(ct);
 
         return arcs.Select(a => ToDto(a, locale));
     }
 
-    public async Task<ArcDto> GetByIdAsync(int id, string? locale = null)
+    public async Task<ArcDto> GetByIdAsync(int id, string? locale = null, CancellationToken ct = default)
     {
-        var arc = await context.Arcs.FindAsync(id)
+        var arc = await context.Arcs.FindAsync([id], ct)
             ?? throw new NotFoundException($"Arc {id} not found.");
 
         return ToDto(arc, locale);

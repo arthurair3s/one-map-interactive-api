@@ -24,14 +24,14 @@ public class IslandsController(
         [FromQuery, Range(1, Paging.LastPage)] int page = 1,
         [FromQuery, Range(1, Paging.LargestSize)] int pageSize = 20,
         [FromQuery] string? locale = null)
-        => Ok(await service.GetAllAsync(page, pageSize, locale));
+        => Ok(await service.GetAllAsync(page, pageSize, locale, HttpContext.RequestAborted));
 
     /// <summary>Gets a single island by id (raw data, no arc context). Accepts <c>?locale=</c> (default <c>en</c>) — RN12.</summary>
     [HttpGet("{id:int}")]
     [ProducesResponseType(typeof(IslandDto), StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status404NotFound)]
     public async Task<ActionResult<IslandDto>> GetById(int id, [FromQuery] string? locale = null)
-        => Ok(await service.GetByIdAsync(id, locale));
+        => Ok(await service.GetByIdAsync(id, locale, HttpContext.RequestAborted));
 
     /// <summary>Gets an island's description, events and present characters (RN05-resolved) for a specific arc — RN08. Accepts <c>?locale=</c> (default <c>en</c>) — RN12.</summary>
     [HttpGet("{id:int}/details")]

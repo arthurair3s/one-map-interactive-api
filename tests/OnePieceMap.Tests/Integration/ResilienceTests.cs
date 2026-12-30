@@ -1,17 +1,12 @@
-using System.Data.Common;
 using System.Net;
 using System.Net.Http.Json;
-using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Controllers;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.AspNetCore.RateLimiting;
 using Microsoft.AspNetCore.Routing;
-using Microsoft.AspNetCore.TestHost;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.EntityFrameworkCore.Diagnostics;
 using Microsoft.Extensions.Caching.Memory;
-using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
 using Npgsql;
@@ -28,24 +23,7 @@ public class ResilienceTests(ApiFactoryFixture fixture)
     private WebApplicationFactory<Program> CreateCustomFactory(
         Dictionary<string, string?> settings,
         Action<IServiceCollection>? configureServices = null) =>
-        new WebApplicationFactory<Program>().WithWebHostBuilder(builder =>
-        {
-            builder.UseEnvironment("Development");
-            builder.ConfigureAppConfiguration((_, config) =>
-            {
-                var merged = new Dictionary<string, string?>(settings)
-                {
-                    ["ConnectionStrings:DefaultConnection"] = fixture.ConnectionString,
-                    ["Cors:AllowedOrigins:0"] = "http://localhost:3000",
-                };
-                config.AddInMemoryCollection(merged);
-            });
-
-            if (configureServices is not null)
-            {
-                builder.ConfigureTestServices(configureServices);
-            }
-        });
+        fixture.CreateCustomFactory(settings, configureServices);
 
     [Fact]
     public async Task RateLimit_ExceedingWikiBootLimit_Returns429WithRetryAfterProblemDetailsAndCors()
@@ -464,39 +442,5 @@ public class ResilienceTests(ApiFactoryFixture fixture)
 
         public ValueTask InvalidateByTagAsync(string tag, CancellationToken ct = default)
             => ValueTask.CompletedTask;
-    }
-
-    private sealed class FaultingDbInterceptor : DbCommandInterceptor
-    {
-        private int _commandCount;
-
-        public bool ShouldFail { get; set; }
-
-        public bool ShouldHang { get; set; }
-
-        public int CommandCount => Volatile.Read(ref _commandCount);
-
-        public void ResetCount() => Interlocked.Exchange(ref _commandCount, 0);
-
-        public override async ValueTask<InterceptionResult<DbDataReader>> ReaderExecutingAsync(
-            DbCommand command,
-            CommandEventData eventData,
-            InterceptionResult<DbDataReader> result,
-            CancellationToken cancellationToken = default)
-        {
-            Interlocked.Increment(ref _commandCount);
-
-            if (ShouldFail)
-            {
-                throw new NpgsqlException("Simulated transient PostgreSQL outage");
-            }
-
-            if (ShouldHang)
-            {
-                await Task.Delay(Timeout.Infinite, cancellationToken);
-            }
-
-            return await base.ReaderExecutingAsync(command, eventData, result, cancellationToken);
-        }
     }
 }

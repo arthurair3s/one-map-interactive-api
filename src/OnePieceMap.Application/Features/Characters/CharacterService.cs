@@ -8,24 +8,24 @@ namespace OnePieceMap.Application.Features.Characters;
 
 public class CharacterService(AppDbContext context)
 {
-    public async Task<PagedResult<CharacterDto>> GetAllAsync(int page, int pageSize, string? locale = null)
+    public async Task<PagedResult<CharacterDto>> GetAllAsync(int page, int pageSize, string? locale = null, CancellationToken ct = default)
     {
         var query = context.Characters.OrderBy(c => c.Name);
 
-        var total = await query.CountAsync();
+        var total = await query.CountAsync(ct);
         var characters = await query
             .Skip((page - 1) * pageSize)
             .Take(pageSize)
-            .ToListAsync();
+            .ToListAsync(ct);
 
         var items = characters.Select(c => ToDto(c, locale));
 
         return new PagedResult<CharacterDto> { Items = items, Total = total, Page = page, PageSize = pageSize };
     }
 
-    public async Task<CharacterDto> GetByIdAsync(int id, string? locale = null)
+    public async Task<CharacterDto> GetByIdAsync(int id, string? locale = null, CancellationToken ct = default)
     {
-        var character = await context.Characters.FindAsync(id)
+        var character = await context.Characters.FindAsync([id], ct)
             ?? throw new NotFoundException($"Character {id} not found.");
 
         return ToDto(character, locale);

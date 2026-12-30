@@ -30,7 +30,7 @@ This starts:
 - **postgres** — PostgreSQL 17, exposed on host port `5435` by default (`POSTGRES_PORT` in `.env`)
 - **api** — the backend, exposed on host port `5000` by default (`API_PORT` in `.env`)
 
-On startup (Development environment only), the API automatically applies pending EF Core migrations and re-seeds the database from `src/OnePieceMap.Infrastructure/Seed/` — `characters.json`, `factions.json` and one file per saga under `sagas/` (the seed clears and reloads everything each time, in one transaction, so IDs never drift between runs).
+On startup (in the Development environment, or with `Database__MigrateAndSeedOnStartup=true`), the API automatically applies pending EF Core migrations and re-seeds the database from `src/OnePieceMap.Infrastructure/Seed/` — `characters.json`, `factions.json` and one file per saga under `sagas/` (the seed clears and reloads everything each time, in one transaction, so IDs never drift between runs).
 
 Once running:
 
@@ -52,6 +52,16 @@ Deployed on [Railway](https://railway.app) (API + Postgres), auto-deploying from
 
 Runs with `ASPNETCORE_ENVIRONMENT=Development` in production too — this is what triggers the automatic migrate-on-boot + reseed-from-`Seed/` behavior described above, which currently doubles as the only content-update mechanism (no admin panel — see `project_overview.md` §10). A side effect: the database is reloaded from the seed files on every deploy/restart, in one transaction (readers keep the old content until the new one is whole, and a broken file changes nothing), and Scalar stays publicly reachable, listing only reads: `Api__WritesEnabled` isn't set there, so nobody can write (see [Writes are off by default](#writes-are-off-by-default)). Revisit this once there's a real reason to (an admin panel, or write endpoints gaining auth).
 
+The environment no longer has to be Development for that. These can be set by themselves, and when unset the first two follow the environment:
+
+| Variable | Effect |
+|---|---|
+| `Database__MigrateAndSeedOnStartup` | Migrates and re-seeds on startup |
+| `OpenApi__Enabled` | Serves `/openapi/v1.json` and Scalar (rate limited per IP) |
+| `Proxy__ClientIpHeader` | Header the rate limit reads the caller's address from, e.g. `X-Real-IP` on Railway. Only name one the proxy always overwrites. Unset: `X-Forwarded-For` |
+
+So production can move to `ASPNETCORE_ENVIRONMENT=Production` with `Database__MigrateAndSeedOnStartup=true` and `OpenApi__Enabled=false`. Without the first of the two, a deploy stops updating the content.
+
 Stop everything with:
 
 ```bash
@@ -70,7 +80,7 @@ dotnet restore
 dotnet run --project OnePieceMap.Api.csproj
 ```
 
-Migrations and seeding also run automatically on startup in Development.
+Migrations and seeding also run automatically on startup in Development (see `Database__MigrateAndSeedOnStartup` under Production).
 
 ## Running tests
 

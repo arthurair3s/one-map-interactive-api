@@ -50,4 +50,15 @@ public class LocaleResolverTests
 
         Assert.Equal("Fuscia Village", result);
     }
+
+    [Theory]
+    [InlineData("pt", "pt")]
+    [InlineData(" PT ", "pt")]
+    [InlineData("en", "en")]
+    [InlineData("pt-br", "en")]
+    [InlineData("evil-xyz", "en")]
+    [InlineData("  ", "en")]
+    [InlineData(null, "en")]
+    public void Normalize_AlwaysGivesASupportedLocale(string? locale, string expected)
+        => Assert.Equal(expected, LocaleResolver.Normalize(locale));
 }

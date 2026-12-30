@@ -1,6 +1,7 @@
 using System.Globalization;
 using Microsoft.AspNetCore.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.WebUtilities;
 using Microsoft.Extensions.Options;
 using OnePieceMap.Api.Resilience;
 using OnePieceMap.Application.Common.Exceptions;
@@ -27,6 +28,11 @@ public class AppExceptionHandler(
                 StatusCodes.Status504GatewayTimeout,
                 "Gateway Timeout",
                 "The database request timed out."),
+            // What Kestrel refuses while the body is being read, like one over the size limit (413).
+            BadHttpRequestException badRequest => (
+                badRequest.StatusCode,
+                ReasonPhrases.GetReasonPhrase(badRequest.StatusCode),
+                "The request could not be read."),
             _ => (0, string.Empty, string.Empty)
         };
 
@@ -43,7 +49,9 @@ public class AppExceptionHandler(
 
         httpContext.Response.StatusCode = statusCode;
 
-        return await problemDetailsService.TryWriteAsync(new ProblemDetailsContext
+        // The answer is this status even when there's no body to go with it: ProblemDetails can't be written for an
+        // "Accept: text/html", and returning false would hand the exception over to the developer page.
+        await problemDetailsService.TryWriteAsync(new ProblemDetailsContext
         {
             HttpContext = httpContext,
             Exception = exception,
@@ -54,5 +62,7 @@ public class AppExceptionHandler(
                 Detail = detail
             }
         });
+
+        return true;
     }
 }
