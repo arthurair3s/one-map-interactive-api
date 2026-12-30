@@ -29,6 +29,10 @@ builder.WebHost.ConfigureKestrel(options =>
     options.Limits.MaxRequestBodySize = 1_048_576;
 });
 
+// Writes are closed unless turned on, whatever the environment: there's no login yet (see README).
+// Read once, and only when the options below are built, so configuration added during Build() (tests) counts.
+var writesEnabled = new Lazy<bool>(() => builder.Configuration.GetValue("Api:WritesEnabled", defaultValue: false));
+
 builder.Services.AddRouting(options => options.LowercaseUrls = true);
 
 builder.Services.AddControllers(options =>
@@ -36,9 +40,8 @@ builder.Services.AddControllers(options =>
     options.Conventions.Add(new RoutePrefixConvention("api/v1"));
     options.Conventions.Add(new DefaultReadRateLimitingConvention());
 
-    // Fechada por padrão, e não por ambiente: a produção também roda como Development (README).
     // Quem precisa escrever (dev local, testes) liga com Api__WritesEnabled=true.
-    if (!builder.Configuration.GetValue("Api:WritesEnabled", defaultValue: false))
+    if (!writesEnabled.Value)
     {
         options.Conventions.Add(new ReadOnlyConvention());
     }
@@ -78,8 +81,16 @@ builder.Services.AddCors(options =>
     {
         policy.WithOrigins(corsOrigins)
             .AllowAnyHeader()
-            .AllowAnyMethod()
             .WithExposedHeaders("Retry-After");
+
+        if (writesEnabled.Value)
+        {
+            policy.AllowAnyMethod();
+        }
+        else
+        {
+            policy.WithMethods("GET");
+        }
     });
 });
 
