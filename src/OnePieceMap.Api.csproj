@@ -7,6 +7,11 @@
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <!-- Only Api/Controllers get XML <summary> docs (for Scalar); DTOs/Services aren't required to. -->
     <NoWarn>$(NoWarn);CS1591</NoWarn>
+    <!-- packages.lock.json pins every package, direct or not. The Dockerfile and the CI restore in locked mode,
+         which fails if it's out of date: a plain `dotnet restore` updates it. -->
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <!-- A package with a known vulnerability, of any severity, direct or not, stops the restore. -->
+    <WarningsAsErrors>$(WarningsAsErrors);NU1901;NU1902;NU1903;NU1904</WarningsAsErrors>
   </PropertyGroup>
 
   <ItemGroup>

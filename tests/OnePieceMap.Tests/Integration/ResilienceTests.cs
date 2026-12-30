@@ -332,11 +332,14 @@ public class ResilienceTests(ApiFactoryFixture fixture)
     }
 
     [Fact]
-    public void EveryRead_HasTheExpectedRateLimitPolicy()
+    public async Task EveryRead_HasTheExpectedRateLimitPolicy()
     {
-        var reads = fixture.PublicApi.Services.GetRequiredService<EndpointDataSource>().Endpoints
+        // With the CRUD on: its reads only exist there.
+        await using var factory = CreateCustomFactory(new() { ["Api:WritesEnabled"] = "true" });
+        var reads = factory.Services.GetRequiredService<EndpointDataSource>().Endpoints
             .OfType<RouteEndpoint>()
             .Where(e => e.Metadata.GetMetadata<ControllerActionDescriptor>() is not null)
+            .Where(e => e.Metadata.GetMetadata<HttpMethodMetadata>()!.HttpMethods.Contains("GET"))
             .ToDictionary(
                 e => e.RoutePattern.RawText!.TrimStart('/').ToLowerInvariant(),
                 e => e.Metadata.GetMetadata<EnableRateLimitingAttribute>()?.PolicyName);
