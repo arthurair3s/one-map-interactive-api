@@ -45,7 +45,7 @@ public class IslandsController(
             return invalid;
         }
 
-        return Ok(await wikiService.GetIslandDetailsAsync(id, arcId!.Value, locale));
+        return Ok(await wikiService.GetIslandDetailsAsync(id, arcId!.Value, locale, HttpContext.RequestAborted));
     }
 
     /// <summary>Creates an island. Name must be unique.</summary>

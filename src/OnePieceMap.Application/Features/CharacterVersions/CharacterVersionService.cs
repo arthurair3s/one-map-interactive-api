@@ -76,16 +76,17 @@ public class CharacterVersionService(AppDbContext context)
 
     // RN05: the version shown for (character, activeArc) is the one whose Arc.GlobalOrder
     // is the largest value <= the active arc's GlobalOrder. Null means not yet introduced.
-    public async Task<CharacterVersionDto?> GetEffectiveVersionAsync(int characterId, int activeArcId, string? locale = null)
+    public async Task<CharacterVersionDto?> GetEffectiveVersionAsync(
+        int characterId, int activeArcId, string? locale = null, CancellationToken ct = default)
     {
-        var activeArc = await context.Arcs.FindAsync(activeArcId)
+        var activeArc = await context.Arcs.FindAsync([activeArcId], ct)
             ?? throw new NotFoundException($"Arc {activeArcId} not found.");
 
         var version = await context.CharacterVersions
             .Include(cv => cv.Faction)
             .Where(cv => cv.CharacterId == characterId && cv.Arc.GlobalOrder <= activeArc.GlobalOrder)
             .OrderByDescending(cv => cv.Arc.GlobalOrder)
-            .FirstOrDefaultAsync();
+            .FirstOrDefaultAsync(ct);
 
         return version is null ? null : ToDto(version, locale);
     }
