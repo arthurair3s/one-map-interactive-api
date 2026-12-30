@@ -15,7 +15,7 @@ public class WikiController(WikiService service) : ControllerBase
     public async Task<ActionResult<IEnumerable<WikiSagaDto>>> GetSagas([FromQuery] string? locale = null)
         => Ok(await service.GetSagasAsync(locale));
 
-    /// <summary>Lean arc list ({id, name, order}) for the arc selector, optionally filtered by saga. Accepts <c>?locale=</c> (default <c>en</c>) — RN12.</summary>
+    /// <summary>Lean arc list ({id, name, slug, order, globalOrder, sagaId, sagaName, sagaSlug, sagaOrder}) for the arc selector and timeline, optionally filtered by saga. Accepts <c>?locale=</c> (default <c>en</c>) — RN12.</summary>
     [HttpGet("arcs")]
     [ProducesResponseType(typeof(IEnumerable<WikiArcDto>), StatusCodes.Status200OK)]
     public async Task<ActionResult<IEnumerable<WikiArcDto>>> GetArcs([FromQuery] int? sagaId = null, [FromQuery] string? locale = null)

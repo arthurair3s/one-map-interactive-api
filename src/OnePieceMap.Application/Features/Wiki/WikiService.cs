@@ -20,7 +20,7 @@ public class WikiService(AppDbContext context, CharacterVersionService character
 
     public async Task<IEnumerable<WikiArcDto>> GetArcsAsync(int? sagaId, string? locale = null)
     {
-        var query = context.Arcs.AsQueryable();
+        var query = context.Arcs.Include(a => a.Saga).AsQueryable();
 
         if (sagaId is not null)
         {
@@ -32,7 +32,8 @@ public class WikiService(AppDbContext context, CharacterVersionService character
         var arcs = await query.OrderBy(a => a.GlobalOrder).ToListAsync();
 
         return arcs.Select(a => new WikiArcDto(
-            a.Id, LocaleResolver.Resolve(a.Name, a.Translations, locale, t => t.Name), a.Slug, a.Order, a.GlobalOrder));
+            a.Id, LocaleResolver.Resolve(a.Name, a.Translations, locale, t => t.Name), a.Slug, a.Order, a.GlobalOrder,
+            a.SagaId, LocaleResolver.Resolve(a.Saga.Name, a.Saga.Translations, locale, t => t.Name), a.Saga.Slug, a.Saga.Order));
     }
 
     // RN11: the map loads every island ever revealed in one shot (no arcId filter), each

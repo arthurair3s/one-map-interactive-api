@@ -93,6 +93,24 @@ public class CriticalEndpointsTests(ApiFactoryFixture fixture)
         Assert.Equal(HttpStatusCode.NotFound, response.StatusCode);
     }
 
+    [Fact]
+    public async Task GetArcs_ReturnsPopulatedSagaFields()
+    {
+        var client = fixture.CreateClient();
+
+        var arcs = await client.GetFromJsonAsync<List<WikiArcDto>>("/api/v1/wiki/arcs?locale=pt");
+
+        Assert.NotNull(arcs);
+        Assert.NotEmpty(arcs);
+        Assert.All(arcs, arc =>
+        {
+            Assert.True(arc.SagaId > 0);
+            Assert.False(string.IsNullOrWhiteSpace(arc.SagaName));
+            Assert.False(string.IsNullOrWhiteSpace(arc.SagaSlug));
+            Assert.True(arc.SagaOrder > 0);
+        });
+    }
+
     // RN13: the credit survives the jsonb round trip, and clearing the image takes both away
     // from the public payload (the takedown path).
     [Fact]

@@ -429,4 +429,82 @@ public class WikiServiceTests
         await Assert.ThrowsAsync<NotFoundException>(
             () => service.GetSagaDetailsBySlugAsync("does-not-exist", arcs[0].Id));
     }
+
+    private static async Task<(WikiService Service, Saga FirstSaga, Saga SecondSaga)> SeedArcsAcrossSagasAsync()
+    {
+        var context = TestDbContextFactory.Create();
+
+        var eastBlue = new Saga
+        {
+            Name = "East Blue", Slug = "east-blue", Order = 1,
+            Translations = new() { ["pt"] = new SagaTranslation("East Blue (PT)") }
+        };
+        var alabasta = new Saga
+        {
+            Name = "Alabasta", Slug = "alabasta", Order = 2,
+            Translations = new() { ["pt"] = new SagaTranslation("Alabasta (PT)") }
+        };
+        context.Sagas.AddRange(eastBlue, alabasta);
+        await context.SaveChangesAsync();
+
+        context.Arcs.AddRange(
+            new Arc
+            {
+                SagaId = alabasta.Id, Name = "Reverse Mountain", Slug = "reverse-mountain", Order = 1, GlobalOrder = 7,
+                Translations = new() { ["pt"] = new ArcTranslation("Montanha Reversa") }
+            },
+            new Arc
+            {
+                SagaId = eastBlue.Id, Name = "Romance Dawn", Slug = "romance-dawn", Order = 1, GlobalOrder = 1,
+                Translations = new() { ["pt"] = new ArcTranslation("Romance Dawn (PT)") }
+            },
+            new Arc
+            {
+                SagaId = eastBlue.Id, Name = "Orange Town", Slug = "orange-town", Order = 2, GlobalOrder = 2
+            });
+        await context.SaveChangesAsync();
+
+        var service = new WikiService(context, new CharacterVersionService(context));
+        return (service, eastBlue, alabasta);
+    }
+
+    [Fact]
+    public async Task GetArcs_IncludesSagaMetadata_OrderedByGlobalOrderAcrossSagas()
+    {
+        var (service, eastBlue, alabasta) = await SeedArcsAcrossSagasAsync();
+
+        var arcs = (await service.GetArcsAsync(sagaId: null)).ToArray();
+
+        Assert.Equal([1, 2, 7], arcs.Select(a => a.GlobalOrder));
+        Assert.Equal(["romance-dawn", "orange-town", "reverse-mountain"], arcs.Select(a => a.Slug));
+        Assert.Equal([eastBlue.Id, eastBlue.Id, alabasta.Id], arcs.Select(a => a.SagaId));
+        Assert.Equal(["East Blue", "East Blue", "Alabasta"], arcs.Select(a => a.SagaName));
+        Assert.Equal(["east-blue", "east-blue", "alabasta"], arcs.Select(a => a.SagaSlug));
+        Assert.Equal([1, 1, 2], arcs.Select(a => a.SagaOrder));
+    }
+
+    [Fact]
+    public async Task GetArcs_WithLocale_ResolvesArcAndSagaNames()
+    {
+        var (service, _, _) = await SeedArcsAcrossSagasAsync();
+
+        var arcs = (await service.GetArcsAsync(sagaId: null, locale: "pt")).ToArray();
+
+        var reverseMountain = arcs.Single(a => a.Slug == "reverse-mountain");
+        Assert.Equal("Montanha Reversa", reverseMountain.Name);
+        Assert.Equal("Alabasta (PT)", reverseMountain.SagaName);
+        Assert.Equal("alabasta", reverseMountain.SagaSlug);
+    }
+
+    [Fact]
+    public async Task GetArcs_WithSagaId_FiltersToThatSaga()
+    {
+        var (service, _, alabasta) = await SeedArcsAcrossSagasAsync();
+
+        var arcs = (await service.GetArcsAsync(sagaId: alabasta.Id)).ToArray();
+
+        Assert.Single(arcs);
+        Assert.Equal("reverse-mountain", arcs[0].Slug);
+        Assert.Equal(alabasta.Id, arcs[0].SagaId);
+    }
 }
