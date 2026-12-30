@@ -1,9 +1,10 @@
 using FluentValidation;
 using Microsoft.AspNetCore.Diagnostics.HealthChecks;
-using Microsoft.AspNetCore.HttpOverrides;
 using Microsoft.EntityFrameworkCore;
 using OnePieceMap.Api.Conventions;
 using OnePieceMap.Api.Middleware;
+using OnePieceMap.Api.Resilience;
+using OnePieceMap.Application.Common.Resilience;
 using OnePieceMap.Application.Features.ArcIslands;
 using OnePieceMap.Application.Features.Arcs;
 using OnePieceMap.Application.Features.CharacterVersions;
@@ -26,6 +27,7 @@ builder.Services.AddRouting(options => options.LowercaseUrls = true);
 builder.Services.AddControllers(options =>
 {
     options.Conventions.Add(new RoutePrefixConvention("api/v1"));
+    options.Conventions.Add(new DefaultReadRateLimitingConvention());
 
     // Fechada por padrão, e não por ambiente: a produção também roda como Development (README).
     // Quem precisa escrever (dev local, testes) liga com Api__WritesEnabled=true.
@@ -40,6 +42,7 @@ builder.Services.AddValidatorsFromAssemblyContaining<Program>();
 builder.Services.AddExceptionHandler<AppExceptionHandler>();
 builder.Services.AddProblemDetails();
 builder.Services.AddOpenApi();
+builder.Services.AddApiResilience(builder.Configuration);
 
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
@@ -66,7 +69,8 @@ builder.Services.AddCors(options =>
     {
         policy.WithOrigins(corsOrigins)
             .AllowAnyHeader()
-            .AllowAnyMethod();
+            .AllowAnyMethod()
+            .WithExposedHeaders("Retry-After");
     });
 });
 
@@ -83,31 +87,16 @@ if (app.Environment.IsDevelopment())
 
     var seedDirectory = Path.Combine(AppContext.BaseDirectory, "OnePieceMap.Infrastructure", "Seed");
     await new SeedRunner(db).RunAsync(seedDirectory);
+
+    var wikiPipeline = scope.ServiceProvider.GetRequiredService<IWikiReadPipeline>();
+    await wikiPipeline.InvalidateByTagAsync(ResiliencePolicies.WikiCacheTag);
 }
 
 app.UseExceptionHandler();
 
-// Honra X-Forwarded-Proto de um proxy reverso na frente (Railway, Traefik em cluster
-// k8s) — sem isso, UseHttpsRedirection abaixo vê todo request como http mesmo quando o
-// proxy já terminou TLS, e tenta redirecionar de novo.
-app.UseForwardedHeaders(new ForwardedHeadersOptions
-{
-    ForwardedHeaders = ForwardedHeaders.XForwardedFor | ForwardedHeaders.XForwardedProto,
-});
-
-// /health não depende de nada além do processo estar de pé (liveness). /ready roda os
-// health checks marcados "ready" (hoje só o banco) — ver DatabaseHealthCheck.
-app.MapHealthChecks("/health", new HealthCheckOptions { Predicate = _ => false });
-app.MapHealthChecks("/ready", new HealthCheckOptions { Predicate = check => check.Tags.Contains("ready") });
-
-// Nome/ambiente/versão vêm de configuração (env vars App__Name / App__Env / App__Version)
-// para dar pra inspecionar qual imagem está no ar sem precisar de acesso ao cluster.
-app.MapGet("/version", (IConfiguration config) => Results.Ok(new
-{
-    name = config["App:Name"] ?? "one-map-interactive-api",
-    env = config["App:Env"] ?? app.Environment.EnvironmentName,
-    version = config["App:Version"] ?? "dev",
-}));
+// Honra X-Forwarded-For/X-Forwarded-Proto de um proxy reverso na frente (Railway, Cloudflare,
+// Traefik) — configurado em AddApiResilience (ForwardLimit = 1 por padrão).
+app.UseForwardedHeaders();
 
 // Desligável via Https__RedirectEnabled=false — deployments sem TLS em lugar nenhum da
 // cadeia (ex.: cluster k8s acadêmico atrás de Ingress só-http) não têm para onde
@@ -117,7 +106,25 @@ if (app.Configuration.GetValue("Https:RedirectEnabled", defaultValue: true))
     app.UseHttpsRedirection();
 }
 
+// UseCors antes de UseRateLimiter para que respostas 429 levem CORS + Retry-After exposto.
 app.UseCors("Frontend");
+app.UseApiResilience();
+
+// /health não depende de nada além do processo estar de pé (liveness). /ready roda os
+// health checks marcados "ready" (hoje só o banco) — ver DatabaseHealthCheck.
+app.MapHealthChecks("/health", new HealthCheckOptions { Predicate = _ => false })
+    .DisableRateLimiting();
+app.MapHealthChecks("/ready", new HealthCheckOptions { Predicate = check => check.Tags.Contains("ready") })
+    .DisableRateLimiting();
+
+// Nome/ambiente/versão vêm de configuração (env vars App__Name / App__Env / App__Version)
+// para dar pra inspecionar qual imagem está no ar sem precisar de acesso ao cluster.
+app.MapGet("/version", (IConfiguration config) => Results.Ok(new
+{
+    name = config["App:Name"] ?? "one-map-interactive-api",
+    env = config["App:Env"] ?? app.Environment.EnvironmentName,
+    version = config["App:Version"] ?? "dev",
+})).DisableRateLimiting();
 
 app.MapControllers();
 
