@@ -109,13 +109,25 @@ if (openApiEnabled)
 
 if (migrateAndSeed)
 {
+    // The only step that writes, so it can have a user of its own and leave the one that serves requests with nothing
+    // but SELECT (see README). Never registered in DI: this context is gone before the first request.
+    var migrationConnectionString = app.Configuration.GetConnectionString("MigrationConnection")
+        ?? app.Configuration.GetConnectionString("DefaultConnection");
+    var migrationOptions = new DbContextOptionsBuilder<AppDbContext>()
+        .UseNpgsql(migrationConnectionString)
+        // Outside DI it would have no logger, and the deploy's log wouldn't tell which migrations ran.
+        .UseLoggerFactory(app.Services.GetRequiredService<ILoggerFactory>())
+        .Options;
+
+    await using (var migrationDb = new AppDbContext(migrationOptions))
+    {
+        await migrationDb.Database.MigrateAsync();
+
+        var seedDirectory = Path.Combine(AppContext.BaseDirectory, "OnePieceMap.Infrastructure", "Seed");
+        await new SeedRunner(migrationDb).RunAsync(seedDirectory);
+    }
+
     using var scope = app.Services.CreateScope();
-    var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
-    await db.Database.MigrateAsync();
-
-    var seedDirectory = Path.Combine(AppContext.BaseDirectory, "OnePieceMap.Infrastructure", "Seed");
-    await new SeedRunner(db).RunAsync(seedDirectory);
-
     var wikiPipeline = scope.ServiceProvider.GetRequiredService<IWikiReadPipeline>();
     await wikiPipeline.InvalidateByTagAsync(ResiliencePolicies.WikiCacheTag);
 }

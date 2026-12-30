@@ -56,11 +56,12 @@ Runs with `ASPNETCORE_ENVIRONMENT=Production`, plus:
 
 `Api__WritesEnabled` isn't set there, so only `/api/v1/wiki/*` is public and CORS only allows `GET` (see [CRUD is off by default](#crud-is-off-by-default)). Revisit this once there's a real reason to (an admin panel, or write endpoints gaining auth).
 
-These can be set by themselves, and when unset the first two follow the environment:
+These can be set by themselves, and when unset `Database__MigrateAndSeedOnStartup` and `OpenApi__Enabled` follow the environment:
 
 | Variable | Effect |
 |---|---|
 | `Database__MigrateAndSeedOnStartup` | Migrates and re-seeds on startup |
+| `ConnectionStrings__MigrationConnection` | User that migrates and seeds on startup, and only that, see [Two database users](#two-database-users). Unset: `ConnectionStrings__DefaultConnection` |
 | `OpenApi__Enabled` | Serves `/openapi/v1.json` and Scalar (rate limited per IP) |
 | `Proxy__ClientIpHeader` | Header the rate limit reads the caller's address from, e.g. `X-Real-IP` on Railway. Only name one the proxy always overwrites. Unset: `X-Forwarded-For` |
 
@@ -71,6 +72,32 @@ docker compose down
 ```
 
 Add `-v` to also drop the Postgres volume (full reset).
+
+### Two database users
+
+Migrating and seeding on startup need a user that writes; serving `/api/v1/wiki/*` only needs `SELECT`. With `ConnectionStrings__MigrationConnection` set, that user is used on startup and nowhere else, and the one in `ConnectionStrings__DefaultConnection`, which requests and `/ready` go through, can be denied writes by PostgreSQL itself (`42501`, `insufficient_privilege`), whatever the code does.
+
+Create the read-only user once, connected to the API's database **as the user that migrates**: default privileges only reach the tables created by whoever sets them, and without them a table from a future migration couldn't be read.
+
+```sql
+CREATE ROLE onepiecemap_reader LOGIN PASSWORD '<strong password>'
+    NOSUPERUSER NOCREATEDB NOCREATEROLE NOINHERIT NOREPLICATION;
+
+REVOKE CREATE ON SCHEMA public FROM PUBLIC;
+GRANT CONNECT ON DATABASE onepiecemap TO onepiecemap_reader; -- the name of the database in use
+GRANT USAGE ON SCHEMA public TO onepiecemap_reader;
+GRANT SELECT ON ALL TABLES IN SCHEMA public TO onepiecemap_reader;
+ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO onepiecemap_reader;
+```
+
+Then, in the same deploy:
+
+1. `ConnectionStrings__MigrationConnection` gets the current value of `ConnectionStrings__DefaultConnection`.
+2. `ConnectionStrings__DefaultConnection` gets the same host and database, with `onepiecemap_reader` and its password.
+
+To go back, restore `DefaultConnection` and remove `MigrationConnection`. Remove it, don't leave it empty: an empty value counts as set, and the API doesn't start.
+
+Both passwords are still in the process's environment: this contains SQL injection, or a write that slips into the code, not someone who takes over the container. And `Api__WritesEnabled=true` doesn't work with a read-only `DefaultConnection`, since the CRUD writes through it.
 
 ## Running locally without Docker
 

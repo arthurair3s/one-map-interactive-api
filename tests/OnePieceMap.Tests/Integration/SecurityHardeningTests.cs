@@ -1,6 +1,7 @@
 using System.Data.Common;
 using System.Net;
 using System.Net.Http.Json;
+using System.Security.Cryptography;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Diagnostics;
@@ -8,6 +9,7 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
 using Npgsql;
 using OnePieceMap.Application.Features.Wiki;
+using OnePieceMap.Domain.Entities;
 using OnePieceMap.Infrastructure.Data;
 
 namespace OnePieceMap.Tests.Integration;
@@ -206,6 +208,86 @@ public class SecurityHardeningTests(ApiFactoryFixture fixture)
         }
     }
 
+    // The setup the README asks of production: one user migrates and seeds, another one serves, and that one can't
+    // write even if the code lets it.
+    [Fact]
+    public async Task Production_ServesTheWikiWithAUserThatPostgresOnlyLetsRead()
+    {
+        const string role = "onepiecemap_reader_test";
+        var reader = new NpgsqlConnectionStringBuilder(fixture.ConnectionString)
+        {
+            Username = role,
+            Password = RandomNumberGenerator.GetHexString(32),
+        };
+
+        try
+        {
+            await CreateReadOnlyRoleAsync(role, reader.Password, reader.Database!);
+
+            await using var factory = fixture.CreateCustomFactory(
+                new()
+                {
+                    ["Database:MigrateAndSeedOnStartup"] = "true",
+                    ["ConnectionStrings:MigrationConnection"] = fixture.ConnectionString,
+                    ["ConnectionStrings:DefaultConnection"] = reader.ConnectionString,
+                },
+                environment: "Production");
+
+            // Starts the API. The reader couldn't have migrated nor seeded, so this only works through the other user.
+            var client = factory.CreateClient();
+
+            Assert.Equal(HttpStatusCode.OK, (await client.GetAsync("/ready")).StatusCode);
+
+            // GetFromJsonAsync throws on anything but a success.
+            Assert.NotEmpty((await client.GetFromJsonAsync<List<WikiMapItemDto>>("/api/v1/wiki/map"))!);
+            Assert.NotEmpty((await client.GetFromJsonAsync<List<WikiSagaDto>>("/api/v1/wiki/sagas"))!);
+            var lastArc = (await client.GetFromJsonAsync<List<WikiArcDto>>("/api/v1/wiki/arcs"))!.MaxBy(a => a.GlobalOrder)!;
+
+            var (islandSlug, characterSlug) = await FindAnIslandAndSomeoneOnItAsync();
+            var island = await client.GetFromJsonAsync<IslandDetailsDto>($"/api/v1/wiki/islands/{islandSlug}/details?arcId={lastArc.Id}");
+            Assert.Contains(island!.Characters, c => c.Slug == characterSlug);
+            var character = await client.GetFromJsonAsync<CharacterDetailsDto>(
+                $"/api/v1/wiki/characters/{characterSlug}/details?arcId={lastArc.Id}");
+            Assert.NotEmpty(character!.Versions);
+
+            // The very context the requests get.
+            using var scope = factory.Services.CreateScope();
+            var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+            Assert.Equal(role, await db.Database.SqlQueryRaw<string>("""SELECT current_user::text AS "Value" """).SingleAsync());
+            var sagas = await db.Sagas.CountAsync();
+
+            db.Sagas.Add(new Saga { Name = "Intruder", Slug = "intruder", Order = 9999 });
+            var insert = await Assert.ThrowsAsync<DbUpdateException>(() => db.SaveChangesAsync());
+            AssertDenied(Assert.IsType<PostgresException>(insert.InnerException));
+
+            foreach (var sql in new[]
+            {
+                """DELETE FROM "Sagas" """,
+                """UPDATE "Sagas" SET "Name" = 'Intruder'""",
+                """TRUNCATE "Sagas" CASCADE""",
+                """CREATE TABLE "Intruder" ("Id" int)""",
+            })
+            {
+                AssertDenied(await Assert.ThrowsAsync<PostgresException>(() => db.Database.ExecuteSqlRawAsync(sql)));
+            }
+
+            Assert.Equal(sagas, await db.Sagas.CountAsync());
+        }
+        finally
+        {
+            // The pool outlives the API.
+            await using (var connection = new NpgsqlConnection(reader.ConnectionString))
+            {
+                NpgsqlConnection.ClearPool(connection);
+            }
+
+            await DropRoleAsync(role);
+        }
+
+        static void AssertDenied(PostgresException exception) =>
+            Assert.Equal(PostgresErrorCodes.InsufficientPrivilege, exception.SqlState); // 42501
+    }
+
     [Fact]
     public async Task RateLimit_CountsAWholeIpv6NetworkAsOneCaller()
     {
@@ -242,6 +324,55 @@ public class SecurityHardeningTests(ApiFactoryFixture fixture)
         }
 
         return (await client.SendAsync(request)).StatusCode;
+    }
+
+    // Same commands as the README's. Default privileges only reach the tables of whoever sets them, so it has to be the
+    // user that migrates.
+    private Task CreateReadOnlyRoleAsync(string role, string password, string database) =>
+        ExecuteAsAdminAsync(
+            $"""
+            CREATE ROLE "{role}" LOGIN PASSWORD '{password}'
+                NOSUPERUSER NOCREATEDB NOCREATEROLE NOINHERIT NOREPLICATION;
+            REVOKE CREATE ON SCHEMA public FROM PUBLIC;
+            GRANT CONNECT ON DATABASE "{database}" TO "{role}";
+            GRANT USAGE ON SCHEMA public TO "{role}";
+            GRANT SELECT ON ALL TABLES IN SCHEMA public TO "{role}";
+            ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO "{role}";
+            """);
+
+    // DROP OWNED also takes back what was granted, default privileges included; without it the role can't be dropped.
+    private Task DropRoleAsync(string role) =>
+        ExecuteAsAdminAsync(
+            $"""
+            DO $$
+            BEGIN
+                IF EXISTS (SELECT FROM pg_roles WHERE rolname = '{role}') THEN
+                    DROP OWNED BY "{role}";
+                    DROP ROLE "{role}";
+                END IF;
+            END
+            $$;
+            """);
+
+    private async Task ExecuteAsAdminAsync(string sql)
+    {
+        await using var connection = new NpgsqlConnection(fixture.ConnectionString);
+        await connection.OpenAsync();
+        await using var command = new NpgsqlCommand(sql, connection);
+        await command.ExecuteNonQueryAsync();
+    }
+
+    private async Task<(string Island, string Character)> FindAnIslandAndSomeoneOnItAsync()
+    {
+        await using var context = new AppDbContext(
+            new DbContextOptionsBuilder<AppDbContext>().UseNpgsql(fixture.ConnectionString).Options);
+
+        var found = await context.EventParticipants
+            .OrderBy(ep => ep.Event.Id)
+            .Select(ep => new { Island = ep.Event.ArcIsland.Island.Slug, Character = ep.CharacterVersion.Character.Slug })
+            .FirstAsync();
+
+        return (found.Island, found.Character);
     }
 
     private async Task<(int IslandId, int ArcId, int Characters)> FindTheMostCrowdedIslandAsync()
