@@ -8,24 +8,24 @@ namespace OnePieceMap.Application.Features.Factions;
 
 public class FactionService(AppDbContext context)
 {
-    public async Task<PagedResult<FactionDto>> GetAllAsync(int page, int pageSize, string? locale = null)
+    public async Task<PagedResult<FactionDto>> GetAllAsync(int page, int pageSize, string? locale = null, CancellationToken ct = default)
     {
         var query = context.Factions.OrderBy(f => f.Name);
 
-        var total = await query.CountAsync();
+        var total = await query.CountAsync(ct);
         var factions = await query
             .Skip((page - 1) * pageSize)
             .Take(pageSize)
-            .ToListAsync();
+            .ToListAsync(ct);
 
         var items = factions.Select(f => ToDto(f, locale));
 
         return new PagedResult<FactionDto> { Items = items, Total = total, Page = page, PageSize = pageSize };
     }
 
-    public async Task<FactionDto> GetByIdAsync(int id, string? locale = null)
+    public async Task<FactionDto> GetByIdAsync(int id, string? locale = null, CancellationToken ct = default)
     {
-        var faction = await context.Factions.FindAsync(id)
+        var faction = await context.Factions.FindAsync([id], ct)
             ?? throw new NotFoundException($"Faction {id} not found.");
 
         return ToDto(faction, locale);

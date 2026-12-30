@@ -7,15 +7,15 @@ namespace OnePieceMap.Application.Features.ArcIslands;
 
 public class ArcIslandService(AppDbContext context)
 {
-    public async Task<IEnumerable<ArcIslandDto>> GetByArcAsync(int arcId)
+    public async Task<IEnumerable<ArcIslandDto>> GetByArcAsync(int arcId, CancellationToken ct = default)
     {
-        await EnsureArcExistsAsync(arcId);
+        await EnsureArcExistsAsync(arcId, ct);
 
         return await context.ArcIslands
             .Where(ai => ai.ArcId == arcId)
             .OrderBy(ai => ai.Order)
             .Select(ai => new ArcIslandDto(ai.Id, ai.ArcId, ai.IslandId, ai.Island.Name, ai.Order))
-            .ToListAsync();
+            .ToListAsync(ct);
     }
 
     // RN06: an island can be linked to many arcs, one ArcIsland row per arc — no extra rule needed here.
@@ -56,9 +56,9 @@ public class ArcIslandService(AppDbContext context)
         await context.SaveChangesAsync();
     }
 
-    private async Task EnsureArcExistsAsync(int arcId)
+    private async Task EnsureArcExistsAsync(int arcId, CancellationToken ct = default)
     {
-        var exists = await context.Arcs.AnyAsync(a => a.Id == arcId);
+        var exists = await context.Arcs.AnyAsync(a => a.Id == arcId, ct);
         if (!exists)
         {
             throw new NotFoundException($"Arc {arcId} not found.");

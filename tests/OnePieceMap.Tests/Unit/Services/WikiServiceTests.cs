@@ -103,6 +103,41 @@ public class WikiServiceTests
         Assert.Equal("Loguetown", result.Name);
     }
 
+    // RN05 and RN12, for all the characters at once: each in its latest version so far, in the reader's language.
+    [Fact]
+    public async Task GetIslandDetailsBySlug_ShowsEachCharacterInItsOwnEffectiveVersion()
+    {
+        var context = TestDbContextFactory.Create();
+        var faction = new Faction { Name = "Straw Hat Pirates", Slug = "straw-hats", Translations = new() { ["pt"] = new("Piratas do Chapéu de Palha") } };
+        var saga = new Saga { Name = "East Blue", Slug = "east-blue", Order = 1 };
+        var arcs = Enumerable.Range(1, 3).Select(n => new Arc { Saga = saga, Name = $"Arc {n}", Slug = $"arc-{n}", Order = n, GlobalOrder = n }).ToArray();
+        var visit = new ArcIsland { Arc = arcs[0], Order = 1, Island = new Island { Name = "Baratie", Slug = "baratie", Description = "...", ModelUrl = "", ThumbnailUrl = "" } };
+        var luffy = new Character { Name = "Luffy", Slug = "luffy" };
+        var zoro = new Character { Name = "Zoro", Slug = "zoro" };
+        CharacterVersion Version(Character character, Arc arc, string alias) => new()
+        {
+            Character = character, Arc = arc, Faction = faction, Alias = alias, Epithet = "", ImageUrl = "", Description = "...",
+            Translations = new() { ["pt"] = new($"{alias} (pt)", "", "...") }
+        };
+        var zoroAtFirst = Version(zoro, arcs[0], "zoro-1");
+        var luffyAtFirst = Version(luffy, arcs[0], "luffy-1");
+        // The latest is saved before the middle one, and Luffy's third is still ahead of the reader.
+        context.CharacterVersions.AddRange(
+            Version(luffy, arcs[2], "luffy-3"), Version(luffy, arcs[1], "luffy-2"), luffyAtFirst, zoroAtFirst);
+        context.Events.Add(new Event
+        {
+            ArcIsland = visit, Title = "The duel", Description = "...", Type = EventType.Combat, Order = 1,
+            Participants = [new() { CharacterVersion = zoroAtFirst }, new() { CharacterVersion = luffyAtFirst }]
+        });
+        await context.SaveChangesAsync();
+        var service = new WikiService(context, new CharacterVersionService(context));
+
+        var atSecondArc = await service.GetIslandDetailsBySlugAsync("baratie", arcs[1].Id, "pt");
+
+        Assert.Equal(["luffy-2 (pt)", "zoro-1 (pt)"], atSecondArc.Characters.Select(c => c.Alias).Order());
+        Assert.All(atSecondArc.Characters, c => Assert.Equal("Piratas do Chapéu de Palha", c.Faction));
+    }
+
     // Left to the database, the order changed from one to another, and the first card with it.
     [Fact]
     public async Task GetIslandDetailsBySlug_ListsCharactersAsTheyComeIntoTheStory()

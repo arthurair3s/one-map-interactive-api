@@ -23,12 +23,27 @@ public class WikiService(
 
     private readonly IWikiReadPipeline _readPipeline = readPipeline ?? DirectWikiReadPipeline.Instance;
 
-    private static string NormalizeLocale(string? locale) =>
-        string.IsNullOrWhiteSpace(locale) ? LocaleResolver.DefaultLocale : locale.Trim().ToLowerInvariant();
+    private static CharacterAppearanceDto ToAppearance(CharacterVersion v, string locale) => new(
+        v.CharacterId, v.Character.Slug,
+        LocaleResolver.Resolve(v.Character.Name, v.Character.Translations, locale, t => t.Name),
+        LocaleResolver.Resolve(v.Alias, v.Translations, locale, t => t.Alias),
+        LocaleResolver.Resolve(v.Epithet, v.Translations, locale, t => t.Epithet),
+        v.Bounty, v.Status.ToString(),
+        LocaleResolver.Resolve(v.Faction.Name, v.Faction.Translations, locale, t => t.Name),
+        v.ImageUrl, v.ImageCredit);
+
+    // Without the slug in the message: it can be anything here, of any size.
+    private static void EnsureValidSlug(string slug, string entity)
+    {
+        if (!SlugGuard.IsValid(slug))
+        {
+            throw new NotFoundException($"{entity} not found.");
+        }
+    }
 
     public async Task<IEnumerable<WikiSagaDto>> GetSagasAsync(string? locale = null, CancellationToken ct = default)
     {
-        var normalizedLocale = NormalizeLocale(locale);
+        var normalizedLocale = LocaleResolver.Normalize(locale);
         var cacheKey = $"wiki:sagas:{normalizedLocale}";
 
         return await _readPipeline.ExecuteAsync(
@@ -46,7 +61,7 @@ public class WikiService(
 
     public async Task<IEnumerable<WikiArcDto>> GetArcsAsync(int? sagaId, string? locale = null, CancellationToken ct = default)
     {
-        var normalizedLocale = NormalizeLocale(locale);
+        var normalizedLocale = LocaleResolver.Normalize(locale);
         var sagaSegment = sagaId?.ToString(CultureInfo.InvariantCulture) ?? "all";
         var cacheKey = $"wiki:arcs:{sagaSegment}:{normalizedLocale}";
 
@@ -79,7 +94,7 @@ public class WikiService(
     // character versions) stays gated behind GetIslandDetailsAsync's arcId requirement — RN08.
     public async Task<IEnumerable<WikiMapItemDto>> GetMapAsync(string? locale = null, CancellationToken ct = default)
     {
-        var normalizedLocale = NormalizeLocale(locale);
+        var normalizedLocale = LocaleResolver.Normalize(locale);
         var cacheKey = $"wiki:map:{normalizedLocale}";
 
         return await _readPipeline.ExecuteAsync(
@@ -112,7 +127,7 @@ public class WikiService(
     // Used by GET /islands/{id}/details, where the caller already holds an id.
     public async Task<IslandDetailsDto> GetIslandDetailsAsync(int islandId, int arcId, string? locale = null, CancellationToken ct = default)
     {
-        var normalizedLocale = NormalizeLocale(locale);
+        var normalizedLocale = LocaleResolver.Normalize(locale);
         var cacheKey = string.Create(CultureInfo.InvariantCulture, $"wiki:island:id:{islandId}:arc:{arcId}:{normalizedLocale}");
 
         return await _readPipeline.ExecuteAsync(
@@ -132,7 +147,9 @@ public class WikiService(
     // addressed by slug so URLs stay readable and stable, ids stay internal.
     public async Task<IslandDetailsDto> GetIslandDetailsBySlugAsync(string slug, int arcId, string? locale = null, CancellationToken ct = default)
     {
-        var normalizedLocale = NormalizeLocale(locale);
+        EnsureValidSlug(slug, "Island");
+
+        var normalizedLocale = LocaleResolver.Normalize(locale);
         var cacheKey = string.Create(CultureInfo.InvariantCulture, $"wiki:island:slug:{slug}:arc:{arcId}:{normalizedLocale}");
 
         return await _readPipeline.ExecuteAsync(
@@ -213,30 +230,17 @@ public class WikiService(
             .GroupBy(p => p.CharacterId)
             .OrderBy(own => own.Min(p => eventIds.IndexOf(p.EventId)))
             .ThenBy(own => own.Key)
-            .Select(own => own.Key);
+            .Select(own => own.Key)
+            .ToList();
 
-        var characters = new List<CharacterAppearanceDto>();
-        foreach (var characterId in characterIds)
-        {
-            // RN05: show the character's version effective at this arc, not necessarily
-            // the exact version recorded on the event's participation.
-            var effective = await characterVersionService.GetEffectiveVersionAsync(characterId, arcId, locale, ct);
-            if (effective is null)
-            {
-                continue;
-            }
+        // RN05: show the character's version effective at this arc, not necessarily
+        // the exact version recorded on the event's participation.
+        var effectiveVersions = await characterVersionService.GetEffectiveVersionsAsync(characterIds, activeArc.GlobalOrder, ct);
 
-            var characterInfo = await context.Characters
-                .Where(c => c.Id == characterId)
-                .Select(c => new { c.Name, c.Slug, c.Translations })
-                .FirstAsync(ct);
-
-            var characterName = LocaleResolver.Resolve(characterInfo.Name, characterInfo.Translations, locale, t => t.Name);
-
-            characters.Add(new CharacterAppearanceDto(
-                characterId, characterInfo.Slug, characterName, effective.Alias, effective.Epithet,
-                effective.Bounty, effective.Status, effective.Faction, effective.ImageUrl, effective.ImageCredit));
-        }
+        var characters = characterIds
+            .Where(effectiveVersions.ContainsKey)
+            .Select(id => ToAppearance(effectiveVersions[id], locale))
+            .ToList();
 
         return new IslandDetailsDto(island.Id, islandName, islandDescription, eventSummaries, characters, island.OnRoute);
     }
@@ -245,7 +249,9 @@ public class WikiService(
     // reasoning as GetIslandDetailsBySlugAsync.
     public async Task<CharacterDetailsDto> GetCharacterDetailsBySlugAsync(string slug, int arcId, string? locale = null, CancellationToken ct = default)
     {
-        var normalizedLocale = NormalizeLocale(locale);
+        EnsureValidSlug(slug, "Character");
+
+        var normalizedLocale = LocaleResolver.Normalize(locale);
         var cacheKey = string.Create(CultureInfo.InvariantCulture, $"wiki:character:{slug}:arc:{arcId}:{normalizedLocale}");
 
         return await _readPipeline.ExecuteAsync(
@@ -291,7 +297,9 @@ public class WikiService(
     // as GetIslandDetailsBySlugAsync/GetCharacterDetailsBySlugAsync.
     public async Task<ArcDetailsDto> GetArcDetailsBySlugAsync(string slug, int arcId, string? locale = null, CancellationToken ct = default)
     {
-        var normalizedLocale = NormalizeLocale(locale);
+        EnsureValidSlug(slug, "Arc");
+
+        var normalizedLocale = LocaleResolver.Normalize(locale);
         var cacheKey = string.Create(CultureInfo.InvariantCulture, $"wiki:arc:{slug}:arc:{arcId}:{normalizedLocale}");
 
         return await _readPipeline.ExecuteAsync(
@@ -338,14 +346,7 @@ public class WikiService(
                     .OrderBy(cv => cv.CharacterId)
                     .ToListAsync(token);
 
-                var characters = versions.Select(v => new CharacterAppearanceDto(
-                    v.CharacterId, v.Character.Slug,
-                    LocaleResolver.Resolve(v.Character.Name, v.Character.Translations, normalizedLocale, t => t.Name),
-                    LocaleResolver.Resolve(v.Alias, v.Translations, normalizedLocale, t => t.Alias),
-                    LocaleResolver.Resolve(v.Epithet, v.Translations, normalizedLocale, t => t.Epithet),
-                    v.Bounty, v.Status.ToString(),
-                    LocaleResolver.Resolve(v.Faction.Name, v.Faction.Translations, normalizedLocale, t => t.Name),
-                    v.ImageUrl, v.ImageCredit)).ToList();
+                var characters = versions.Select(v => ToAppearance(v, normalizedLocale)).ToList();
 
                 return new ArcDetailsDto(arc.Id, arcName, arc.Slug, arc.SagaId, sagaName, islandSummaries, characters);
             },
@@ -356,7 +357,9 @@ public class WikiService(
     // as GetIslandDetailsBySlugAsync/GetCharacterDetailsBySlugAsync.
     public async Task<SagaDetailsDto> GetSagaDetailsBySlugAsync(string slug, int arcId, string? locale = null, CancellationToken ct = default)
     {
-        var normalizedLocale = NormalizeLocale(locale);
+        EnsureValidSlug(slug, "Saga");
+
+        var normalizedLocale = LocaleResolver.Normalize(locale);
         var cacheKey = string.Create(CultureInfo.InvariantCulture, $"wiki:saga:{slug}:arc:{arcId}:{normalizedLocale}");
 
         return await _readPipeline.ExecuteAsync(

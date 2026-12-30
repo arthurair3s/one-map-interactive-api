@@ -14,6 +14,10 @@ public sealed class ProxyOptions
 
     public bool TrustForwardedHeaders { get; set; } = true;
     public int ForwardLimit { get; set; } = 1;
+
+    // Header where the proxy puts the caller's address (Railway: X-Real-IP). Only name one that the proxy always
+    // overwrites: if it lets the caller's own value through, anybody can pick an address and dodge the rate limit.
+    public string? ClientIpHeader { get; set; }
 }
 
 public sealed class RateLimitingOptions

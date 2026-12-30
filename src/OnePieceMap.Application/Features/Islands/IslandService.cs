@@ -8,24 +8,24 @@ namespace OnePieceMap.Application.Features.Islands;
 
 public class IslandService(AppDbContext context)
 {
-    public async Task<PagedResult<IslandDto>> GetAllAsync(int page, int pageSize, string? locale = null)
+    public async Task<PagedResult<IslandDto>> GetAllAsync(int page, int pageSize, string? locale = null, CancellationToken ct = default)
     {
         var query = context.Islands.OrderBy(i => i.Name);
 
-        var total = await query.CountAsync();
+        var total = await query.CountAsync(ct);
         var islands = await query
             .Skip((page - 1) * pageSize)
             .Take(pageSize)
-            .ToListAsync();
+            .ToListAsync(ct);
 
         var items = islands.Select(i => ToDto(i, locale));
 
         return new PagedResult<IslandDto> { Items = items, Total = total, Page = page, PageSize = pageSize };
     }
 
-    public async Task<IslandDto> GetByIdAsync(int id, string? locale = null)
+    public async Task<IslandDto> GetByIdAsync(int id, string? locale = null, CancellationToken ct = default)
     {
-        var island = await context.Islands.FindAsync(id)
+        var island = await context.Islands.FindAsync([id], ct)
             ?? throw new NotFoundException($"Island {id} not found.");
 
         return ToDto(island, locale);

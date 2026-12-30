@@ -1,6 +1,7 @@
 using FluentValidation;
 using Microsoft.AspNetCore.Diagnostics.HealthChecks;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.DependencyInjection.Extensions;
 using OnePieceMap.Api.Conventions;
 using OnePieceMap.Api.Middleware;
 using OnePieceMap.Api.Resilience;
@@ -21,6 +22,12 @@ using OnePieceMap.Infrastructure.Seed;
 using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
+
+builder.WebHost.ConfigureKestrel(options =>
+{
+    options.AddServerHeader = false;
+    options.Limits.MaxRequestBodySize = 1_048_576;
+});
 
 builder.Services.AddRouting(options => options.LowercaseUrls = true);
 
@@ -47,6 +54,8 @@ builder.Services.AddApiResilience(builder.Configuration);
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
 
+builder.Services.TryAddSingleton(TimeProvider.System);
+builder.Services.AddSingleton<DatabaseReadinessCache>();
 builder.Services.AddHealthChecks()
     .AddCheck<DatabaseHealthCheck>("database", tags: ["ready"]);
 
@@ -76,11 +85,19 @@ builder.Services.AddCors(options =>
 
 var app = builder.Build();
 
-if (app.Environment.IsDevelopment())
-{
-    app.MapOpenApi();
-    app.MapScalarApiReference();
+// Each has its own switch, so a deployment can run as Production and still migrate and seed. Left unset, both
+// follow the environment.
+var migrateAndSeed = app.Configuration.GetValue<bool?>("Database:MigrateAndSeedOnStartup") ?? app.Environment.IsDevelopment();
+var openApiEnabled = app.Configuration.GetValue<bool?>("OpenApi:Enabled") ?? app.Environment.IsDevelopment();
 
+if (openApiEnabled)
+{
+    app.MapOpenApi().RequireRateLimiting(ResiliencePolicies.WikiBoot);
+    app.MapScalarApiReference().RequireRateLimiting(ResiliencePolicies.WikiBoot);
+}
+
+if (migrateAndSeed)
+{
     using var scope = app.Services.CreateScope();
     var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
     await db.Database.MigrateAsync();
@@ -92,6 +109,7 @@ if (app.Environment.IsDevelopment())
     await wikiPipeline.InvalidateByTagAsync(ResiliencePolicies.WikiCacheTag);
 }
 
+app.UseMiddleware<SecurityHeadersMiddleware>();
 app.UseExceptionHandler();
 
 // Honra X-Forwarded-For/X-Forwarded-Proto de um proxy reverso na frente (Railway, Cloudflare,

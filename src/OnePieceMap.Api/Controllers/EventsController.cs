@@ -24,7 +24,7 @@ public class EventsController(
             return invalid;
         }
 
-        return Ok(await service.GetAllAsync(arcIslandId!.Value, locale));
+        return Ok(await service.GetAllAsync(arcIslandId!.Value, locale, HttpContext.RequestAborted));
     }
 
     /// <summary>Gets an event's detail, including participant character-version ids. Accepts <c>?locale=</c> (default <c>en</c>) — RN12.</summary>
@@ -32,7 +32,7 @@ public class EventsController(
     [ProducesResponseType(typeof(EventDetailDto), StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status404NotFound)]
     public async Task<ActionResult<EventDetailDto>> GetById(int id, [FromQuery] string? locale = null)
-        => Ok(await service.GetByIdAsync(id, locale));
+        => Ok(await service.GetByIdAsync(id, locale, HttpContext.RequestAborted));
 
     /// <summary>Creates an event under an existing arc-island pair — RN07. Order must be unique within it — RN03.</summary>
     [HttpPost]

@@ -16,7 +16,7 @@ public class CharacterVersionsController(
     [ProducesResponseType(typeof(IEnumerable<CharacterVersionDto>), StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status404NotFound)]
     public async Task<ActionResult<IEnumerable<CharacterVersionDto>>> GetByCharacter(int characterId, [FromQuery] string? locale = null)
-        => Ok(await service.GetByCharacterAsync(characterId, locale));
+        => Ok(await service.GetByCharacterAsync(characterId, locale, HttpContext.RequestAborted));
 
     /// <summary>Creates a version of a character tied to an arc. Only one version per (character, arc) pair is allowed — RN04.</summary>
     [HttpPost]
