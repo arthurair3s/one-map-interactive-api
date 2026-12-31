@@ -24,7 +24,13 @@
       }
     },
     { "id": 2, "name": "Sabaody Archipelago", "slug": "sabaody-archipelago", "order": 1, "globalOrder": 19,
-      "translations": { "pt": { "name": "Arquipélago Sabaody" } } }
+      "translations": { "pt": { "name": "Arquipélago Sabaody" } } },
+    { "id": 3, "name": "Amazon Lily", "slug": "amazon-lily", "order": 2, "globalOrder": 20,
+      "translations": { "pt": { "name": "Amazon Lily" } } },
+    { "id": 4, "name": "Impel Down", "slug": "impel-down", "order": 3, "globalOrder": 21,
+      "translations": { "pt": { "name": "Impel Down" } } },
+    { "id": 5, "name": "Marineford", "slug": "marineford", "order": 4, "globalOrder": 22,
+      "translations": { "pt": { "name": "Marineford" } } }
   ],
   "islands": [
     {
@@ -80,6 +86,48 @@
           "description": "Uma floresta que nasce direto do mar, com vilas ao pé das árvores. São setenta e nove mangues gigantes, numerados para ninguém se perder, e das raízes sobem bolhas como as de sabão o dia inteiro. Há um parque com roda-gigante, estaleiros, hotéis e um lado aonde nenhuma lei chega. É a última parada antes do Novo Mundo."
         }
       }
+    },
+    {
+      "id": 4, "name": "Amazon Lily", "slug": "amazon-lily",
+      "description": "A mountain with giant stone snakes rises out of the jungle, and the word Kuja is carved on its face. Hidden in the crater inside is a walled city where only women live: houses on stilts up the cliffs, a village below, a palace with golden tips and a round arena. Around the island lies the Calm Belt, a sea with no wind and full of Sea Kings. No man is allowed to set foot here.",
+      "coordinateX": 6007.1, "coordinateY": 0, "coordinateZ": 3261.2,
+      "rotationY": 0, "scale": 4.621,
+      "modelUrl": "/models/amazon-lily.glb", "thumbnailUrl": "/thumbs/amazon-lily.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Amazon Lily",
+          "description": "Uma montanha com cobras gigantes de pedra sobe do meio da selva, com o nome Kuja gravado na rocha. Escondida na cratera lá dentro fica uma cidade murada onde só vivem mulheres: casas em palafitas nos paredões, uma vila no fundo, um palácio de pontas douradas e uma arena redonda. Em volta está o Calm Belt, um mar sem vento e cheio de Reis do Mar. Nenhum homem pode pôr os pés aqui."
+        }
+      }
+    },
+    {
+      "id": 5, "name": "Impel Down", "slug": "impel-down",
+      "description": "The great prison of the World Government stands on its own in the Calm Belt, and only its top shows above the water. Two rings of pale stone wall, a moat of sea between them, a gate with bars and towers, and a forest on the roof. Warships patrol around it. Below sea level, floor after floor, lie cells where the most dangerous people in the world are kept.",
+      "coordinateX": 6761.3, "coordinateY": 0, "coordinateZ": 3222.6,
+      "rotationY": 0, "scale": 5.705,
+      "modelUrl": "/models/impel-down.glb", "thumbnailUrl": "/thumbs/impel-down.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Impel Down",
+          "description": "A grande prisão do Governo Mundial fica sozinha no Calm Belt, e só o alto dela aparece fora da água. Dois anéis de muralha clara, um fosso de mar entre eles, um portão de grades com torres e uma mata no topo. Navios de guerra vigiam em volta. Abaixo do mar, andar após andar, ficam as celas de quem o mundo considera perigoso demais para andar solto."
+        }
+      }
+    },
+    {
+      "id": 6, "name": "Marineford", "slug": "marineford",
+      "description": "The headquarters of the Marines fills an island shaped like a crescent moon, with two arms closing around a round bay. Cannons line the walls, a wide plaza opens behind the water, and a castle with many floors looks down on everything, between four rocky peaks. The families of the soldiers live in the town behind it, and beyond the bay stands a Gate of Justice.",
+      "coordinateX": 7140, "coordinateY": 0, "coordinateZ": 2505.8,
+      "rotationY": 0, "scale": 7.265,
+      "modelUrl": "/models/marineford.glb", "thumbnailUrl": "/thumbs/marineford.png",
+      "isActive": true,
+      "translations": {
+        "pt": {
+          "name": "Marineford",
+          "description": "O Quartel-General da Marinha ocupa uma ilha em forma de meia-lua, com dois braços que se fecham em volta de uma baía redonda. Canhões acompanham a muralha, uma praça larga se abre atrás da água e um castelo de vários andares olha tudo do alto, entre quatro picos de rocha. Atrás fica a cidade das famílias dos soldados, e além da baía ergue-se um Portão da Justiça."
+        }
+      }
     }
   ],
   "arcIslands": [
@@ -95,7 +143,10 @@
       "islandId": 2,
       "order": 2
     },
-    { "id": 3, "arcId": 2, "islandId": 3, "order": 1 }
+    { "id": 3, "arcId": 2, "islandId": 3, "order": 1 },
+    { "id": 4, "arcId": 3, "islandId": 4, "order": 1 },
+    { "id": 5, "arcId": 4, "islandId": 5, "order": 1 },
+    { "id": 6, "arcId": 5, "islandId": 6, "order": 1 }
   ],
   "characterVersions": [
     {
@@ -433,6 +484,714 @@
           "description": "Descobre por Rayleigh que Crocus um dia foi ao mar procurar por ele e pelos amigos. Põe-se na frente da luz para proteger Zoro: já está morto, diz, então pode. É o segundo a sumir."
         }
       }
+    },
+    {
+      "id": 29, "characterId": 141, "arcId": 3,
+      "alias": "Boa Hancock", "epithet": "Pirate Empress", "bounty": null, "status": "Alive",
+      "factionId": 40, "imageUrl": "",
+      "description": "Empress of Amazon Lily, captain of the Kuja Pirates and one of the Seven Warlords. She turns to stone anyone who desires her, and believes that her beauty forgives everything. Behind that she hides a mark on her back and a past she would die to keep secret.",
+      "translations": {
+        "pt": {
+          "alias": "Boa Hancock", "epithet": "Imperatriz Pirata (Pirate Empress)",
+          "description": "Imperatriz de Amazon Lily, capitã dos Piratas Kuja e um dos Sete Corsários. Transforma em pedra quem a deseja e acha que a sua beleza perdoa tudo. Por trás disso esconde uma marca nas costas e um passado que preferia morrer a revelar."
+        }
+      }
+    },
+    {
+      "id": 30, "characterId": 142, "arcId": 3,
+      "alias": "Boa Sandersonia", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 40, "imageUrl": "",
+      "description": "Hancock's middle sister, one of the three Gorgons. In the arena she turns into a huge snake and fights alongside Marigold. She keeps the same secret on her back as her sisters, and Luffy is the one who helps her hide it.",
+      "translations": {
+        "pt": {
+          "alias": "Boa Sandersonia", "epithet": "",
+          "description": "A irmã do meio de Hancock, uma das três Górgonas. Na arena vira uma cobra enorme e luta ao lado de Marigold. Guarda nas costas o mesmo segredo das irmãs, e é Luffy quem a ajuda a escondê-lo."
+        }
+      }
+    },
+    {
+      "id": 31, "characterId": 143, "arcId": 3,
+      "alias": "Boa Marigold", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 40, "imageUrl": "",
+      "description": "The youngest of the three sisters, and as loyal to Hancock as a sister can be. She takes a snake's shape too, and fights with fire. She doesn't forgive a man who has seen what nobody may see.",
+      "translations": {
+        "pt": {
+          "alias": "Boa Marigold", "epithet": "",
+          "description": "A caçula das três irmãs, leal a Hancock como só uma irmã sabe ser. Também toma forma de cobra e luta com fogo. Não perdoa um homem que viu o que ninguém pode ver."
+        }
+      }
+    },
+    {
+      "id": 32, "characterId": 144, "arcId": 3,
+      "alias": "Marguerite", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 41, "imageUrl": "",
+      "description": "A Kuja warrior who finds Luffy in the jungle, covered in mushrooms, and takes him to the village without knowing what a man is. She is frank and curious. Helping him costs her being turned to stone.",
+      "translations": {
+        "pt": {
+          "alias": "Marguerite", "epithet": "",
+          "description": "Uma guerreira Kuja que encontra Luffy na selva, coberto de cogumelos, e o leva para a vila sem saber direito o que é um homem. É franca e curiosa. Ajudá-lo lhe custa virar pedra."
+        }
+      }
+    },
+    {
+      "id": 33, "characterId": 145, "arcId": 3,
+      "alias": "Sweet Pea", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 41, "imageUrl": "",
+      "description": "Marguerite's friend, and one of the first Kuja to meet Luffy. She sticks with her friends even when the empress is the one who is angry.",
+      "translations": {
+        "pt": {
+          "alias": "Sweet Pea", "epithet": "",
+          "description": "Amiga de Marguerite e uma das primeiras Kuja a conhecer Luffy. Fica do lado das amigas mesmo quando quem está brava é a imperatriz."
+        }
+      }
+    },
+    {
+      "id": 34, "characterId": 146, "arcId": 3,
+      "alias": "Aphelandra", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 41, "imageUrl": "",
+      "description": "A big Kuja warrior, the third of the friends who take care of Luffy. She shares the punishment when the empress finds out.",
+      "translations": {
+        "pt": {
+          "alias": "Aphelandra", "epithet": "",
+          "description": "Uma guerreira Kuja grandona, a terceira das amigas que cuidam de Luffy. Divide o castigo quando a imperatriz descobre."
+        }
+      }
+    },
+    {
+      "id": 35, "characterId": 147, "arcId": 3,
+      "alias": "Elder Nyon", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 41, "imageUrl": "",
+      "description": "A tiny old woman who once ruled Amazon Lily. She knows the outside world better than anyone here and says what the empress doesn't want to hear, even if it gets her thrown out the window.",
+      "translations": {
+        "pt": {
+          "alias": "Vovó Nyon", "epithet": "",
+          "description": "Uma velhinha que já governou Amazon Lily. Conhece o mundo lá fora melhor que todos aqui e diz à imperatriz o que ela não quer ouvir, mesmo que acabe jogada pela janela."
+        }
+      }
+    },
+    {
+      "id": 36, "characterId": 148, "arcId": 3,
+      "alias": "Momonga", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "",
+      "description": "A vice admiral sent to call Hancock to war. When she turns his men to stone, he stabs his own hand so as not to lose his senses, and stays on his feet.",
+      "translations": {
+        "pt": {
+          "alias": "Momonga", "epithet": "",
+          "description": "Um vice-almirante enviado para chamar Hancock à guerra. Quando ela transforma os seus homens em pedra, ele crava a faca na própria mão para não perder o juízo, e continua de pé."
+        }
+      }
+    },
+    {
+      "id": 37, "characterId": 1, "arcId": 3,
+      "alias": "Luffy", "epithet": "Straw Hat", "bounty": 300000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "",
+      "description": "He lands alone, without his crew, on an island where his very presence is a crime. He wants to go back to Sabaody, until a newspaper changes where he's going. He would rather give up the ship than leave three friends turned to stone.",
+      "translations": {
+        "pt": {
+          "alias": "Luffy", "epithet": "Chapéu de Palha",
+          "description": "Cai sozinho, sem o bando, numa ilha em que a simples presença dele é um crime. Quer voltar a Sabaody, até um jornal mudar o seu destino. Prefere abrir mão do navio a deixar três amigas transformadas em pedra."
+        }
+      }
+    },
+    {
+      "id": 38, "characterId": 149, "arcId": 4,
+      "alias": "Magellan", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 42, "imageUrl": "",
+      "description": "The chief warden. His whole body produces poison, which he fires in the shape of a hydra, a beast with several heads. He eats poisoned food and spends hours in the toilet because of it, but when he shows up, nobody walks past him.",
+      "translations": {
+        "pt": {
+          "alias": "Magellan", "epithet": "",
+          "description": "O diretor da prisão. O corpo inteiro produz veneno, que ele lança na forma de uma hidra, uma fera de várias cabeças. Come comida envenenada e por isso passa horas no banheiro, mas, quando aparece, ninguém passa por ele."
+        }
+      }
+    },
+    {
+      "id": 39, "characterId": 150, "arcId": 4,
+      "alias": "Hannyabal", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 42, "imageUrl": "",
+      "description": "Magellan's second in command, who dreams of his job and doesn't hide it well. He is clumsy and vain, but when the time comes, he gets up again and again with his double-bladed spear, refusing to let anyone leave.",
+      "translations": {
+        "pt": {
+          "alias": "Hannyabal", "epithet": "",
+          "description": "O segundo no comando, que sonha com o cargo de Magellan e não disfarça direito. É atrapalhado e vaidoso, mas na hora do aperto se levanta de novo e de novo com a sua lança de duas lâminas, sem deixar ninguém sair."
+        }
+      }
+    },
+    {
+      "id": 40, "characterId": 151, "arcId": 4,
+      "alias": "Domino", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 42, "imageUrl": "",
+      "description": "A guard in charge of receiving visitors and searching them. She takes her job very seriously, and ends up turned to stone for it.",
+      "translations": {
+        "pt": {
+          "alias": "Domino", "epithet": "",
+          "description": "Uma guarda que recebe as visitas e as revista. Leva o serviço muito a sério e, por isso mesmo, acaba transformada em pedra."
+        }
+      }
+    },
+    {
+      "id": 41, "characterId": 152, "arcId": 4,
+      "alias": "Sadi", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 42, "imageUrl": "",
+      "description": "A chief guard who loves to hear people scream. Magellan sends her to the hot floor to block the way down, and she doesn't treat the job as work: she treats it as fun.",
+      "translations": {
+        "pt": {
+          "alias": "Sadi", "epithet": "",
+          "description": "Chefe de guardas que adora ouvir os outros gritarem. Magellan a manda para o andar do fogo barrar o caminho para baixo, e ela não trata o serviço como trabalho: trata como diversão."
+        }
+      }
+    },
+    {
+      "id": 42, "characterId": 153, "arcId": 4,
+      "alias": "Saldeath", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 42, "imageUrl": "",
+      "description": "A small jailer who looks after the hungry floor and commands the Blugori, the blue gorilla guards. He fights with a net made of sea stone, which takes the strength out of anyone who ate a Devil Fruit.",
+      "translations": {
+        "pt": {
+          "alias": "Saldeath", "epithet": "",
+          "description": "Um carcereiro baixinho que cuida do andar da fome e comanda os Blugori, os gorilas azuis de guarda. Usa uma rede de pedra do mar, que tira as forças de quem comeu uma Akuma no Mi."
+        }
+      }
+    },
+    {
+      "id": 43, "characterId": 71, "arcId": 4,
+      "alias": "Bon Clay", "epithet": "Mr. 2", "bounty": null, "status": "Unknown",
+      "factionId": 5, "imageUrl": "",
+      "description": "Locked up since Alabasta, he says he can't leave a friend behind. He dresses up as anyone, and that's what saves Luffy twice. In the end he stays on the other side of the door so that the others can cross.",
+      "translations": {
+        "pt": {
+          "alias": "Bon Clay", "epithet": "Mr. 2",
+          "description": "Preso desde Alabasta, diz que não abandona um amigo. Assume o rosto de quem quiser, e é isso que salva Luffy duas vezes. No fim, fica do lado de cá da porta para os outros atravessarem."
+        }
+      }
+    },
+    {
+      "id": 44, "characterId": 11, "arcId": 4,
+      "alias": "Buggy", "epithet": "the Clown", "bounty": 15000000, "status": "Alive",
+      "factionId": 6, "imageUrl": "",
+      "description": "He was on the first floor, caught and bored, when Luffy showed up. He only agrees to help because he sees on the boy's arm a clue to a treasure. On the way out he discovers he has a talent for leading crowds, without ever meaning to.",
+      "translations": {
+        "pt": {
+          "alias": "Buggy", "epithet": "o Palhaço",
+          "description": "Estava no primeiro andar, preso e entediado, quando Luffy apareceu. Só ajuda porque vê no braço do rapaz a pista de um tesouro. Na saída descobre um talento para comandar multidões, sem querer."
+        }
+      }
+    },
+    {
+      "id": 45, "characterId": 58, "arcId": 4,
+      "alias": "Mr. 3", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "",
+      "description": "The wax man from Little Garden, now a prisoner. He comes along out of fear, stays out of convenience and, on the way out, uses his wax to protect Luffy from the poison.",
+      "translations": {
+        "pt": {
+          "alias": "Mr. 3", "epithet": "",
+          "description": "O homem de cera de Little Garden, agora preso. Vem junto por medo, fica por conveniência e, na saída, usa a cera para proteger Luffy do veneno."
+        }
+      }
+    },
+    {
+      "id": 46, "characterId": 154, "arcId": 4,
+      "alias": "Emporio Ivankov", "epithet": "Okama King", "bounty": null, "status": "Alive",
+      "factionId": 43, "imageUrl": "",
+      "description": "A giant with a giant head who reigns over a hidden refuge between two floors. Injects hormones that change bodies and moods. Belongs to the Revolutionary Army, knows Luffy's father and decides to help for that reason.",
+      "translations": {
+        "pt": {
+          "alias": "Emporio Ivankov", "epithet": "Rei dos Okama (Okama King)",
+          "description": "Um gigante de cabeça enorme que reina num refúgio escondido entre dois andares. Injeta hormônios que mudam corpo e ânimo. É do Exército Revolucionário, conhece o pai de Luffy e resolve ajudar por causa dele."
+        }
+      }
+    },
+    {
+      "id": 47, "characterId": 155, "arcId": 4,
+      "alias": "Inazuma", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 43, "imageUrl": "",
+      "description": "Ivankov's right hand. Cuts anything, walls and floors included, as if it were paper, with scissors for hands. Speaks little and solves much.",
+      "translations": {
+        "pt": {
+          "alias": "Inazuma", "epithet": "",
+          "description": "O braço direito de Ivankov. Corta qualquer coisa, parede e chão inclusive, como se fosse papel, com tesouras no lugar das mãos. Fala pouco e resolve muito."
+        }
+      }
+    },
+    {
+      "id": 48, "characterId": 156, "arcId": 4,
+      "alias": "Jinbe", "epithet": "Knight of the Sea", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "",
+      "description": "A fish-man and master of fish-man karate. He was one of the Seven Warlords, refused to fight against Whitebeard and ended up in the deepest floor, chained to the wall beside Ace.",
+      "translations": {
+        "pt": {
+          "alias": "Jinbe", "epithet": "Cavaleiro do Mar (Knight of the Sea)",
+          "description": "Um homem-peixe, mestre do caratê dos homens-peixe. Era um dos Sete Corsários, recusou-se a lutar contra Barba Branca e acabou no andar mais fundo, acorrentado à parede ao lado de Ace."
+        }
+      }
+    },
+    {
+      "id": 49, "characterId": 65, "arcId": 4,
+      "alias": "Crocodile", "epithet": "Desert King", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "",
+      "description": "The man Luffy defeated in Alabasta, now on the lowest floor. He joins the escape because he wants to reach Whitebeard. He doesn't ask anyone's forgiveness and nobody asks it of him.",
+      "translations": {
+        "pt": {
+          "alias": "Crocodile", "epithet": "Rei do Deserto",
+          "description": "O homem que Luffy derrubou em Alabasta, agora no andar mais fundo. Entra na fuga porque quer chegar até Barba Branca. Não pede perdão a ninguém, e ninguém pede o dele."
+        }
+      }
+    },
+    {
+      "id": 50, "characterId": 72, "arcId": 4,
+      "alias": "Daz Bonez", "epithet": "Mr. 1", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "",
+      "description": "Crocodile's former agent, with a body made of blades. When his old boss opens the cell, he follows him without asking a single question.",
+      "translations": {
+        "pt": {
+          "alias": "Daz Bonez", "epithet": "Mr. 1",
+          "description": "O antigo agente de Crocodile, com o corpo feito de lâminas. Quando o ex-chefe abre a cela, segue atrás dele sem fazer nenhuma pergunta."
+        }
+      }
+    },
+    {
+      "id": 51, "characterId": 66, "arcId": 4,
+      "alias": "Portgas D. Ace", "epithet": "Fire Fist", "bounty": null, "status": "Imprisoned",
+      "factionId": 16, "imageUrl": "",
+      "description": "Second division commander of the Whitebeard Pirates, defeated by Blackbeard and chained in the deepest floor, waiting for the day of the execution. Then Hancock brings him news that he didn't expect: Luffy has come for him.",
+      "translations": {
+        "pt": {
+          "alias": "Portgas D. Ace", "epithet": "Punho de Fogo",
+          "description": "Comandante da segunda divisão dos Piratas do Barba Branca, derrotado por Barba Negra e acorrentado no andar mais fundo, à espera da execução. Então Hancock lhe traz uma notícia que não esperava: Luffy veio atrás dele."
+        }
+      }
+    },
+    {
+      "id": 52, "characterId": 113, "arcId": 4,
+      "alias": "Garp", "epithet": "The Fist", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "",
+      "description": "Luffy and Ace's grandfather, a vice admiral. He goes down to the cell and speaks to the prisoner as a grandfather, knowing that he can do nothing about what comes next.",
+      "translations": {
+        "pt": {
+          "alias": "Garp", "epithet": "O Punho",
+          "description": "O avô de Luffy e de Ace, vice-almirante. Desce até a cela e fala com o preso como avô, sabendo que não pode fazer nada sobre o que vem depois."
+        }
+      }
+    },
+    {
+      "id": 53, "characterId": 141, "arcId": 4,
+      "alias": "Boa Hancock", "epithet": "Pirate Empress", "bounty": null, "status": "Alive",
+      "factionId": 40, "imageUrl": "",
+      "description": "She gets Luffy inside the prison hidden beneath her clothes and turns to stone whoever might see him. Outside the empress's arrogance, she sighs whenever she hears his name.",
+      "translations": {
+        "pt": {
+          "alias": "Boa Hancock", "epithet": "Imperatriz Pirata (Pirate Empress)",
+          "description": "Põe Luffy para dentro da prisão escondido debaixo da roupa e transforma em pedra quem possa vê-lo. Por trás da arrogância de imperatriz, suspira cada vez que ouve o nome dele."
+        }
+      }
+    },
+    {
+      "id": 54, "characterId": 148, "arcId": 4,
+      "alias": "Momonga", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "",
+      "description": "The vice admiral who escorts Hancock to Impel Down, without suspecting that she's carrying a stowaway.",
+      "translations": {
+        "pt": {
+          "alias": "Momonga", "epithet": "",
+          "description": "O vice-almirante que escolta Hancock até Impel Down, sem desconfiar que ela leva um passageiro escondido."
+        }
+      }
+    },
+    {
+      "id": 55, "characterId": 77, "arcId": 4,
+      "alias": "Marshall D. Teach", "epithet": "Blackbeard", "bounty": null, "status": "Alive",
+      "factionId": 19, "imageUrl": "",
+      "description": "Now a Warlord, he breaks into the prison for something nobody expects: to choose new crewmates among the worst prisoners. Every step of his plan leads somewhere he isn't saying.",
+      "translations": {
+        "pt": {
+          "alias": "Marshall D. Teach", "epithet": "Barba Negra",
+          "description": "Agora Corsário, invade a prisão atrás de algo que ninguém espera: escolher novos tripulantes entre os piores presos. Cada passo do plano leva a um lugar que ele não conta."
+        }
+      }
+    },
+    {
+      "id": 56, "characterId": 157, "arcId": 4,
+      "alias": "Shiryu", "epithet": "of the Rain", "bounty": null, "status": "Alive",
+      "factionId": 19, "imageUrl": "",
+      "description": "The former head jailer, locked up for killing prisoners for sport. Magellan frees him to stop the invaders. He takes back his sword, saves them with an antidote and leaves with them.",
+      "translations": {
+        "pt": {
+          "alias": "Shiryu", "epithet": "da Chuva (of the Rain)",
+          "description": "O antigo chefe dos carcereiros, preso por matar presos por diversão. Magellan o solta para deter os invasores. Ele pega de volta a espada, os salva com um antídoto e vai embora com eles."
+        }
+      }
+    },
+    {
+      "id": 57, "characterId": 1, "arcId": 4,
+      "alias": "Luffy", "epithet": "Straw Hat", "bounty": 300000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "",
+      "description": "He goes into the prison nobody has ever left to bring his brother out. Poisoned and frozen, he trades years of life for more strength. He arrives too late at the cell, and the only thing left is to get out with everyone.",
+      "translations": {
+        "pt": {
+          "alias": "Luffy", "epithet": "Chapéu de Palha",
+          "description": "Entra na prisão de onde ninguém saiu para tirar o irmão de lá. Envenenado e congelado, troca anos de vida por mais força. Chega tarde à cela, e só resta sair de lá com todo mundo."
+        }
+      }
+    },
+    {
+      "id": 58, "characterId": 158, "arcId": 5,
+      "alias": "Whitebeard", "epithet": "The Strongest Man in the World", "bounty": null, "status": "Deceased",
+      "factionId": 16, "imageUrl": "",
+      "description": "The old pirate who calls his crew his sons. His fruit makes the air, the sea and the ground shake. Old and ill, he still goes to war for one of them, and dies standing, leaving a sentence that changes the whole world.",
+      "translations": {
+        "pt": {
+          "alias": "Barba Branca", "epithet": "O Homem Mais Forte do Mundo",
+          "description": "O velho pirata que chama o bando de filhos. A sua fruta faz tremer o ar, o mar e o chão. Velho e doente, vai à guerra por um deles e morre de pé, deixando uma frase que muda o mundo inteiro."
+        }
+      }
+    },
+    {
+      "id": 59, "characterId": 66, "arcId": 5,
+      "alias": "Portgas D. Ace", "epithet": "Fire Fist", "bounty": null, "status": "Deceased",
+      "factionId": 16, "imageUrl": "",
+      "description": "On the execution platform, he learns that the whole world now knows whose son he is. He believed he didn't deserve to be born, until so many people came to fetch him. He is freed, and gives his life to protect Luffy.",
+      "translations": {
+        "pt": {
+          "alias": "Portgas D. Ace", "epithet": "Punho de Fogo",
+          "description": "No alto do cadafalso, descobre que o mundo inteiro agora sabe de quem é filho. Achava que não merecia ter nascido, até ver tanta gente vindo buscá-lo. É libertado e dá a vida para proteger Luffy."
+        }
+      }
+    },
+    {
+      "id": 60, "characterId": 159, "arcId": 5,
+      "alias": "Marco", "epithet": "the Phoenix", "bounty": null, "status": "Alive",
+      "factionId": 16, "imageUrl": "",
+      "description": "Commander of the first division and Whitebeard's right hand. He turns into a phoenix of blue flames that heal on their own, and crosses the battlefield blocking whatever would hit the others.",
+      "translations": {
+        "pt": {
+          "alias": "Marco", "epithet": "a Fênix",
+          "description": "Comandante da primeira divisão e braço direito de Barba Branca. Vira uma fênix de chamas azuis que se curam sozinhas e atravessa o campo barrando o que acertaria os outros."
+        }
+      }
+    },
+    {
+      "id": 61, "characterId": 160, "arcId": 5,
+      "alias": "Jozu", "epithet": "Diamond", "bounty": null, "status": "Alive",
+      "factionId": 16, "imageUrl": "",
+      "description": "Commander of the third division, a giant of a man whose body becomes diamond. He stands in front of a sword that could cut the sea and catches it with his chest.",
+      "translations": {
+        "pt": {
+          "alias": "Jozu", "epithet": "Diamante",
+          "description": "Comandante da terceira divisão, um homenzarrão que vira diamante. Coloca-se diante de um golpe capaz de cortar o mar e o segura no peito."
+        }
+      }
+    },
+    {
+      "id": 62, "characterId": 161, "arcId": 5,
+      "alias": "Squard", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 16, "imageUrl": "",
+      "description": "A captain allied with Whitebeard, who lost his crew to Roger. Deceived by Akainu, he stabs the man he considers a father, and receives his forgiveness.",
+      "translations": {
+        "pt": {
+          "alias": "Squard", "epithet": "",
+          "description": "Um capitão aliado de Barba Branca, que perdeu o seu bando para Roger. Enganado por Akainu, apunhala o homem que trata como pai e recebe dele o perdão."
+        }
+      }
+    },
+    {
+      "id": 63, "characterId": 162, "arcId": 5,
+      "alias": "Little Oars Jr.", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 16, "imageUrl": "",
+      "description": "A giant who towers over every other giant, and a captain allied with Whitebeard. Ace once gave him a huge straw hat that he made, and he crosses the whole bay to repay it.",
+      "translations": {
+        "pt": {
+          "alias": "Pequeno Oars Jr.", "epithet": "",
+          "description": "Um gigante maior que os gigantes, capitão aliado de Barba Branca. Ace um dia lhe deu um enorme chapéu de palha que fez, e ele atravessa a baía inteira para pagar a dívida."
+        }
+      }
+    },
+    {
+      "id": 64, "characterId": 163, "arcId": 5,
+      "alias": "Sengoku", "epithet": "the Buddha", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "",
+      "description": "Fleet admiral, the head of the Marines. He reveals Ace's father before the whole world and commands the battle from the platform. When he must, he turns into a golden giant.",
+      "translations": {
+        "pt": {
+          "alias": "Sengoku", "epithet": "o Buda",
+          "description": "Almirante de frota, a maior patente da Marinha. Revela diante do mundo quem é o pai de Ace e comanda a batalha do alto do cadafalso. Quando é preciso, vira um gigante dourado."
+        }
+      }
+    },
+    {
+      "id": 65, "characterId": 113, "arcId": 5,
+      "alias": "Garp", "epithet": "The Fist", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "",
+      "description": "He sits on the platform beside his condemned grandson. A Marine above all, he plants himself in Luffy's way, can't bring himself to fight back and, when Ace dies, weeps.",
+      "translations": {
+        "pt": {
+          "alias": "Garp", "epithet": "O Punho",
+          "description": "Senta-se no cadafalso ao lado do neto condenado. Marinheiro acima de tudo, põe-se no caminho de Luffy, não consegue revidar e, quando Ace morre, chora."
+        }
+      }
+    },
+    {
+      "id": 66, "characterId": 164, "arcId": 5,
+      "alias": "Akainu", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "",
+      "description": "One of the three admirals, made of magma. He believes that justice can't have pity, and doesn't spare anyone: neither pirates, nor Marines who run away. He is the one who kills Ace.",
+      "translations": {
+        "pt": {
+          "alias": "Akainu", "epithet": "",
+          "description": "Um dos três almirantes, feito de magma. Acha que a justiça não pode ter pena e não poupa ninguém: nem pirata, nem marinheiro que foge. É quem mata Ace."
+        }
+      }
+    },
+    {
+      "id": 67, "characterId": 96, "arcId": 5,
+      "alias": "Aokiji", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "",
+      "description": "The admiral of ice. With one gesture he freezes the tsunami and the sea, and turns the bay into a floor on which both sides can fight.",
+      "translations": {
+        "pt": {
+          "alias": "Aokiji", "epithet": "",
+          "description": "O almirante do gelo. Com um gesto congela o tsunami e o mar, e a baía vira um chão onde os dois lados podem lutar."
+        }
+      }
+    },
+    {
+      "id": 68, "characterId": 139, "arcId": 5,
+      "alias": "Kizaru", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "",
+      "description": "The admiral of light. He crosses the field in a flash, trades blows with Marco and breaks the key that Hancock gave Luffy.",
+      "translations": {
+        "pt": {
+          "alias": "Kizaru", "epithet": "",
+          "description": "O almirante da luz. Atravessa o campo num clarão, troca golpes com Marco e quebra a chave que Hancock deu a Luffy."
+        }
+      }
+    },
+    {
+      "id": 69, "characterId": 140, "arcId": 5,
+      "alias": "Sentomaru", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "",
+      "description": "He brings the army of Pacifistas that appears behind the pirates, closing the trap.",
+      "translations": {
+        "pt": {
+          "alias": "Sentomaru", "epithet": "",
+          "description": "Traz o exército de Pacifistas que aparece pelas costas dos piratas e fecha a armadilha."
+        }
+      }
+    },
+    {
+      "id": 70, "characterId": 42, "arcId": 5,
+      "alias": "Smoker", "epithet": "White Hunter", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "",
+      "description": "He catches up with Luffy at last, with his smoke and his sea stone staff, and is stopped by the empress.",
+      "translations": {
+        "pt": {
+          "alias": "Smoker", "epithet": "Caçador Branco",
+          "description": "Alcança Luffy enfim, com a fumaça e o bastão de pedra do mar, e é barrado pela imperatriz."
+        }
+      }
+    },
+    {
+      "id": 71, "characterId": 2, "arcId": 5,
+      "alias": "Koby", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 3, "imageUrl": "",
+      "description": "A young Marine who has just begun to hear the voices of those around him. When nobody else will, he asks for the fighting to stop, even knowing that it may cost him his life.",
+      "translations": {
+        "pt": {
+          "alias": "Coby", "epithet": "",
+          "description": "Um marinheiro novo que acaba de começar a ouvir as vozes de quem está em volta. Quando ninguém mais o faz, pede que a luta pare, mesmo sabendo que isso pode custar a vida."
+        }
+      }
+    },
+    {
+      "id": 72, "characterId": 29, "arcId": 5,
+      "alias": "Dracule Mihawk", "epithet": "Hawk-Eyes", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "",
+      "description": "The Warlord and greatest swordsman in the world. He comes because he owes the Government a duty, and wants to see how far the Straw Hat boy can go.",
+      "translations": {
+        "pt": {
+          "alias": "Dracule Mihawk", "epithet": "Olhos de Falcão",
+          "description": "O Corsário e maior espadachim do mundo. Vem porque deve isso ao Governo e quer ver até onde vai o garoto do chapéu de palha."
+        }
+      }
+    },
+    {
+      "id": 73, "characterId": 165, "arcId": 5,
+      "alias": "Donquixote Doflamingo", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "",
+      "description": "A Warlord in a pink feather coat who laughs at everything. Controls people as if they were puppets, and watches the war as if it were a show.",
+      "translations": {
+        "pt": {
+          "alias": "Donquixote Doflamingo", "epithet": "",
+          "description": "Um Corsário de casaco de penas cor-de-rosa que ri de tudo. Manipula pessoas como marionetes e assiste à guerra como quem assiste a um espetáculo."
+        }
+      }
+    },
+    {
+      "id": 74, "characterId": 115, "arcId": 5,
+      "alias": "Gecko Moria", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 28, "imageUrl": "",
+      "description": "The thief of shadows, back with zombies to fight on the Government's side.",
+      "translations": {
+        "pt": {
+          "alias": "Gecko Moria", "epithet": "",
+          "description": "O ladrão de sombras, de volta com zumbis para lutar do lado do Governo."
+        }
+      }
+    },
+    {
+      "id": 75, "characterId": 123, "arcId": 5,
+      "alias": "Bartholomew Kuma", "epithet": "Tyrant", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "",
+      "description": "He fights on the Marines' side, without recognizing anyone, not even his old friend Ivankov. The Warlord who sent the Straw Hats away no longer answers to the name he had.",
+      "translations": {
+        "pt": {
+          "alias": "Bartholomew Kuma", "epithet": "Tirano",
+          "description": "Luta do lado da Marinha sem reconhecer ninguém, nem o velho amigo Ivankov. O Corsário que espalhou o bando do Chapéu de Palha já não responde a quem ele era."
+        }
+      }
+    },
+    {
+      "id": 76, "characterId": 141, "arcId": 5,
+      "alias": "Boa Hancock", "epithet": "Pirate Empress", "bounty": null, "status": "Alive",
+      "factionId": 40, "imageUrl": "",
+      "description": "She fights on the Marines' side and helps Luffy without letting anyone notice. She gives him the key to Ace's cuffs, and turns to stone whoever gets in his way.",
+      "translations": {
+        "pt": {
+          "alias": "Boa Hancock", "epithet": "Imperatriz Pirata (Pirate Empress)",
+          "description": "Luta do lado da Marinha e ajuda Luffy sem deixar ninguém perceber. Entrega-lhe a chave das algemas de Ace e transforma em pedra quem atrapalha o caminho dele."
+        }
+      }
+    },
+    {
+      "id": 77, "characterId": 131, "arcId": 5,
+      "alias": "Trafalgar Law", "epithet": "Surgeon of Death", "bounty": 200000000, "status": "Alive",
+      "factionId": 33, "imageUrl": "",
+      "description": "He shows up with his submarine at the moment of the worst defeat, and takes Luffy and Jinbe away to operate on them. Why he did it, he doesn't say.",
+      "translations": {
+        "pt": {
+          "alias": "Trafalgar Law", "epithet": "Cirurgião da Morte",
+          "description": "Aparece com o seu submarino na hora da pior derrota e leva Luffy e Jinbe para operá-los. Não diz por que fez isso."
+        }
+      }
+    },
+    {
+      "id": 78, "characterId": 7, "arcId": 5,
+      "alias": "Shanks", "epithet": "Red-Haired", "bounty": null, "status": "Alive",
+      "factionId": 4, "imageUrl": "",
+      "description": "He arrives when the war has already taken too much. He stops an admiral's fist and offers a choice: end it now, or face him. Nobody wants to face him.",
+      "translations": {
+        "pt": {
+          "alias": "Shanks", "epithet": "Ruivo",
+          "description": "Chega quando a guerra já levou demais. Barra o punho de um almirante e oferece uma escolha: acabar agora ou encará-lo. Ninguém quer encará-lo."
+        }
+      }
+    },
+    {
+      "id": 79, "characterId": 77, "arcId": 5,
+      "alias": "Marshall D. Teach", "epithet": "Blackbeard", "bounty": null, "status": "Alive",
+      "factionId": 19, "imageUrl": "",
+      "description": "He arrives with prisoners out of Impel Down, finishes off the old man who was his captain and comes out with his power. It is the first time that one person has been seen with two Devil Fruits.",
+      "translations": {
+        "pt": {
+          "alias": "Marshall D. Teach", "epithet": "Barba Negra",
+          "description": "Chega com presos tirados de Impel Down, liquida o velho que foi seu capitão e sai com o poder dele. É a primeira vez que se vê alguém com duas Akuma no Mi."
+        }
+      }
+    },
+    {
+      "id": 80, "characterId": 156, "arcId": 5,
+      "alias": "Jinbe", "epithet": "Knight of the Sea", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "",
+      "description": "He throws Luffy over the walls, carries him away from the battle and takes a fist from an admiral meant for him.",
+      "translations": {
+        "pt": {
+          "alias": "Jinbe", "epithet": "Cavaleiro do Mar (Knight of the Sea)",
+          "description": "Atira Luffy por cima da muralha, carrega-o para longe da batalha e leva no corpo um soco de almirante que era para ele."
+        }
+      }
+    },
+    {
+      "id": 81, "characterId": 154, "arcId": 5,
+      "alias": "Emporio Ivankov", "epithet": "Okama King", "bounty": null, "status": "Alive",
+      "factionId": 43, "imageUrl": "",
+      "description": "He arrives with the escapees. He finds an old friend who doesn't know him anymore and, against his judgement, gives Luffy the hormones that keep him on his feet.",
+      "translations": {
+        "pt": {
+          "alias": "Emporio Ivankov", "epithet": "Rei dos Okama (Okama King)",
+          "description": "Chega com os fugitivos. Reencontra um velho amigo que não o conhece mais e, contra o bom senso, dá a Luffy os hormônios que o mantêm de pé."
+        }
+      }
+    },
+    {
+      "id": 82, "characterId": 155, "arcId": 5,
+      "alias": "Inazuma", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 43, "imageUrl": "",
+      "description": "With his scissors, he makes a ramp up to the execution platform, so that Luffy has a way to get there.",
+      "translations": {
+        "pt": {
+          "alias": "Inazuma", "epithet": "",
+          "description": "Com as tesouras, levanta uma rampa até o cadafalso para que Luffy tenha por onde chegar."
+        }
+      }
+    },
+    {
+      "id": 83, "characterId": 65, "arcId": 5,
+      "alias": "Crocodile", "epithet": "Desert King", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "",
+      "description": "He came to attack Whitebeard, and ends up helping the man he fought, against the Marines he despises even more.",
+      "translations": {
+        "pt": {
+          "alias": "Crocodile", "epithet": "Rei do Deserto",
+          "description": "Veio para atacar Barba Branca e acaba ajudando quem combateu, contra a Marinha, que despreza ainda mais."
+        }
+      }
+    },
+    {
+      "id": 84, "characterId": 72, "arcId": 5,
+      "alias": "Daz Bonez", "epithet": "Mr. 1", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "",
+      "description": "He follows Crocodile into the middle of the war without blinking.",
+      "translations": {
+        "pt": {
+          "alias": "Daz Bonez", "epithet": "Mr. 1",
+          "description": "Segue Crocodile para o meio da guerra sem piscar."
+        }
+      }
+    },
+    {
+      "id": 85, "characterId": 58, "arcId": 5,
+      "alias": "Mr. 3", "epithet": "", "bounty": null, "status": "Alive",
+      "factionId": 5, "imageUrl": "",
+      "description": "Disguised as an executioner, he makes a key out of wax that opens Ace's cuffs.",
+      "translations": {
+        "pt": {
+          "alias": "Mr. 3", "epithet": "",
+          "description": "Disfarçado de carrasco, faz de cera uma chave que abre as algemas de Ace."
+        }
+      }
+    },
+    {
+      "id": 86, "characterId": 11, "arcId": 5,
+      "alias": "Buggy", "epithet": "the Clown", "bounty": 15000000, "status": "Alive",
+      "factionId": 6, "imageUrl": "",
+      "description": "He arrives with a new army of escaped prisoners who take him for a great pirate. He films the battle so that the world sees it, and at the end catches the wounded as they fall.",
+      "translations": {
+        "pt": {
+          "alias": "Buggy", "epithet": "o Palhaço",
+          "description": "Chega com um exército novo de fugitivos que o tomam por um grande pirata. Filma a batalha para o mundo ver e, no fim, apanha os feridos que caem."
+        }
+      }
+    },
+    {
+      "id": 87, "characterId": 1, "arcId": 5,
+      "alias": "Luffy", "epithet": "Straw Hat", "bounty": 300000000, "status": "Alive",
+      "factionId": 1, "imageUrl": "",
+      "description": "He falls from the sky into the middle of the war. He crosses walls and admirals, reaches his brother and frees him, and then watches him die in his arms. For the first time, he can't get up on his own.",
+      "translations": {
+        "pt": {
+          "alias": "Luffy", "epithet": "Chapéu de Palha",
+          "description": "Cai do céu no meio da guerra. Atravessa muralhas e almirantes, chega ao irmão e o liberta, e depois o vê morrer nos seus braços. Pela primeira vez não consegue se levantar sozinho."
+        }
+      }
     }
   ],
   "events": [
@@ -578,6 +1337,391 @@
           "description": "O Kuma verdadeiro chega e toca em Zoro. Zoro some. Depois Brook, que tinha se posto na frente para proteger os outros. Depois Usopp, depois Sanji. Kuma cochicha algo no ouvido de Rayleigh e continua. Franky. Nami, que estende a mão. Chopper. Robin, com os dedos de Luffy quase nos dela. Em poucos minutos não resta ninguém a quem chamar. Luffy bate no chão e chora, porque não conseguiu salvar nem um dos amigos. Kuma diz que não vão se ver mais. Neste dia, neste lugar, o bando do Chapéu de Palha deixa de existir."
         }
       }
+    },
+    {
+      "id": 14, "arcIslandId": 4, "order": 1, "type": "Lore",
+      "title": "The Man Who Grew Mushrooms",
+      "description": "Luffy crashes into a jungle where nobody knows him. Hungry, he eats whatever he finds, and mushrooms start growing all over his body. Marguerite, Sweet Pea and Aphelandra find him and carry him to the village. They burn the mushrooms off and wash him. Only then do they notice that he isn't like them. Elder Nyon gives the news: that's a man, and men are forbidden on Amazon Lily.",
+      "translations": {
+        "pt": {
+          "title": "O Homem que Dava Cogumelos",
+          "description": "Luffy despenca numa selva onde ninguém o conhece. Com fome, come o que acha, e cogumelos começam a brotar pelo corpo inteiro. Marguerite, Sweet Pea e Aphelandra o encontram e o carregam para a vila. Queimam os cogumelos e lhe dão um banho. Só então percebem que ele não é como elas. A velha Nyon dá a notícia: aquilo é um homem, e homens são proibidos em Amazon Lily."
+        }
+      }
+    },
+    {
+      "id": 15, "arcIslandId": 4, "order": 2, "type": "Lore",
+      "title": "The Prisoner Who Runs Away",
+      "description": "Locked up and sentenced, Luffy breaks out through the roof and runs into the jungle, taking Marguerite with him. In the middle of the chase she tells him who rules the island: Boa Hancock, the Snake Princess. To leave, he would have to cross the Calm Belt, where there is no wind and the sea is full of monsters. The raft he builds doesn't survive the first try.",
+      "translations": {
+        "pt": {
+          "title": "O Prisioneiro que Foge",
+          "description": "Preso e condenado, Luffy arrebenta o telhado, foge para a selva e leva Marguerite consigo. No meio da perseguição ela conta quem manda na ilha: Boa Hancock, a Princesa Serpente. Para ir embora, seria preciso atravessar o Calm Belt, sem vento e cheio de monstros. A jangada que ele monta não resiste à primeira tentativa."
+        }
+      }
+    },
+    {
+      "id": 16, "arcIslandId": 4, "order": 3, "type": "Lore",
+      "title": "The Empress Says No",
+      "description": "Out on the water, a Marine ship brings a summons for Hancock: the World Government wants the Warlords at its side in a war. She refuses, and turns the whole crew to stone for daring to look at her. Only Vice Admiral Momonga holds out, at the price of a knife in his own hand. He leaves a deadline and waits. Back on the island, Nyon tries to make her obey and ends up thrown out of the window.",
+      "translations": {
+        "pt": {
+          "title": "A Imperatriz Diz Não",
+          "description": "No mar, um navio da Marinha traz uma convocação: o Governo Mundial quer os Corsários ao seu lado numa guerra. Hancock recusa e transforma em pedra a tripulação inteira, que ousou olhar para ela. Só o vice-almirante Momonga resiste, cravando uma faca na própria mão. Deixa um prazo e fica esperando. De volta à ilha, Nyon tenta convencê-la a obedecer e acaba jogada pela janela."
+        }
+      }
+    },
+    {
+      "id": 17, "arcIslandId": 4, "order": 4, "type": "Lore",
+      "title": "He Fell into the Wrong Bathtub",
+      "description": "Fleeing across the rooftops, Luffy falls straight into Hancock's bath. She is the one person who must never be seen from behind, and he sees the mark on her back. The sisters have a story ready: a gorgon's curse that turns to stone whoever looks. Hancock uses her power on him, and nothing happens. A man who sees her secret and doesn't turn to stone can only die.",
+      "translations": {
+        "pt": {
+          "title": "Caiu na Banheira Errada",
+          "description": "Fugindo pelos telhados, Luffy cai bem dentro do banho de Hancock. É a única pessoa que não pode ser vista de costas, e ele vê a marca nas costas dela. As irmãs têm uma história pronta: a maldição de uma górgona que petrifica quem olha. Hancock usa o seu poder nele, e nada acontece. Um homem que vê o seu segredo e não vira pedra só pode morrer."
+        }
+      }
+    },
+    {
+      "id": 18, "arcIslandId": 4, "order": 5, "type": "Combat",
+      "title": "A Show in the Arena",
+      "description": "The execution turns into entertainment in the arena, with the whole island watching. Hancock turns Marguerite, Sweet Pea and Aphelandra to stone for helping the man. Luffy knocks out the panther Bacura with one blow. The Kuja don't know what to make of it: they expected a victim and got a fighter. Then Hancock sends her two sisters down to finish the job.",
+      "translations": {
+        "pt": {
+          "title": "Espetáculo na Arena",
+          "description": "A execução vira espetáculo na arena, com a ilha inteira assistindo. Hancock transforma em pedra Marguerite, Sweet Pea e Aphelandra, por terem ajudado o homem. Luffy derruba a pantera Bacura com um golpe. As Kuja não sabem o que pensar: esperavam uma vítima e ganharam um lutador. Então Hancock manda as duas irmãs para terminar o serviço."
+        }
+      }
+    },
+    {
+      "id": 19, "arcIslandId": 4, "order": 6, "type": "Combat",
+      "title": "The Gorgon Sisters",
+      "description": "Sandersonia and Marigold turn into giant snakes, with a Haki that makes even a rubber man feel the blows. When they threaten to break Marguerite's statue, something leaves Luffy and knocks out half the stands. It is the Haki of the Supreme King (Haoshoku), and almost nobody is born with it. Then he goes into Gear Second and beats the two. Marigold's fire burns Sandersonia's cape, and Luffy covers her back before anyone can see it.",
+      "translations": {
+        "pt": {
+          "title": "As Irmãs Górgonas",
+          "description": "Sandersonia e Marigold viram cobras gigantes, com um Haki que faz até um homem de borracha sentir os golpes. Quando ameaçam quebrar a estátua de Marguerite, algo sai de Luffy e derruba metade das arquibancadas. É o Haki do Rei (Haoshoku), com que quase ninguém nasce. Depois ele entra no Gear Second e vence as duas. O fogo de Marigold queima a capa de Sandersonia, e Luffy cobre as costas dela antes que alguém veja."
+        }
+      }
+    },
+    {
+      "id": 20, "arcIslandId": 4, "order": 7, "type": "Lore",
+      "title": "Three Women or One Ship",
+      "description": "Hancock is impressed and offers Luffy a choice: a ship to go back, or the three statues made flesh again. He doesn't hesitate and asks for the women. It was what a man should not do: choose others over himself. Nobody in the palace expected it from him, much less the empress.",
+      "translations": {
+        "pt": {
+          "title": "Três Mulheres ou Um Navio",
+          "description": "Impressionada, Hancock oferece a Luffy uma escolha: um navio para voltar, ou as três estátuas de volta à carne. Ele não hesita e pede as mulheres. Era o que um homem não devia fazer: escolher os outros em vez de si. Ninguém no palácio esperava isso dele, muito menos a imperatriz."
+        }
+      }
+    },
+    {
+      "id": 21, "arcIslandId": 4, "order": 8, "type": "Lore",
+      "title": "The Hoof of the Celestial Dragon",
+      "description": "Hancock shows Luffy what she has been hiding. As girls, the three sisters were slaves of the Celestial Dragons, as the World Nobles are called, and on each back they branded a mark. The fish-man Fisher Tiger attacked Mary Geoise, freed the slaves and let them flee. Since then they have invented a curse so that nobody would ask. Luffy recognizes nothing to be ashamed of. He has already punched a Celestial Dragon.",
+      "translations": {
+        "pt": {
+          "title": "A Marca dos Dragões Celestiais",
+          "description": "Hancock mostra a Luffy o que esconde. Quando meninas, as três irmãs foram escravas dos Dragões Celestiais, como se chamam os Nobres Mundiais, e levaram uma marca nas costas. O homem-peixe Fisher Tiger atacou Mary Geoise, soltou os escravos e as deixou fugir. Desde então, inventaram uma maldição para que ninguém perguntasse. Luffy não vê motivo de vergonha nenhuma. Ele já deu um soco num Dragão Celestial."
+        }
+      }
+    },
+    {
+      "id": 22, "arcIslandId": 4, "order": 9, "type": "Lore",
+      "title": "A Sickness and a Newspaper",
+      "description": "Luffy learns from Nyon that Ace is going to be executed. He drops the idea of Sabaody: he is going to Impel Down, the great prison, to get his brother out. Hancock, for her part, can't breathe. It is love sickness, which Nyon knows well and which can kill. She changes her mind about the summons: she accepts to go to war, frees Momonga's crew and boards the Marine ship with a stowaway.",
+      "translations": {
+        "pt": {
+          "title": "Uma Doença e um Jornal",
+          "description": "Por Nyon, Luffy fica sabendo que Ace será executado. Desiste de Sabaody: vai a Impel Down, a grande prisão, tirar o irmão de lá. Hancock, por sua vez, mal consegue respirar. É a doença do amor, que Nyon conhece bem e que pode matar. Muda de ideia sobre a convocação: aceita ir à guerra, solta a tripulação de Momonga e embarca no navio da Marinha com um passageiro escondido."
+        }
+      }
+    },
+    {
+      "id": 23, "arcIslandId": 5, "order": 1, "type": "Lore",
+      "title": "A Stowaway Under a Cape",
+      "description": "On the lowest floor, Garp visits Ace and speaks to him not as a Marine but as a grandfather. Meanwhile a warship docks with Hancock aboard. She came as a Warlord to see the prisoner. Under her clothes comes Luffy. When the guard Domino searches her, Hancock turns her and the camera snails to stone, and the boy slips away. She takes him news to Ace: his brother is inside.",
+      "translations": {
+        "pt": {
+          "title": "Um Clandestino Sob o Manto",
+          "description": "No andar mais fundo, Garp visita Ace e lhe fala não como marinheiro, mas como avô. Enquanto isso, um navio de guerra atraca com Hancock. Ela veio como Corsária ver o preso. Por baixo da roupa vem Luffy. Quando a guarda Domino vai revistá-la, Hancock a transforma em pedra junto com os caracóis-câmera, e o rapaz escapa. Depois leva um recado a Ace: o irmão dele está aqui dentro."
+        }
+      }
+    },
+    {
+      "id": 24, "arcIslandId": 5, "order": 2, "type": "Lore",
+      "title": "A Clown on the First Floor",
+      "description": "The first floor is Crimson Hell: a forest of grass as sharp as blades and poisonous spiders. There Luffy bumps into Buggy, locked up and in a bad mood. Buggy doesn't want to know about rescuing anyone, until he sees on Luffy's arm a clue to Captain John's treasure. The two go down to the next floor, one by choice and the other because a guard knocks him through the hole.",
+      "translations": {
+        "pt": {
+          "title": "Um Palhaço no Primeiro Andar",
+          "description": "O primeiro andar é o Inferno Carmesim: uma mata de capim afiado como lâmina e aranhas venenosas. É ali que Luffy tromba com Buggy, preso e de mau humor. Buggy não quer saber de salvar ninguém, até ver no braço de Luffy a pista do tesouro do Capitão John. Os dois descem para o andar seguinte, um por escolha e o outro porque um guarda o derruba pelo buraco."
+        }
+      }
+    },
+    {
+      "id": 25, "arcIslandId": 5, "order": 3, "type": "Combat",
+      "title": "Keys on the Floor of the Beasts",
+      "description": "The second floor is Beast Hell. Luffy brings down a giant basilisk with Gear Third and wrecks the monitoring room. Buggy takes the keys that fall and opens cells, so that the confusion covers his own escape. Mr. 3, the wax man from Little Garden, joins the group as a guide. A sphinx runs them over, breaks the floor and all of them fall to the next level.",
+      "translations": {
+        "pt": {
+          "title": "Chaves no Andar das Feras",
+          "description": "O segundo andar é o Inferno das Feras. Luffy derruba um basilisco gigante com o Gear Third e destrói a sala de vigilância. Buggy pega as chaves caídas e abre celas, para a confusão cobrir a sua fuga. Mr. 3, o homem de cera de Little Garden, entra no grupo como guia. Uma esfinge atropela todos, arrebenta o chão, e eles caem no andar de baixo."
+        }
+      }
+    },
+    {
+      "id": 26, "arcIslandId": 5, "order": 4, "type": "Lore",
+      "title": "An Old Friend in a Cell",
+      "description": "The third floor is Starvation Hell: heat, no food and no water. The jailer Saldeath catches them with a net of sea stone, and only the sphinx, which drags it, manages to tear it. In a cell nearby is Bon Clay, the Mr. 2 who helped the crew in Alabasta. He frees Luffy from the sphinx and decides to go along. Luffy didn't expect to find a friend down here.",
+      "translations": {
+        "pt": {
+          "title": "Um Velho Amigo numa Cela",
+          "description": "O terceiro andar é o Inferno da Fome: calor, sem comida e sem água. O carcereiro Saldeath os prende numa rede de pedra do mar, e só a esfinge, que a arrasta, consegue rasgá-la. Numa cela ali perto está Bon Clay, o Mr. 2 que ajudou o bando em Alabasta. Ele solta Luffy da esfinge e resolve ir junto. Luffy não esperava achar um amigo aqui embaixo."
+        }
+      }
+    },
+    {
+      "id": 27, "arcIslandId": 5, "order": 5, "type": "Combat",
+      "title": "The Jailer Beast",
+      "description": "Guarding the floor is Minotaurus, a jailer as big as a house with a club in his hand. None of the four can bring him down alone. Buggy hides a bomb, Bon Clay kicks, Mr. 3 finishes off with wax and Luffy strikes. Enemies of other seas are now a team, without liking each other.",
+      "translations": {
+        "pt": {
+          "title": "A Fera Carcereira",
+          "description": "Quem guarda o andar é o Minotauro, um carcereiro do tamanho de uma casa, de porrete na mão. Nenhum dos quatro o derruba sozinho. Buggy esconde uma bomba, Bon Clay chuta, Mr. 3 arremata com cera e Luffy acerta. Inimigos de outros mares viram um time, sem gostar um do outro."
+        }
+      }
+    },
+    {
+      "id": 28, "arcIslandId": 5, "order": 6, "type": "Combat",
+      "title": "The Venom Warden",
+      "description": "On the fourth floor, Inferno Hell, prisoners work around a boiling cauldron of blood. Magellan comes himself. His poison takes the form of a dragon with several heads, and whoever touches it rots. Luffy can't win without touching it, so he touches it: hits him with Gear Second and poisons his own hands. Magellan takes him down and orders him thrown into the frozen floor. He has about a day left to live.",
+      "translations": {
+        "pt": {
+          "title": "O Diretor do Veneno",
+          "description": "No quarto andar, o Inferno das Chamas, os presos trabalham em volta de um caldeirão de sangue fervendo. Magellan vem em pessoa. O veneno dele toma a forma de um dragão de várias cabeças, e quem encosta apodrece. Luffy não tem como vencer sem encostar, então encosta: acerta um golpe com o Gear Second e envenena as próprias mãos. Magellan o derruba e manda jogá-lo no andar do gelo. Resta-lhe cerca de um dia de vida."
+        }
+      }
+    },
+    {
+      "id": 29, "arcIslandId": 5, "order": 7, "type": "Lore",
+      "title": "A Friend in the Snow",
+      "description": "Bon Clay escapes and comes back disguised as Hannyabal to fetch him. He drags Luffy through the frozen floor, where the cold kills and wolves hunt among the cells. When the wolves close in, Luffy frightens them off with his King's Haki without even knowing what he did. The two collapse in the snow. It is Inazuma who finds them and takes them to a place that isn't on any map of the prison.",
+      "translations": {
+        "pt": {
+          "title": "Um Amigo na Neve",
+          "description": "Bon Clay escapa e volta disfarçado de Hannyabal para buscá-lo. Arrasta Luffy pelo andar do gelo, onde o frio mata e os lobos caçam entre as celas. Quando os lobos se aproximam, Luffy os espanta com o Haki do Rei sem nem saber o que fez. Os dois desabam na neve. Quem os acha é Inazuma, que os leva a um lugar que não está em nenhum mapa da prisão."
+        }
+      }
+    },
+    {
+      "id": 30, "arcIslandId": 5, "order": 8, "type": "Lore",
+      "title": "Ten Years for One Day",
+      "description": "Newkama Land is a party hidden between two floors. Ivankov fights the poison with hormones, and the price is terrible: hours of pain and ten years of life lost. Bon Clay cheers outside the door until his voice and strength give out. Luffy wakes up standing. Ivankov learns that the boy is Dragon's son and decides to help him save Ace.",
+      "translations": {
+        "pt": {
+          "title": "Dez Anos por um Dia",
+          "description": "A Terra Newkama é uma festa escondida entre dois andares. Ivankov combate o veneno com hormônios, e o preço é alto: horas de dor e dez anos de vida a menos. Bon Clay torce do lado de fora até perder a voz e as forças. Luffy acorda em pé. Ivankov descobre que o rapaz é filho de Dragon e decide ajudá-lo a salvar Ace."
+        }
+      }
+    },
+    {
+      "id": 31, "arcIslandId": 5, "order": 9, "type": "Lore",
+      "title": "The Empty Cell",
+      "description": "Ace is gone: they have already taken him to be executed. In his cell is Jinbe, who tells Luffy what has happened. The guards shut the stairs and release sleeping gas, and Inazuma cuts the floor and folds it over the vents. Crocodile, in the same cell block, offers help to go after Whitebeard. Ivankov says he knows how to keep him in line. Jinbe and Crocodile join the escape.",
+      "translations": {
+        "pt": {
+          "title": "A Cela Vazia",
+          "description": "Ace já não está: foi levado para a execução. Na cela dele está Jinbe, que conta a Luffy o que aconteceu. Os guardas fecham as escadas e soltam gás do sono, e Inazuma corta o chão e o dobra sobre as saídas. Crocodile, no mesmo corredor, oferece ajuda para ir atrás de Barba Branca. Ivankov diz que sabe como mantê-lo na linha. Jinbe e Crocodile entram na fuga."
+        }
+      }
+    },
+    {
+      "id": 32, "arcIslandId": 5, "order": 10, "type": "Combat",
+      "title": "Blackbeard Walks In",
+      "description": "While the others are fleeing upward, someone comes in from above. Blackbeard and his crew storm the prison. Magellan frees the former head jailer Shiryu to deal with them, and Shiryu takes back his sword. Hannyabal keeps getting up to stop everyone. Luffy recognizes the man who handed Ace over, and the two fight until Jinbe pulls him away. Blackbeard carries on to the lowest floor, and Shiryu joins him.",
+      "translations": {
+        "pt": {
+          "title": "Barba Negra Entra pela Porta",
+          "description": "Enquanto uns sobem para fugir, alguém desce de cima. Barba Negra e o seu bando invadem a prisão. Magellan solta o antigo chefe dos carcereiros, Shiryu, para cuidar deles, e Shiryu pega de volta a espada. Hannyabal continua se levantando para parar todo mundo. Luffy reconhece quem entregou Ace, e os dois brigam até Jinbe puxá-lo. Barba Negra segue para o andar mais fundo, e Shiryu se junta a ele."
+        }
+      }
+    },
+    {
+      "id": 33, "arcIslandId": 5, "order": 11, "type": "Combat",
+      "title": "Wax Against Poison",
+      "description": "Ivankov and Inazuma stay behind to hold Magellan, and lose. On the first floor, Mr. 3 covers Luffy's hands and feet in wax, and only that way can he hit the warden. Magellan pulls the warships away from the dock so that nobody escapes. Jinbe tears out a door, puts Buggy, Crocodile and Mr. 1 on top and throws them at a ship. Magellan's last attack is one that even wax can't hold.",
+      "translations": {
+        "pt": {
+          "title": "Cera contra Veneno",
+          "description": "Ivankov e Inazuma ficam para trás para segurar Magellan e perdem. No primeiro andar, Mr. 3 cobre de cera as mãos e os pés de Luffy, e só assim ele consegue acertar o diretor. Magellan manda os navios de guerra se afastarem do cais, para ninguém fugir. Jinbe arranca uma porta, põe Buggy, Crocodile e Mr. 1 em cima e os atira em direção a um navio. O último golpe de Magellan é um que nem a cera segura."
+        }
+      }
+    },
+    {
+      "id": 34, "arcIslandId": 5, "order": 12, "type": "Lore",
+      "title": "The Friend Who Opened the Gate",
+      "description": "Jinbe's whale sharks take the fugitives out to sea, but the Gate of Justice is shut. Bon Clay disguises himself as Magellan, orders it to open and breaks the machinery. The ship passes through, and the gate closes behind it. On the Den Den Mushi he bids Luffy goodbye and urges him to save Ace. The real Magellan finds him there. More than two hundred prisoners sail toward Marineford.",
+      "translations": {
+        "pt": {
+          "title": "O Amigo que Abriu o Portão",
+          "description": "Os tubarões-baleia de Jinbe levam os fugitivos para o mar, mas o Portão da Justiça está fechado. Bon Clay se disfarça de Magellan, manda abrir e quebra o mecanismo. O navio passa, e o portão se fecha atrás. Pelo Den Den Mushi ele se despede de Luffy e pede que salve Ace. O verdadeiro Magellan o encontra ali. Mais de duzentos presos navegam rumo a Marineford."
+        }
+      }
+    },
+    {
+      "id": 35, "arcIslandId": 6, "order": 1, "type": "Lore",
+      "title": "The Island Gets Ready",
+      "description": "The families are evacuated. About a hundred thousand Marines line up around the bay, with dozens of warships, five of the Warlords and the three admirals. Ace is taken to the execution platform in the middle of the plaza, and the whole world is watching by video. Everyone knows that Whitebeard will come. The only thing they don't know is from where.",
+      "translations": {
+        "pt": {
+          "title": "A Ilha se Prepara",
+          "description": "As famílias são retiradas. Cerca de cem mil marinheiros se alinham em volta da baía, com dezenas de navios de guerra, cinco dos Corsários e os três almirantes. Ace é levado ao cadafalso no meio da praça, e o mundo inteiro assiste pela transmissão. Todos sabem que Barba Branca vem. Só não sabem de onde."
+        }
+      }
+    },
+    {
+      "id": 36, "arcIslandId": 6, "order": 2, "type": "Lore",
+      "title": "The Son of the King",
+      "description": "Before anyone fights, Sengoku tells the world who Ace is: the son of Gol D. Roger, the Pirate King. His mother, Rouge, kept him in her womb for twenty months so that the Government wouldn't find him, and died when he was born. For the admiral of the fleet, a son of that blood cannot go on living.",
+      "translations": {
+        "pt": {
+          "title": "O Filho do Rei",
+          "description": "Antes de qualquer golpe, Sengoku conta ao mundo quem é Ace: filho de Gol D. Roger, o Rei dos Piratas. A mãe, Rouge, o carregou no ventre por vinte meses para que o Governo não o encontrasse, e morreu ao dar à luz. Para o almirante de frota, um filho desse sangue não pode continuar vivo."
+        }
+      }
+    },
+    {
+      "id": 37, "arcIslandId": 6, "order": 3, "type": "Lore",
+      "title": "The Sea Rises inside the Bay",
+      "description": "Whitebeard's ships surface in the middle of the bay, where nobody expected them. The old man strikes the air, and the whole sea answers with two enormous waves that rise over Marineford. He tells Ace that help has come. Ace, on the platform, asks his father to leave.",
+      "translations": {
+        "pt": {
+          "title": "O Mar Sobe na Baía",
+          "description": "Os navios de Barba Branca emergem no meio da baía, por onde ninguém esperava. O velho dá um golpe no ar, e o mar responde com duas ondas gigantes que se erguem sobre Marineford. Ele avisa a Ace que o socorro chegou. Ace, no cadafalso, pede ao pai que vá embora."
+        }
+      }
+    },
+    {
+      "id": 38, "arcIslandId": 6, "order": 4, "type": "Combat",
+      "title": "Ice over the Waves",
+      "description": "Aokiji freezes the waves and then the whole bay, and the sea becomes a battlefield. Jozu stops with his body Mihawk's cut, meant for Whitebeard. Marco, the phoenix, faces Kizaru. Jozu throws a block of ice as big as a hill, and Akainu melts it with magma. It's the war between the strongest that anyone has seen.",
+      "translations": {
+        "pt": {
+          "title": "Gelo sobre as Ondas",
+          "description": "Aokiji congela as ondas e depois a baía inteira, e o mar vira campo de batalha. Jozu barra com o corpo o golpe de Mihawk que ia em Barba Branca. Marco, a fênix, encara Kizaru. Jozu atira um bloco de gelo do tamanho de um morro, e Akainu o derrete com magma. É a guerra entre os mais fortes que alguém já viu."
+        }
+      }
+    },
+    {
+      "id": 39, "arcIslandId": 6, "order": 5, "type": "Combat",
+      "title": "The Giant's Debt",
+      "description": "Little Oars Jr. walks over ships and Marines toward the platform: Ace once made him a huge straw hat, and he hasn't forgotten it. Kuma, Doflamingo and Moria stop him together: a blast, a cut leg and a spear made of shadow. He falls a few steps from the platform and doesn't get up. He still has one last job.",
+      "translations": {
+        "pt": {
+          "title": "A Dívida do Gigante",
+          "description": "O Pequeno Oars Jr. anda por cima de navios e marinheiros rumo ao cadafalso: Ace um dia lhe fez um chapéu de palha enorme, e ele não esqueceu. Kuma, Doflamingo e Moria o param juntos: um estouro, uma perna cortada e uma lança de sombra. Ele cai a poucos passos do cadafalso e não se levanta. Ainda lhe resta um último serviço."
+        }
+      }
+    },
+    {
+      "id": 40, "arcIslandId": 6, "order": 6, "type": "Lore",
+      "title": "From the Sky",
+      "description": "A ship falls from the sky into the frozen bay, full of the escapees from Impel Down. Jinbe pulls them out of the water. Crocodile goes straight for Whitebeard, and Luffy gets in the way. He shouts to his brother that he came to fetch him and that he's going to be the Pirate King. The whole battlefield stops to look at the boy.",
+      "translations": {
+        "pt": {
+          "title": "Do Céu",
+          "description": "Um navio cai do céu sobre a baía congelada, cheio de fugitivos de Impel Down. Jinbe os tira da água. Crocodile vai direto em Barba Branca, e Luffy se põe na frente. Grita para o irmão que veio buscá-lo e que vai ser o Rei dos Piratas. O campo de batalha inteiro para para olhar o garoto."
+        }
+      }
+    },
+    {
+      "id": 41, "arcIslandId": 6, "order": 7, "type": "Combat",
+      "title": "Walls on the Way",
+      "description": "Sengoku announces that the boy is Dragon's son. From there on, everyone wants to stop him. Jinbe clears away Moria's zombies. Smoker reaches him with his smoke, and Hancock kicks him away and gives Luffy the key to the cuffs. Ivankov finds Kuma, his old friend, and learns that he no longer has any memory. Mihawk stands in the middle of the way, and Vista, a commander, steps in to protect Luffy.",
+      "translations": {
+        "pt": {
+          "title": "Muralhas no Caminho",
+          "description": "Sengoku anuncia que o rapaz é filho de Dragon. A partir daí, todos querem pará-lo. Jinbe limpa o caminho dos zumbis de Moria. Smoker o alcança com a fumaça, e Hancock o afasta com um chute e entrega a Luffy a chave das algemas. Ivankov encontra Kuma, o velho amigo, e descobre que ele já não tem memória. Mihawk fica no meio do caminho, e Vista, um comandante, entra para proteger Luffy."
+        }
+      }
+    },
+    {
+      "id": 42, "arcIslandId": 6, "order": 8, "type": "Lore",
+      "title": "The Blade from Behind",
+      "description": "Sengoku orders the Pacifistas to appear behind the pirates, and the trap closes. In the middle of the confusion, Squard, one of Whitebeard's allies, buries his sword in the old man's chest. Akainu had told him that Whitebeard had traded his allies for Ace's life. Whitebeard doesn't get angry. He forgives his son, breaks the ice to open a way out for those who want to leave and asks everyone to decide whom they trust. They come back to fight.",
+      "translations": {
+        "pt": {
+          "title": "A Lâmina pelas Costas",
+          "description": "Sengoku manda os Pacifistas surgirem atrás dos piratas, e a armadilha se fecha. No meio da confusão, Squard, um dos aliados de Barba Branca, crava a espada no peito do velho. Akainu lhe contou que Barba Branca trocou os aliados pela vida de Ace. Barba Branca não se irrita. Perdoa o filho, quebra o gelo para abrir uma saída a quem quiser ir embora e pede que cada um decida em quem confia. Todos voltam a lutar."
+        }
+      }
+    },
+    {
+      "id": 43, "arcIslandId": 6, "order": 9, "type": "Combat",
+      "title": "Over the Walls",
+      "description": "Iron walls rise around the bay, and the cannons start firing into the middle of the ice. Akainu's magma burns Whitebeard's ship. Jinbe throws Luffy over the wall on a column of water, and he lands among the admirals. Whitebeard reveals a last ship, and Oars Jr. drags it through the breach before falling again. Kizaru and the vice admirals beat Luffy until he stays down, and Garp knocks Marco away when he tries to get to Ace.",
+      "translations": {
+        "pt": {
+          "title": "Por Cima da Muralha",
+          "description": "Muralhas de ferro sobem em volta da baía, e os canhões passam a atirar no meio do gelo. O magma de Akainu queima o navio de Barba Branca. Jinbe arremessa Luffy por cima da muralha numa coluna de água, e ele cai entre os almirantes. Barba Branca revela um último navio, e Oars Jr. o arrasta pela brecha antes de cair de vez. Kizaru e os vice-almirantes batem em Luffy até ele ficar no chão, e Garp derruba Marco quando este tenta chegar a Ace."
+        }
+      }
+    },
+    {
+      "id": 44, "arcIslandId": 6, "order": 10, "type": "Combat",
+      "title": "The King's Haki",
+      "description": "Ivankov gives Luffy one more dose of hormones, warning that it can kill him. Ace, on the platform, admits at last that he wants to live. When the executioners raise the blades, a wave of Haki comes out of Luffy without him noticing, and they fall unconscious. Inazuma raises a ramp to the top. Garp stands in the way, but can't bring himself to fight back, and Luffy knocks him down.",
+      "translations": {
+        "pt": {
+          "title": "O Haki do Rei",
+          "description": "Ivankov dá a Luffy mais uma dose de hormônios, avisando que pode matá-lo. Ace, no cadafalso, admite enfim que quer viver. Quando os carrascos levantam as lâminas, uma onda de Haki sai de Luffy sem ele perceber, e eles desmaiam. Inazuma levanta uma rampa até o alto. Garp se põe no caminho, mas não consegue revidar, e Luffy o derruba."
+        }
+      }
+    },
+    {
+      "id": 45, "arcIslandId": 6, "order": 11, "type": "Combat",
+      "title": "The Wax Key",
+      "description": "Kizaru breaks the key that Hancock gave Luffy. Sengoku turns into a golden giant and strikes the platform. Mr. 3, disguised as an executioner, has already made another key of wax. Luffy opens the cuffs while the platform falls apart, and Ace takes his brother through the flames. For the first time that day, they're fighting side by side.",
+      "translations": {
+        "pt": {
+          "title": "A Chave de Cera",
+          "description": "Kizaru quebra a chave que Hancock deu a Luffy. Sengoku vira um gigante dourado e golpeia o cadafalso. Mr. 3, disfarçado de carrasco, já fez outra chave de cera. Luffy abre as algemas enquanto o cadafalso desaba, e Ace atravessa as chamas com o irmão. Pela primeira vez naquele dia, lutam lado a lado."
+        }
+      }
+    },
+    {
+      "id": 46, "arcIslandId": 6, "order": 12, "type": "Combat",
+      "title": "A Brother for a Brother",
+      "description": "Whitebeard orders everyone to leave for the New World and stays behind alone. Akainu mocks the old man, and Ace turns back to answer. Luffy has no strength left and falls, and the magma goes for him. Ace stands in the way and takes the blow in his chest. In Luffy's arms, he thanks everyone who loved him. His vivre card burns to the end.",
+      "translations": {
+        "pt": {
+          "title": "Um Irmão pelo Outro",
+          "description": "Barba Branca manda todos irem para o Novo Mundo e fica sozinho para trás. Akainu zomba do velho, e Ace volta para responder. Luffy já não tem forças e cai, e o magma vai nele. Ace se põe na frente e leva o golpe no peito. Nos braços de Luffy, agradece a todos que o amaram. O Vivre Card dele queima até o fim."
+        }
+      }
+    },
+    {
+      "id": 47, "arcIslandId": 6, "order": 13, "type": "Combat",
+      "title": "The Old Man Stays Standing",
+      "description": "Jinbe carries Luffy away, and Whitebeard splits the plaza in two to hold back the Marines. Then Blackbeard appears with prisoners from the lowest floor, and they all attack at once. Before dying on his feet, Whitebeard says that the treasure of Roger exists: One Piece is real. Teach takes the old man's power for himself and starts to destroy the island.",
+      "translations": {
+        "pt": {
+          "title": "O Velho Morre de Pé",
+          "description": "Jinbe carrega Luffy embora, e Barba Branca racha a praça ao meio para conter a Marinha. Então surge Barba Negra com presos do andar mais fundo, e todos atacam de uma vez. Antes de morrer de pé, Barba Branca diz que o tesouro de Roger existe: o One Piece é real. Teach toma para si o poder do velho e começa a destruir a ilha."
+        }
+      }
+    },
+    {
+      "id": 48, "arcIslandId": 6, "order": 14, "type": "Lore",
+      "title": "A Few Seconds of Courage",
+      "description": "Akainu goes after Luffy and Jinbe to finish them off. Crocodile throws them clear, Buggy catches them, and Law arrives with his submarine. Koby stands in the way and asks for the killing to stop. The admiral raises his fist against the young Marine, and a sword stops it: Shanks has arrived. He offers to end it, and nobody wants to take him on. The war is over, and Law dives with Luffy.",
+      "translations": {
+        "pt": {
+          "title": "Alguns Segundos de Coragem",
+          "description": "Akainu vai atrás de Luffy e Jinbe para acabar com eles. Crocodile os joga para longe, Buggy os apanha, e Law chega com o submarino. Coby se põe no meio e pede que a matança pare. O almirante ergue o punho contra o jovem marinheiro, e uma espada o segura: Shanks chegou. Ele propõe o fim, e ninguém quer encará-lo. A guerra acabou, e Law mergulha com Luffy."
+        }
+      }
     }
   ],
   "eventParticipants": [
@@ -669,6 +1813,199 @@
     { "eventId": 13, "characterVersionId": 22 },
     { "eventId": 13, "characterVersionId": 25 },
     { "eventId": 13, "characterVersionId": 26 },
-    { "eventId": 13, "characterVersionId": 6 }
+    { "eventId": 13, "characterVersionId": 6 },
+    { "eventId": 14, "characterVersionId": 37 },
+    { "eventId": 14, "characterVersionId": 32 },
+    { "eventId": 14, "characterVersionId": 33 },
+    { "eventId": 14, "characterVersionId": 34 },
+    { "eventId": 14, "characterVersionId": 35 },
+    { "eventId": 15, "characterVersionId": 37 },
+    { "eventId": 15, "characterVersionId": 32 },
+    { "eventId": 15, "characterVersionId": 35 },
+    { "eventId": 16, "characterVersionId": 29 },
+    { "eventId": 16, "characterVersionId": 36 },
+    { "eventId": 16, "characterVersionId": 35 },
+    { "eventId": 16, "characterVersionId": 30 },
+    { "eventId": 16, "characterVersionId": 31 },
+    { "eventId": 17, "characterVersionId": 37 },
+    { "eventId": 17, "characterVersionId": 29 },
+    { "eventId": 17, "characterVersionId": 30 },
+    { "eventId": 17, "characterVersionId": 31 },
+    { "eventId": 18, "characterVersionId": 37 },
+    { "eventId": 18, "characterVersionId": 29 },
+    { "eventId": 18, "characterVersionId": 32 },
+    { "eventId": 18, "characterVersionId": 33 },
+    { "eventId": 18, "characterVersionId": 34 },
+    { "eventId": 18, "characterVersionId": 30 },
+    { "eventId": 18, "characterVersionId": 31 },
+    { "eventId": 19, "characterVersionId": 37 },
+    { "eventId": 19, "characterVersionId": 30 },
+    { "eventId": 19, "characterVersionId": 31 },
+    { "eventId": 19, "characterVersionId": 32 },
+    { "eventId": 19, "characterVersionId": 29 },
+    { "eventId": 20, "characterVersionId": 37 },
+    { "eventId": 20, "characterVersionId": 29 },
+    { "eventId": 20, "characterVersionId": 32 },
+    { "eventId": 20, "characterVersionId": 33 },
+    { "eventId": 20, "characterVersionId": 34 },
+    { "eventId": 21, "characterVersionId": 29 },
+    { "eventId": 21, "characterVersionId": 30 },
+    { "eventId": 21, "characterVersionId": 31 },
+    { "eventId": 21, "characterVersionId": 37 },
+    { "eventId": 22, "characterVersionId": 37 },
+    { "eventId": 22, "characterVersionId": 35 },
+    { "eventId": 22, "characterVersionId": 29 },
+    { "eventId": 22, "characterVersionId": 36 },
+    { "eventId": 22, "characterVersionId": 32 },
+    { "eventId": 23, "characterVersionId": 51 },
+    { "eventId": 23, "characterVersionId": 52 },
+    { "eventId": 23, "characterVersionId": 53 },
+    { "eventId": 23, "characterVersionId": 54 },
+    { "eventId": 23, "characterVersionId": 40 },
+    { "eventId": 23, "characterVersionId": 57 },
+    { "eventId": 24, "characterVersionId": 57 },
+    { "eventId": 24, "characterVersionId": 44 },
+    { "eventId": 25, "characterVersionId": 57 },
+    { "eventId": 25, "characterVersionId": 44 },
+    { "eventId": 25, "characterVersionId": 45 },
+    { "eventId": 26, "characterVersionId": 57 },
+    { "eventId": 26, "characterVersionId": 44 },
+    { "eventId": 26, "characterVersionId": 45 },
+    { "eventId": 26, "characterVersionId": 43 },
+    { "eventId": 26, "characterVersionId": 42 },
+    { "eventId": 27, "characterVersionId": 57 },
+    { "eventId": 27, "characterVersionId": 44 },
+    { "eventId": 27, "characterVersionId": 45 },
+    { "eventId": 27, "characterVersionId": 43 },
+    { "eventId": 28, "characterVersionId": 57 },
+    { "eventId": 28, "characterVersionId": 38 },
+    { "eventId": 28, "characterVersionId": 39 },
+    { "eventId": 28, "characterVersionId": 41 },
+    { "eventId": 28, "characterVersionId": 44 },
+    { "eventId": 28, "characterVersionId": 45 },
+    { "eventId": 29, "characterVersionId": 43 },
+    { "eventId": 29, "characterVersionId": 57 },
+    { "eventId": 29, "characterVersionId": 47 },
+    { "eventId": 30, "characterVersionId": 46 },
+    { "eventId": 30, "characterVersionId": 47 },
+    { "eventId": 30, "characterVersionId": 57 },
+    { "eventId": 30, "characterVersionId": 43 },
+    { "eventId": 31, "characterVersionId": 57 },
+    { "eventId": 31, "characterVersionId": 48 },
+    { "eventId": 31, "characterVersionId": 46 },
+    { "eventId": 31, "characterVersionId": 47 },
+    { "eventId": 31, "characterVersionId": 49 },
+    { "eventId": 32, "characterVersionId": 55 },
+    { "eventId": 32, "characterVersionId": 56 },
+    { "eventId": 32, "characterVersionId": 57 },
+    { "eventId": 32, "characterVersionId": 48 },
+    { "eventId": 32, "characterVersionId": 39 },
+    { "eventId": 32, "characterVersionId": 38 },
+    { "eventId": 33, "characterVersionId": 38 },
+    { "eventId": 33, "characterVersionId": 57 },
+    { "eventId": 33, "characterVersionId": 45 },
+    { "eventId": 33, "characterVersionId": 46 },
+    { "eventId": 33, "characterVersionId": 47 },
+    { "eventId": 33, "characterVersionId": 48 },
+    { "eventId": 33, "characterVersionId": 44 },
+    { "eventId": 33, "characterVersionId": 49 },
+    { "eventId": 33, "characterVersionId": 50 },
+    { "eventId": 34, "characterVersionId": 43 },
+    { "eventId": 34, "characterVersionId": 57 },
+    { "eventId": 34, "characterVersionId": 48 },
+    { "eventId": 34, "characterVersionId": 38 },
+    { "eventId": 34, "characterVersionId": 44 },
+    { "eventId": 35, "characterVersionId": 59 },
+    { "eventId": 35, "characterVersionId": 64 },
+    { "eventId": 35, "characterVersionId": 65 },
+    { "eventId": 35, "characterVersionId": 66 },
+    { "eventId": 35, "characterVersionId": 67 },
+    { "eventId": 35, "characterVersionId": 68 },
+    { "eventId": 35, "characterVersionId": 72 },
+    { "eventId": 35, "characterVersionId": 73 },
+    { "eventId": 35, "characterVersionId": 74 },
+    { "eventId": 35, "characterVersionId": 75 },
+    { "eventId": 35, "characterVersionId": 76 },
+    { "eventId": 36, "characterVersionId": 64 },
+    { "eventId": 36, "characterVersionId": 59 },
+    { "eventId": 36, "characterVersionId": 65 },
+    { "eventId": 37, "characterVersionId": 58 },
+    { "eventId": 37, "characterVersionId": 59 },
+    { "eventId": 37, "characterVersionId": 60 },
+    { "eventId": 37, "characterVersionId": 61 },
+    { "eventId": 38, "characterVersionId": 67 },
+    { "eventId": 38, "characterVersionId": 61 },
+    { "eventId": 38, "characterVersionId": 72 },
+    { "eventId": 38, "characterVersionId": 58 },
+    { "eventId": 38, "characterVersionId": 60 },
+    { "eventId": 38, "characterVersionId": 68 },
+    { "eventId": 38, "characterVersionId": 66 },
+    { "eventId": 39, "characterVersionId": 63 },
+    { "eventId": 39, "characterVersionId": 59 },
+    { "eventId": 39, "characterVersionId": 75 },
+    { "eventId": 39, "characterVersionId": 73 },
+    { "eventId": 39, "characterVersionId": 74 },
+    { "eventId": 39, "characterVersionId": 58 },
+    { "eventId": 40, "characterVersionId": 87 },
+    { "eventId": 40, "characterVersionId": 80 },
+    { "eventId": 40, "characterVersionId": 81 },
+    { "eventId": 40, "characterVersionId": 82 },
+    { "eventId": 40, "characterVersionId": 83 },
+    { "eventId": 40, "characterVersionId": 84 },
+    { "eventId": 40, "characterVersionId": 85 },
+    { "eventId": 40, "characterVersionId": 86 },
+    { "eventId": 40, "characterVersionId": 58 },
+    { "eventId": 40, "characterVersionId": 59 },
+    { "eventId": 41, "characterVersionId": 87 },
+    { "eventId": 41, "characterVersionId": 64 },
+    { "eventId": 41, "characterVersionId": 80 },
+    { "eventId": 41, "characterVersionId": 74 },
+    { "eventId": 41, "characterVersionId": 70 },
+    { "eventId": 41, "characterVersionId": 76 },
+    { "eventId": 41, "characterVersionId": 81 },
+    { "eventId": 41, "characterVersionId": 75 },
+    { "eventId": 41, "characterVersionId": 72 },
+    { "eventId": 42, "characterVersionId": 58 },
+    { "eventId": 42, "characterVersionId": 62 },
+    { "eventId": 42, "characterVersionId": 66 },
+    { "eventId": 42, "characterVersionId": 69 },
+    { "eventId": 42, "characterVersionId": 64 },
+    { "eventId": 43, "characterVersionId": 87 },
+    { "eventId": 43, "characterVersionId": 80 },
+    { "eventId": 43, "characterVersionId": 66 },
+    { "eventId": 43, "characterVersionId": 68 },
+    { "eventId": 43, "characterVersionId": 63 },
+    { "eventId": 43, "characterVersionId": 58 },
+    { "eventId": 43, "characterVersionId": 60 },
+    { "eventId": 43, "characterVersionId": 65 },
+    { "eventId": 44, "characterVersionId": 87 },
+    { "eventId": 44, "characterVersionId": 81 },
+    { "eventId": 44, "characterVersionId": 59 },
+    { "eventId": 44, "characterVersionId": 82 },
+    { "eventId": 44, "characterVersionId": 65 },
+    { "eventId": 45, "characterVersionId": 87 },
+    { "eventId": 45, "characterVersionId": 59 },
+    { "eventId": 45, "characterVersionId": 64 },
+    { "eventId": 45, "characterVersionId": 85 },
+    { "eventId": 45, "characterVersionId": 68 },
+    { "eventId": 46, "characterVersionId": 59 },
+    { "eventId": 46, "characterVersionId": 87 },
+    { "eventId": 46, "characterVersionId": 66 },
+    { "eventId": 46, "characterVersionId": 58 },
+    { "eventId": 46, "characterVersionId": 80 },
+    { "eventId": 47, "characterVersionId": 58 },
+    { "eventId": 47, "characterVersionId": 80 },
+    { "eventId": 47, "characterVersionId": 79 },
+    { "eventId": 47, "characterVersionId": 64 },
+    { "eventId": 47, "characterVersionId": 66 },
+    { "eventId": 48, "characterVersionId": 66 },
+    { "eventId": 48, "characterVersionId": 87 },
+    { "eventId": 48, "characterVersionId": 80 },
+    { "eventId": 48, "characterVersionId": 83 },
+    { "eventId": 48, "characterVersionId": 86 },
+    { "eventId": 48, "characterVersionId": 77 },
+    { "eventId": 48, "characterVersionId": 71 },
+    { "eventId": 48, "characterVersionId": 78 },
+    { "eventId": 48, "characterVersionId": 79 }
   ]
 }

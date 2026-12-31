@@ -1117,6 +1117,44 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Rusukaina",
+      "slug": "rusukaina",
+      "description": "An uninhabited island in the Calm Belt, northwest of Amazon Lily, where the season changes every week: forty-eight of them in a single year. Three volcanoes rise above rocky terraces and giant flat-topped trees, and huge beasts roam everywhere. A kingdom called Ottankaina once stood here, and lost the fight to survive. Only its ruins are left.",
+      "coordinateX": 5208.8,
+      "coordinateY": 0,
+      "coordinateZ": 3218,
+      "scale": 3.157,
+      "modelUrl": "/models/rusukaina.glb",
+      "thumbnailUrl": "/thumbs/rusukaina.png",
+      "translations": {
+        "pt": {
+          "name": "Rusukaina",
+          "description": "Uma ilha sem moradores no Calm Belt, a noroeste de Amazon Lily, onde a estação muda toda semana: são quarenta e oito num só ano. Três vulcões sobem acima de patamares de pedra e árvores gigantes de copa chata, e feras enormes andam por toda parte. Um reino chamado Ottankaina já existiu aqui e perdeu a luta para sobreviver. Restam as ruínas."
+        }
+      },
+      "mentions": [
+        {
+          "arc": "post-war",
+          "events": [
+            {
+              "title": "Two Years and a Straw Hat",
+              "description": "After the war, Rayleigh brought Luffy here to train for two years before meeting his crew again. The first lesson was to knock down a giant elephant without touching it, showing the three kinds of Haki: sensing, hardening and imposing his will. More than five hundred beasts on the island were beyond the boy's strength. He left his straw hat on a rock, under the only tree the animals avoid, and started.",
+              "characters": [
+                "luffy",
+                "rayleigh"
+              ],
+              "translations": {
+                "pt": {
+                  "title": "Dois Anos e um Chapéu de Palha",
+                  "description": "Depois da guerra, Rayleigh trouxe Luffy para treinar por dois anos antes de reencontrar o bando. A primeira lição foi derrubar um elefante gigante sem tocar nele, mostrando os três tipos de Haki: o de sentir, o de endurecer e o de impor a própria vontade. Havia na ilha mais de quinhentas feras acima das forças do rapaz. Ele deixou o chapéu de palha numa pedra, sob a única árvore que os bichos evitam, e começou."
+                }
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -77,6 +77,14 @@
     { "id": 38, "name": "Bonney Pirates", "slug": "bonney-pirates",
       "translations": { "pt": { "name": "Piratas da Bonney" } } },
     { "id": 39, "name": "Fallen Monk Pirates", "slug": "fallen-monk-pirates",
-      "translations": { "pt": { "name": "Piratas do Monge Caído (Fallen Monk Pirates)" } } }
+      "translations": { "pt": { "name": "Piratas do Monge Caído (Fallen Monk Pirates)" } } },
+    { "id": 40, "name": "Kuja Pirates", "slug": "kuja-pirates",
+      "translations": { "pt": { "name": "Piratas Kuja" } } },
+    { "id": 41, "name": "Kuja Tribe", "slug": "kuja-tribe",
+      "translations": { "pt": { "name": "Tribo Kuja" } } },
+    { "id": 42, "name": "Impel Down Staff", "slug": "impel-down-staff",
+      "translations": { "pt": { "name": "Guardas de Impel Down" } } },
+    { "id": 43, "name": "Revolutionary Army", "slug": "revolutionary-army",
+      "translations": { "pt": { "name": "Exército Revolucionário" } } }
   ]
 }

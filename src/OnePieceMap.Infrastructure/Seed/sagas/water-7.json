@@ -42,8 +42,8 @@
     {
       "id": 3, "name": "Enies Lobby", "slug": "enies-lobby",
       "description": "An island where it never gets dark, hanging over a hole in the middle of the sea. The water falls all around it, and no one knows where it goes. This is where the World Government holds its trials. In eight hundred years, nobody has ever been found innocent.",
-      "coordinateX": 6167.5, "coordinateY": 0, "coordinateZ": 2563,
-      "rotationY": 0, "scale": 8.751,
+      "coordinateX": 6192.7, "coordinateY": 0, "coordinateZ": 2572.6,
+      "rotationY": 0, "scale": 9.59,
       "modelUrl": "/models/enies-lobby.glb", "thumbnailUrl": "/thumbs/enies-lobby.png",
       "isActive": true,
       "translations": {
